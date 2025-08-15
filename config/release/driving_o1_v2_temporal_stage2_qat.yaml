@@ -1,0 +1,31 @@
+setter_default: {
+  calib: default_calibration_qconfig_setter,
+  qat: default_qat_fixed_act_qconfig_setter
+  # calib: calibration_8bit_weight_16bit_act_qconfig_setter,
+  # qat: qat_8bit_weight_16bit_fixed_act_qconfig_setter
+}
+module_name_to_qconfig:
+  calib: {
+    model.map_head.sparse_head.decoder._generated_add_3: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.2.6: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.3.6: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.0.6: calib_weight_act_both_int16_qconfig,
+    model.map_head.sparse_head.pts_branches.0.4: calib_weight_act_both_int16_qconfig,
+    model.obstacle_head.reg_branches.0.3: calib_weight_act_both_int16_qconfig,
+    model.map_head.sparse_head.decoder._generated_add_0: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.decoder.layers.0.output_proj.2: calib_weight_act_both_int16_qconfig,
+    model.map_head.sparse_head.pts_branches.0.3: calib_weight_act_both_int16_qconfig,
+    model.map_head.sparse_head.reference_points.2: calib_weight_act_both_int16_qconfig,
+  }
+  qat: {
+    model.map_head.sparse_head.decoder._generated_add_3: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.2.6: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.3.6: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.0.6: qat_weight_act_both_int16_qconfig,
+    model.map_head.sparse_head.pts_branches.0.4: qat_weight_act_both_int16_qconfig,
+    model.obstacle_head.reg_branches.0.3: qat_weight_act_both_int16_qconfig,
+    model.map_head.sparse_head.decoder._generated_add_0: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.decoder.layers.0.output_proj.2: qat_weight_act_both_int16_qconfig,
+    model.map_head.sparse_head.pts_branches.0.3: qat_weight_act_both_int16_qconfig,
+    model.map_head.sparse_head.reference_points.2: qat_weight_act_both_int16_qconfig,
+  }

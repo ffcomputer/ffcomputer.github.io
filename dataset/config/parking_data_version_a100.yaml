@@ -1,0 +1,311 @@
+parking_hdflow_eval_150_clips_a100:
+  Beijing_hdflow_parking_horizontal_parking_eval_a100:
+    C77953:
+      Park_C77953_20250102:
+        sample_interval: 61
+    EB3723:
+      Park_EB3723_20241229:
+        sample_interval: 10
+  Beijing_hdflow_parking_eval_a100:
+    AY9091:
+      Park_AY9091_20240712:
+        sample_interval: 413
+      Park_AY9091_20240720:
+        sample_interval: 67
+      Park_AY9091_20240722:
+        sample_interval: 100
+      Park_AY9091_20240723:
+        sample_interval: 386
+      Park_AY9091_20240724:
+        sample_interval: 592
+      Park_AY9091_20240802:
+        sample_interval: 35
+      Park_AY9091_20240804:
+        sample_interval: 33
+      Park_AY9091_20240806:
+        sample_interval: 87
+    BU7128:
+      Park_BU7128_20241101:
+        sample_interval: 89
+    EB3723:
+      Park_EB3723_20240909:
+        sample_interval: 361
+      Park_EB3723_20240910:
+        sample_interval: 335
+      Park_EB3723_20240919:
+        sample_interval: 51
+      Park_EB3723_20240922:
+        sample_interval: 65
+      Park_EB3723_20240924:
+        sample_interval: 142
+      Park_EB3723_20240927:
+        sample_interval: 78
+      Park_EB3723_20240928:
+        sample_interval: 287
+  Beijing_hdflow_parking_ParkingLotEntranceExit_eval_a100:
+    AY9091:
+      Park_AY9091_20240720:
+        sample_interval: 21
+      Park_AY9091_20240804:
+        sample_interval: 20
+  Beijing_hdflow_parking_podao_eval_a100:
+    AF0511:
+      Park_AF0511_20240727:
+        sample_interval: 9
+    AY9091:
+      Park_AY9091_20240712:
+        sample_interval: 3
+      Park_AY9091_20240722:
+        sample_interval: 1
+      Park_AY9091_20240723:
+        sample_interval: 2
+    BU7128:
+      Park_BU7128_20241101:
+        sample_interval: 8
+
+parking_hdflow_eval_130_clips_a100:
+  Beijing_hdflow_parking_eval_a100:
+    AY9091:
+      Park_AY9091_20240712:
+        sample_interval: 413
+      Park_AY9091_20240720:
+        sample_interval: 67
+      Park_AY9091_20240722:
+        sample_interval: 100
+      Park_AY9091_20240723:
+        sample_interval: 386
+      Park_AY9091_20240724:
+        sample_interval: 592
+      Park_AY9091_20240802:
+        sample_interval: 35
+      Park_AY9091_20240804:
+        sample_interval: 33
+      Park_AY9091_20240806:
+        sample_interval: 87
+    BU7128:
+      Park_BU7128_20241101:
+        sample_interval: 89
+    EB3723:
+      Park_EB3723_20240909:
+        sample_interval: 361
+      Park_EB3723_20240910:
+        sample_interval: 335
+      Park_EB3723_20240919:
+        sample_interval: 51
+      Park_EB3723_20240922:
+        sample_interval: 65
+      Park_EB3723_20240924:
+        sample_interval: 142
+      Park_EB3723_20240927:
+        sample_interval: 78
+      Park_EB3723_20240928:
+        sample_interval: 287
+  Beijing_hdflow_parking_ParkingLotEntranceExit_eval_a100:
+    AY9091:
+      Park_AY9091_20240720:
+        sample_interval: 21
+      Park_AY9091_20240804:
+        sample_interval: 20
+  Beijing_hdflow_parking_podao_eval_a100:
+    AF0511:
+      Park_AF0511_20240727:
+        sample_interval: 9
+    AY9091:
+      Park_AY9091_20240712:
+        sample_interval: 3
+      Park_AY9091_20240722:
+        sample_interval: 1
+      Park_AY9091_20240723:
+        sample_interval: 2
+    BU7128:
+      Park_BU7128_20241101:
+        sample_interval: 8
+
+parking_hdflow_train_22w_clips_a100:
+  Beijing_hdflow_parking_train_a100:
+    AF0511:
+      Park_AF0511_20240722:
+        sample_interval: 1
+      Park_AF0511_20240723:
+        sample_interval: 1
+      Park_AF0511_20240724:
+        sample_interval: 1
+      Park_AF0511_20240725:
+        sample_interval: 1
+      Park_AF0511_20240805:
+        sample_interval: 1
+      Park_AF0511_20240806:
+        sample_interval: 1
+      Park_AF0511_20240807:
+        sample_interval: 1
+      Park_AF0511_20240808:
+        sample_interval: 1
+      Park_AF0511_20240809:
+        sample_interval: 1
+      Park_AF0511_20240810:
+        sample_interval: 1
+      Park_AF0511_20240811:
+        sample_interval: 1
+      Park_AF0511_20240813:
+        sample_interval: 1
+      Park_AF0511_20240814:
+        sample_interval: 1
+      Park_AF0511_20240815:
+        sample_interval: 1
+      Park_AF0511_20240816:
+        sample_interval: 1
+      Park_AF0511_20240817:
+        sample_interval: 1
+      Park_AF0511_20240818:
+        sample_interval: 1
+      Park_AF0511_20240819:
+        sample_interval: 1
+      Park_AF0511_20240820:
+        sample_interval: 1
+    AY9091:
+      Park_AY9091_20240711:
+        sample_interval: 1
+      Park_AY9091_20240714:
+        sample_interval: 1
+      Park_AY9091_20240717:
+        sample_interval: 1
+      Park_AY9091_20240719:
+        sample_interval: 1
+      Park_AY9091_20240720:
+        sample_interval: 1
+      Park_AY9091_20240803:
+        sample_interval: 1
+      Park_AY9091_20240804:
+        sample_interval: 1
+      Park_AY9091_20240805:
+        sample_interval: 1
+      Park_AY9091_20240809:
+        sample_interval: 1
+      Park_AY9091_20240810:
+        sample_interval: 1
+      Park_AY9091_20240811:
+        sample_interval: 1
+      Park_AY9091_20240812:
+        sample_interval: 1
+    BU7128:
+      Park_BU7128_20241031:
+        sample_interval: 1
+      Park_BU7128_20241101:
+        sample_interval: 1
+      Park_BU7128_20241102:
+        sample_interval: 1
+      Park_BU7128_20241103:
+        sample_interval: 1
+    C29102:
+      Park_C29102_20240821:
+        sample_interval: 1
+      Park_C29102_20240822:
+        sample_interval: 1
+      Park_C29102_20240823:
+        sample_interval: 1
+      Park_C29102_20240824:
+        sample_interval: 1
+      Park_C29102_20240826:
+        sample_interval: 1
+    EB3723:
+      Park_EB3723_20240617:
+        sample_interval: 1
+      Park_EB3723_20240621:
+        sample_interval: 1
+      Park_EB3723_20240622:
+        sample_interval: 1
+      Park_EB3723_20240623:
+        sample_interval: 1
+      Park_EB3723_20240704:
+        sample_interval: 1
+      Park_EB3723_20240705:
+        sample_interval: 1
+      Park_EB3723_20240706:
+        sample_interval: 1
+      Park_EB3723_20240709:
+        sample_interval: 1
+      Park_EB3723_20240710:
+        sample_interval: 1
+      Park_EB3723_20240715:
+        sample_interval: 1
+      Park_EB3723_20240716:
+        sample_interval: 1
+      Park_EB3723_20240719:
+        sample_interval: 1
+      Park_EB3723_20240720:
+        sample_interval: 1
+      Park_EB3723_20240723:
+        sample_interval: 1
+      Park_EB3723_20240724:
+        sample_interval: 1
+      Park_EB3723_20240726:
+        sample_interval: 1
+      Park_EB3723_20240816:
+        sample_interval: 1
+      Park_EB3723_20240818:
+        sample_interval: 1
+      Park_EB3723_20240819:
+        sample_interval: 1
+      Park_EB3723_20240824:
+        sample_interval: 1
+      Park_EB3723_20240827:
+        sample_interval: 1
+      Park_EB3723_20240830:
+        sample_interval: 1
+      Park_EB3723_20240902:
+        sample_interval: 1
+      Park_EB3723_20240903:
+        sample_interval: 1
+      Park_EB3723_20240904:
+        sample_interval: 1
+      Park_EB3723_20240905:
+        sample_interval: 1
+      Park_EB3723_20240906:
+        sample_interval: 1
+      Park_EB3723_20240919:
+        sample_interval: 1
+    EB8639:
+      Park_EB8639_20240712:
+        sample_interval: 1
+      Park_EB8639_20240718:
+        sample_interval: 1
+      Park_EB8639_20240719:
+        sample_interval: 1
+      Park_EB8639_20240720:
+        sample_interval: 1
+      Park_EB8639_20240721:
+        sample_interval: 1
+      Park_EB8639_20240722:
+        sample_interval: 1
+      Park_EB8639_20240723:
+        sample_interval: 1
+      Park_EB8639_20240726:
+        sample_interval: 1
+      Park_EB8639_20240729:
+        sample_interval: 1
+      Park_EB8639_20240731:
+        sample_interval: 1
+      Park_EB8639_20240801:
+        sample_interval: 1
+      Park_EB8639_20240802:
+        sample_interval: 1
+      Park_EB8639_20240803:
+        sample_interval: 1
+      Park_EB8639_20240804:
+        sample_interval: 1
+      Park_EB8639_20240805:
+        sample_interval: 1
+      Park_EB8639_20240806:
+        sample_interval: 1
+      Park_EB8639_20240807:
+        sample_interval: 1
+      Park_EB8639_20240808:
+        sample_interval: 1
+      Park_EB8639_20240809:
+        sample_interval: 1
+      Park_EB8639_20240810:
+        sample_interval: 1
+      Park_EB8639_20240811:
+        sample_interval: 1
+      Park_EB8639_20240812:
+        sample_interval: 1

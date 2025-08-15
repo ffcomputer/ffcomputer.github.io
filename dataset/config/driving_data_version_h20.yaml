@@ -1,0 +1,4813 @@
+driving_hdflow_eval_200_clips:
+  Beijing_hdflow_driving_eval:
+    AB7019:
+      Site_AB7019_20241023:
+        sample_interval: 293
+      Site_AB7019_20241029:
+        sample_interval: 1765
+    AF0511:
+      Site_AF0511_20240915:
+        sample_interval: 45
+      Site_AF0511_20240918:
+        sample_interval: 231
+      Site_AF0511_20241009:
+        sample_interval: 71
+    AY9091:
+      Site_AY9091_20240417:
+        sample_interval: 50
+      Site_AY9091_20240421:
+        sample_interval: 107
+      Site_AY9091_20240927:
+        sample_interval: 3
+      Site_AY9091_20241023:
+        sample_interval: 81
+      Site_AY9091_20241024:
+        sample_interval: 47
+      Site_AY9091_20241025:
+        sample_interval: 18
+    C72761:
+      Site_C72761_20241018:
+        sample_interval: 1
+      Site_C72761_20241024:
+        sample_interval: 24
+      Site_C72761_20241025:
+        sample_interval: 159
+      Site_C72761_20241026:
+        sample_interval: 51
+      Site_C72761_20241028:
+        sample_interval: 145
+      Site_C72761_20241029:
+        sample_interval: 105
+      Site_C72761_20241031:
+        sample_interval: 37
+      Site_C72761_20241027:
+        sample_interval: 160
+    CE5350:
+      Site_CE5350_20241022:
+        sample_interval: 963
+      Site_CE5350_20241023:
+        sample_interval: 253
+      Site_CE5350_20241030:
+        sample_interval: 50
+      Site_CE5350_20241031:
+        sample_interval: 203
+      Site_CE5350_20241101:
+        sample_interval: 536
+      Site_CE5350_20241109:
+        sample_interval: 26
+      Site_CE5350_20241110:
+        sample_interval: 5
+    EB3723:
+      Site_EB3723_20240907:
+        sample_interval: 1312
+      Site_EB3723_20240918:
+        sample_interval: 683
+      Site_EB3723_20240927:
+        sample_interval: 528
+      Site_EB3723_20240928:
+        sample_interval: 746
+      Site_EB3723_20241005:
+        sample_interval: 323
+      Site_EB3723_20241006:
+        sample_interval: 187
+      Site_EB3723_20241007:
+        sample_interval: 107
+      Site_EB3723_20241009:
+        sample_interval: 478
+      Site_EB3723_20241010:
+        sample_interval: 323
+      Site_EB3723_20241011:
+        sample_interval: 832
+      Site_EB3723_20241012:
+        sample_interval: 168
+      Site_EB3723_20241013:
+        sample_interval: 143
+      Site_EB3723_20241016:
+        sample_interval: 417
+      Site_EB3723_20241018:
+        sample_interval: 443
+    EG5796:
+      Site_EG5796_20241031:
+        sample_interval: 286
+      Site_EG5796_20241101:
+        sample_interval: 1558
+      Site_EG5796_20241102:
+        sample_interval: 302
+      Site_EG5796_20241103:
+        sample_interval: 111
+      Site_EG5796_20241104:
+        sample_interval: 111
+      Site_EG5796_20241107:
+        sample_interval: 387
+      Site_EG5796_20241108:
+        sample_interval: 330
+      Site_EG5796_20241109:
+        sample_interval: 335
+      Site_EG5796_20241110:
+        sample_interval: 9
+  Beijing_hdflow_driving_Load_ImportExport_eval:
+    AB7019:
+      Site_AB7019_20241105:
+        sample_interval: 6
+      Site_AB7019_20241106:
+        sample_interval: 5
+      Site_AB7019_20241024:
+        sample_interval: 4
+      Site_AB7019_20241027:
+        sample_interval: 18
+      Site_AB7019_20241029:
+        sample_interval: 5
+      Site_AB7019_20241104:
+        sample_interval: 3
+    AF0511:
+      Site_AF0511_20240921:
+        sample_interval: 2
+    BU7128:
+      Site_BU7128_20241117:
+        sample_interval: 1
+    CE5350:
+      Site_CE5350_20241021:
+        sample_interval: 12
+      Site_CE5350_20241022:
+        sample_interval: 16
+      Site_CE5350_20241101:
+        sample_interval: 9
+    EB3723:
+      Site_EB3723_20240903:
+        sample_interval: 3
+      Site_EB3723_20240904:
+        sample_interval: 1
+      Site_EB3723_20240920:
+        sample_interval: 2
+      Site_EB3723_20240926:
+        sample_interval: 12
+      Site_EB3723_20241004:
+        sample_interval: 3
+      Site_EB3723_20241025:
+        sample_interval: 1
+      Site_EB3723_20241130:
+        sample_interval: 1
+      Site_EB3723_20241208:
+        sample_interval: 4
+      Site_EB3723_20241215:
+        sample_interval: 4
+      Site_EB3723_20241228:
+        sample_interval: 5
+  Beijing_hdflow_driving_build_area_eval:
+    CE5350:
+      Site_CE5350_20241023:
+        sample_interval: 2
+      Site_CE5350_20241031:
+        sample_interval: 2
+    EB3723:
+      Site_EB3723_20241010:
+        sample_interval: 1
+      Site_EB3723_20241015:
+        sample_interval: 10
+      Site_EB3723_20241021:
+        sample_interval: 9
+      Site_EB3723_20241022:
+        sample_interval: 4
+      Site_EB3723_20241024:
+        sample_interval: 2
+      Site_EB3723_20241012:
+        sample_interval: 5
+    AB7019:
+      Site_AB7019_20241026:
+        sample_interval: 9
+      Site_AB7019_20241027:
+        sample_interval: 62
+      Site_AB7019_20241104:
+        sample_interval: 1
+      Site_AB7019_20241106:
+        sample_interval: 4
+      Site_AB7019_20241107:
+        sample_interval: 16
+      Site_AB7019_20241108:
+        sample_interval: 1
+    AF0511:
+      Site_AF0511_20241026:
+        sample_interval: 1
+  Beijing_hdflow_driving_TollStation_eval:
+    BT0307:
+      Site_BT0307_20240708:
+        sample_interval: 9
+
+
+driving_hdflow_train_99w_7v_clips:
+  Beijing_hdflow_driving:
+    AB7019:
+      Site_AB7019_20240727:
+        sample_interval: 1
+      Site_AB7019_20240728:
+        sample_interval: 1
+      Site_AB7019_20240729:
+        sample_interval: 1
+      Site_AB7019_20240801:
+        sample_interval: 1
+      Site_AB7019_20240802:
+        sample_interval: 1
+      Site_AB7019_20240803:
+        sample_interval: 1
+      Site_AB7019_20240804:
+        sample_interval: 1
+      Site_AB7019_20240805:
+        sample_interval: 1
+      Site_AB7019_20240806:
+        sample_interval: 1
+      Site_AB7019_20240807:
+        sample_interval: 1
+      Site_AB7019_20240811:
+        sample_interval: 1
+      Site_AB7019_20240812:
+        sample_interval: 1
+      Site_AB7019_20240813:
+        sample_interval: 1
+      Site_AB7019_20240814:
+        sample_interval: 1
+      Site_AB7019_20240815:
+        sample_interval: 1
+      Site_AB7019_20240816:
+        sample_interval: 1
+      Site_AB7019_20240817:
+        sample_interval: 1
+      Site_AB7019_20240818:
+        sample_interval: 1
+      Site_AB7019_20240819:
+        sample_interval: 1
+      Site_AB7019_20240820:
+        sample_interval: 1
+      Site_AB7019_20240823:
+        sample_interval: 1
+      Site_AB7019_20240829:
+        sample_interval: 1
+      Site_AB7019_20240830:
+        sample_interval: 1
+      Site_AB7019_20240831:
+        sample_interval: 1
+      Site_AB7019_20240901:
+        sample_interval: 1
+      Site_AB7019_20240915:
+        sample_interval: 1
+      Site_AB7019_20240917:
+        sample_interval: 1
+      Site_AB7019_20240920:
+        sample_interval: 1
+      Site_AB7019_20240921:
+        sample_interval: 1
+      Site_AB7019_20240922:
+        sample_interval: 1
+      Site_AB7019_20240923:
+        sample_interval: 1
+      Site_AB7019_20240925:
+        sample_interval: 1
+      Site_AB7019_20240928:
+        sample_interval: 1
+      Site_AB7019_20240929:
+        sample_interval: 1
+      Site_AB7019_20241009:
+        sample_interval: 1
+      Site_AB7019_20241010:
+        sample_interval: 1
+      Site_AB7019_20241023:
+        sample_interval: 1
+      Site_AB7019_20240918:
+        sample_interval: 1
+      Site_AB7019_20241029:
+        sample_interval: 1
+    AF0511:
+      Site_AF0511_20240505:
+        sample_interval: 1
+      Site_AF0511_20240506:
+        sample_interval: 1
+      Site_AF0511_20240507:
+        sample_interval: 1
+      Site_AF0511_20240508:
+        sample_interval: 1
+      Site_AF0511_20240525:
+        sample_interval: 1
+      Site_AF0511_20240526:
+        sample_interval: 1
+      Site_AF0511_20240801:
+        sample_interval: 1
+      Site_AF0511_20240802:
+        sample_interval: 1
+      Site_AF0511_20240803:
+        sample_interval: 1
+      Site_AF0511_20240804:
+        sample_interval: 1
+      Site_AF0511_20240805:
+        sample_interval: 1
+      Site_AF0511_20240911:
+        sample_interval: 1
+      Site_AF0511_20240913:
+        sample_interval: 1
+      Site_AF0511_20240914:
+        sample_interval: 1
+      Site_AF0511_20240915:
+        sample_interval: 1
+      Site_AF0511_20240918:
+        sample_interval: 1
+      Site_AF0511_20241019:
+        sample_interval: 1
+      Site_AF0511_20240912:
+        sample_interval: 1
+      Site_AF0511_20241009:
+        sample_interval: 1
+    AY9091:
+      Site_AY9091_20240406:
+        sample_interval: 1
+      Site_AY9091_20240407:
+        sample_interval: 1
+      Site_AY9091_20240411:
+        sample_interval: 1
+      Site_AY9091_20240417:
+        sample_interval: 1
+      Site_AY9091_20240421:
+        sample_interval: 1
+      Site_AY9091_20240423:
+        sample_interval: 1
+      Site_AY9091_20240424:
+        sample_interval: 1
+      Site_AY9091_20240425:
+        sample_interval: 1
+      Site_AY9091_20240426:
+        sample_interval: 1
+      Site_AY9091_20240503:
+        sample_interval: 1
+      Site_AY9091_20240505:
+        sample_interval: 1
+      Site_AY9091_20240506:
+        sample_interval: 1
+      Site_AY9091_20240508:
+        sample_interval: 1
+      Site_AY9091_20240509:
+        sample_interval: 1
+      Site_AY9091_20240510:
+        sample_interval: 1
+      Site_AY9091_20240511:
+        sample_interval: 1
+      Site_AY9091_20240514:
+        sample_interval: 1
+      Site_AY9091_20240515:
+        sample_interval: 1
+      Site_AY9091_20240517:
+        sample_interval: 1
+      Site_AY9091_20240518:
+        sample_interval: 1
+      Site_AY9091_20240604:
+        sample_interval: 1
+      Site_AY9091_20240605:
+        sample_interval: 1
+      Site_AY9091_20240606:
+        sample_interval: 1
+      Site_AY9091_20240620:
+        sample_interval: 1
+      Site_AY9091_20240621:
+        sample_interval: 1
+      Site_AY9091_20240622:
+        sample_interval: 1
+      Site_AY9091_20240705:
+        sample_interval: 1
+      Site_AY9091_20240706:
+        sample_interval: 1
+      Site_AY9091_20240813:
+        sample_interval: 1
+      Site_AY9091_20240814:
+        sample_interval: 1
+      Site_AY9091_20240815:
+        sample_interval: 1
+      Site_AY9091_20240816:
+        sample_interval: 1
+      Site_AY9091_20240817:
+        sample_interval: 1
+      Site_AY9091_20240826:
+        sample_interval: 1
+      Site_AY9091_20240827:
+        sample_interval: 1
+      Site_AY9091_20240829:
+        sample_interval: 1
+      Site_AY9091_20240830:
+        sample_interval: 1
+      Site_AY9091_20240831:
+        sample_interval: 1
+      Site_AY9091_20240902:
+        sample_interval: 1
+      Site_AY9091_20240904:
+        sample_interval: 1
+      Site_AY9091_20240905:
+        sample_interval: 1
+      Site_AY9091_20240906:
+        sample_interval: 1
+      Site_AY9091_20240907:
+        sample_interval: 1
+      Site_AY9091_20240908:
+        sample_interval: 1
+      Site_AY9091_20240913:
+        sample_interval: 1
+      Site_AY9091_20240914:
+        sample_interval: 1
+      Site_AY9091_20240915:
+        sample_interval: 1
+      Site_AY9091_20240918:
+        sample_interval: 1
+      Site_AY9091_20240921:
+        sample_interval: 1
+      Site_AY9091_20240924:
+        sample_interval: 1
+      Site_AY9091_20240925:
+        sample_interval: 1
+      Site_AY9091_20241009:
+        sample_interval: 1
+      Site_AY9091_20241012:
+        sample_interval: 1
+      Site_AY9091_20241015:
+        sample_interval: 1
+      Site_AY9091_20241016:
+        sample_interval: 1
+      Site_AY9091_20241021:
+        sample_interval: 1
+      Site_AY9091_20241027:
+        sample_interval: 1
+      Site_AY9091_20240926:
+        sample_interval: 1
+      Site_AY9091_20241011:
+        sample_interval: 1
+      Site_AY9091_20241017:
+        sample_interval: 1
+      Site_AY9091_20241018:
+        sample_interval: 1
+      Site_AY9091_20241023:
+        sample_interval: 1
+      Site_AY9091_20241024:
+        sample_interval: 1
+      Site_AY9091_20241025:
+        sample_interval: 1
+      Site_AY9091_20241101:
+        sample_interval: 1
+    BT5537:
+      Site_BT5537_20240515:
+        sample_interval: 1
+    C29102:
+      Site_C29102_20240905:
+        sample_interval: 1
+      Site_C29102_20240925:
+        sample_interval: 1
+      Site_C29102_20241023:
+        sample_interval: 1
+      Site_C29102_20241027:
+        sample_interval: 1
+      Site_C29102_20241025:
+        sample_interval: 1
+    C72761:
+      Site_C72761_20240727:
+        sample_interval: 1
+      Site_C72761_20240728:
+        sample_interval: 1
+      Site_C72761_20240731:
+        sample_interval: 1
+      Site_C72761_20240801:
+        sample_interval: 1
+      Site_C72761_20240802:
+        sample_interval: 1
+      Site_C72761_20240803:
+        sample_interval: 1
+      Site_C72761_20240804:
+        sample_interval: 1
+      Site_C72761_20240805:
+        sample_interval: 1
+      Site_C72761_20240806:
+        sample_interval: 1
+      Site_C72761_20240807:
+        sample_interval: 1
+      Site_C72761_20240808:
+        sample_interval: 1
+      Site_C72761_20240809:
+        sample_interval: 1
+      Site_C72761_20240810:
+        sample_interval: 1
+      Site_C72761_20240811:
+        sample_interval: 1
+      Site_C72761_20240812:
+        sample_interval: 1
+      Site_C72761_20240813:
+        sample_interval: 1
+      Site_C72761_20240814:
+        sample_interval: 1
+      Site_C72761_20240815:
+        sample_interval: 1
+      Site_C72761_20240817:
+        sample_interval: 1
+      Site_C72761_20240818:
+        sample_interval: 1
+      Site_C72761_20240820:
+        sample_interval: 1
+      Site_C72761_20240821:
+        sample_interval: 1
+      Site_C72761_20240823:
+        sample_interval: 1
+      Site_C72761_20240824:
+        sample_interval: 1
+      Site_C72761_20240825:
+        sample_interval: 1
+      Site_C72761_20240826:
+        sample_interval: 1
+      Site_C72761_20240827:
+        sample_interval: 1
+      Site_C72761_20240830:
+        sample_interval: 1
+      Site_C72761_20240904:
+        sample_interval: 1
+      Site_C72761_20240905:
+        sample_interval: 1
+      Site_C72761_20240906:
+        sample_interval: 1
+      Site_C72761_20240907:
+        sample_interval: 1
+      Site_C72761_20240908:
+        sample_interval: 1
+      Site_C72761_20240909:
+        sample_interval: 1
+      Site_C72761_20240910:
+        sample_interval: 1
+      Site_C72761_20240911:
+        sample_interval: 1
+      Site_C72761_20240912:
+        sample_interval: 1
+      Site_C72761_20240913:
+        sample_interval: 1
+      Site_C72761_20240914:
+        sample_interval: 1
+      Site_C72761_20240915:
+        sample_interval: 1
+      Site_C72761_20240916:
+        sample_interval: 1
+      Site_C72761_20240917:
+        sample_interval: 1
+      Site_C72761_20240918:
+        sample_interval: 1
+      Site_C72761_20240919:
+        sample_interval: 1
+      Site_C72761_20240921:
+        sample_interval: 1
+      Site_C72761_20240922:
+        sample_interval: 1
+      Site_C72761_20240923:
+        sample_interval: 1
+      Site_C72761_20240924:
+        sample_interval: 1
+      Site_C72761_20240925:
+        sample_interval: 1
+      Site_C72761_20240926:
+        sample_interval: 1
+      Site_C72761_20240927:
+        sample_interval: 1
+      Site_C72761_20240928:
+        sample_interval: 1
+      Site_C72761_20240929:
+        sample_interval: 1
+      Site_C72761_20241014:
+        sample_interval: 1
+      Site_C72761_20241015:
+        sample_interval: 1
+      Site_C72761_20241016:
+        sample_interval: 1
+      Site_C72761_20241018:
+        sample_interval: 1
+      Site_C72761_20241019:
+        sample_interval: 1
+      Site_C72761_20241020:
+        sample_interval: 1
+      Site_C72761_20241023:
+        sample_interval: 1
+      Site_C72761_20241024:
+        sample_interval: 1
+      Site_C72761_20241025:
+        sample_interval: 1
+      Site_C72761_20241026:
+        sample_interval: 1
+      Site_C72761_20241028:
+        sample_interval: 1
+      Site_C72761_20241029:
+        sample_interval: 1
+      Site_C72761_20241031:
+        sample_interval: 1
+      Site_C72761_20241101:
+        sample_interval: 1
+      Site_C72761_20241102:
+        sample_interval: 1
+      Site_C72761_20250107:
+        sample_interval: 1
+      Site_C72761_20241013:
+        sample_interval: 1
+      Site_C72761_20241027:
+        sample_interval: 1
+      Site_C72761_20250105:
+        sample_interval: 1
+    C77953:
+      Site_C77953_20250115:
+        sample_interval: 1
+      Site_C77953_20250116:
+        sample_interval: 1
+      Site_C77953_20250117:
+        sample_interval: 1
+      Site_C77953_20250114:
+        sample_interval: 1
+    CE5350:
+      Site_CE5350_20240915:
+        sample_interval: 1
+      Site_CE5350_20240917:
+        sample_interval: 1
+      Site_CE5350_20240922:
+        sample_interval: 1
+      Site_CE5350_20241022:
+        sample_interval: 1
+      Site_CE5350_20241023:
+        sample_interval: 1
+      Site_CE5350_20241028:
+        sample_interval: 1
+      Site_CE5350_20241029:
+        sample_interval: 1
+      Site_CE5350_20241030:
+        sample_interval: 1
+      Site_CE5350_20241031:
+        sample_interval: 1
+      Site_CE5350_20241101:
+        sample_interval: 1
+      Site_CE5350_20241102:
+        sample_interval: 1
+      Site_CE5350_20241104:
+        sample_interval: 1
+      Site_CE5350_20241105:
+        sample_interval: 1
+      Site_CE5350_20241106:
+        sample_interval: 1
+      Site_CE5350_20241107:
+        sample_interval: 1
+      Site_CE5350_20241108:
+        sample_interval: 1
+      Site_CE5350_20241109:
+        sample_interval: 1
+      Site_CE5350_20241110:
+        sample_interval: 1
+    EB3723:
+      Site_EB3723_20240628:
+        sample_interval: 1
+      Site_EB3723_20240907:
+        sample_interval: 1
+      Site_EB3723_20240918:
+        sample_interval: 1
+      Site_EB3723_20240927:
+        sample_interval: 1
+      Site_EB3723_20240928:
+        sample_interval: 1
+      Site_EB3723_20241005:
+        sample_interval: 1
+      Site_EB3723_20241006:
+        sample_interval: 1
+      Site_EB3723_20241007:
+        sample_interval: 1
+      Site_EB3723_20241009:
+        sample_interval: 1
+      Site_EB3723_20241010:
+        sample_interval: 1
+      Site_EB3723_20241011:
+        sample_interval: 1
+      Site_EB3723_20241012:
+        sample_interval: 1
+      Site_EB3723_20241013:
+        sample_interval: 1
+      Site_EB3723_20241014:
+        sample_interval: 1
+      Site_EB3723_20241016:
+        sample_interval: 1
+      Site_EB3723_20241018:
+        sample_interval: 1
+    EB8639:
+      Site_EB8639_20240614:
+        sample_interval: 1
+      Site_EB8639_20240617:
+        sample_interval: 1
+      Site_EB8639_20240618:
+        sample_interval: 1
+      Site_EB8639_20240620:
+        sample_interval: 1
+      Site_EB8639_20240621:
+        sample_interval: 1
+      Site_EB8639_20240622:
+        sample_interval: 1
+      Site_EB8639_20240627:
+        sample_interval: 1
+      Site_EB8639_20240629:
+        sample_interval: 1
+      Site_EB8639_20240630:
+        sample_interval: 1
+      Site_EB8639_20240701:
+        sample_interval: 1
+      Site_EB8639_20240702:
+        sample_interval: 1
+      Site_EB8639_20240703:
+        sample_interval: 1
+      Site_EB8639_20240706:
+        sample_interval: 1
+      Site_EB8639_20240707:
+        sample_interval: 1
+      Site_EB8639_20240710:
+        sample_interval: 1
+      Site_EB8639_20240814:
+        sample_interval: 1
+      Site_EB8639_20240815:
+        sample_interval: 1
+      Site_EB8639_20240816:
+        sample_interval: 1
+      Site_EB8639_20240817:
+        sample_interval: 1
+      Site_EB8639_20240818:
+        sample_interval: 1
+      Site_EB8639_20240819:
+        sample_interval: 1
+      Site_EB8639_20240820:
+        sample_interval: 1
+      Site_EB8639_20240821:
+        sample_interval: 1
+      Site_EB8639_20240822:
+        sample_interval: 1
+      Site_EB8639_20240823:
+        sample_interval: 1
+      Site_EB8639_20240827:
+        sample_interval: 1
+      Site_EB8639_20240828:
+        sample_interval: 1
+      Site_EB8639_20240829:
+        sample_interval: 1
+      Site_EB8639_20240830:
+        sample_interval: 1
+      Site_EB8639_20240831:
+        sample_interval: 1
+      Site_EB8639_20240902:
+        sample_interval: 1
+      Site_EB8639_20240903:
+        sample_interval: 1
+      Site_EB8639_20240904:
+        sample_interval: 1
+      Site_EB8639_20240905:
+        sample_interval: 1
+      Site_EB8639_20240906:
+        sample_interval: 1
+      Site_EB8639_20240920:
+        sample_interval: 1
+      Site_EB8639_20241017:
+        sample_interval: 1
+      Site_EB8639_20241018:
+        sample_interval: 1
+      Site_EB8639_20241027:
+        sample_interval: 1
+      Site_EB8639_20241101:
+        sample_interval: 1
+      Site_EB8639_20241103:
+        sample_interval: 1
+      Site_EB8639_20241104:
+        sample_interval: 1
+      Site_EB8639_20240909:
+        sample_interval: 1
+      Site_EB8639_20240912:
+        sample_interval: 1
+      Site_EB8639_20240918:
+        sample_interval: 1
+      Site_EB8639_20240924:
+        sample_interval: 1
+    EG5796:
+      Site_EG5796_20240902:
+        sample_interval: 1
+      Site_EG5796_20240903:
+        sample_interval: 1
+      Site_EG5796_20240904:
+        sample_interval: 1
+      Site_EG5796_20240905:
+        sample_interval: 1
+      Site_EG5796_20240906:
+        sample_interval: 1
+      Site_EG5796_20240907:
+        sample_interval: 1
+      Site_EG5796_20240908:
+        sample_interval: 1
+      Site_EG5796_20240917:
+        sample_interval: 1
+      Site_EG5796_20240922:
+        sample_interval: 1
+      Site_EG5796_20241006:
+        sample_interval: 1
+      Site_EG5796_20241031:
+        sample_interval: 1
+      Site_EG5796_20241101:
+        sample_interval: 1
+      Site_EG5796_20241102:
+        sample_interval: 1
+      Site_EG5796_20241103:
+        sample_interval: 1
+      Site_EG5796_20241104:
+        sample_interval: 1
+      Site_EG5796_20241107:
+        sample_interval: 1
+      Site_EG5796_20241108:
+        sample_interval: 1
+      Site_EG5796_20241109:
+        sample_interval: 1
+      Site_EG5796_20241110:
+        sample_interval: 1
+      Site_EG5796_20241111:
+        sample_interval: 1
+      Site_EG5796_20241112:
+        sample_interval: 1
+      Site_EG5796_20240928:
+        sample_interval: 1
+      Site_EG5796_20241009:
+        sample_interval: 1
+      Site_EG5796_20241010:
+        sample_interval: 1
+    BS0029:
+      Site_BS0029_20250209:
+        sample_interval: 1
+      Site_BS0029_20250210:
+        sample_interval: 1
+      Site_BS0029_20250211:
+        sample_interval: 1
+      Site_BS0029_20250216:
+        sample_interval: 1
+      Site_BS0029_20250218:
+        sample_interval: 1
+    ET9862:
+      Site_ET9862_20250305:
+        sample_interval: 1
+      Site_ET9862_20250306:
+        sample_interval: 1
+  Beijing_hdflow_driving_Highway_ImportExport:
+    AB7019:
+      Site_AB7019_20240728:
+        sample_interval: 1
+      Site_AB7019_20240729:
+        sample_interval: 1
+      Site_AB7019_20240731:
+        sample_interval: 1
+      Site_AB7019_20240801:
+        sample_interval: 1
+      Site_AB7019_20240802:
+        sample_interval: 1
+      Site_AB7019_20240803:
+        sample_interval: 1
+      Site_AB7019_20240804:
+        sample_interval: 1
+      Site_AB7019_20240805:
+        sample_interval: 1
+      Site_AB7019_20240807:
+        sample_interval: 1
+      Site_AB7019_20240808:
+        sample_interval: 1
+      Site_AB7019_20240809:
+        sample_interval: 1
+      Site_AB7019_20240810:
+        sample_interval: 1
+      Site_AB7019_20240811:
+        sample_interval: 1
+      Site_AB7019_20240812:
+        sample_interval: 1
+      Site_AB7019_20240813:
+        sample_interval: 1
+      Site_AB7019_20240814:
+        sample_interval: 1
+      Site_AB7019_20240815:
+        sample_interval: 1
+      Site_AB7019_20240816:
+        sample_interval: 1
+      Site_AB7019_20240818:
+        sample_interval: 1
+      Site_AB7019_20240819:
+        sample_interval: 1
+      Site_AB7019_20240820:
+        sample_interval: 1
+      Site_AB7019_20240822:
+        sample_interval: 1
+      Site_AB7019_20240824:
+        sample_interval: 1
+      Site_AB7019_20240826:
+        sample_interval: 1
+      Site_AB7019_20240828:
+        sample_interval: 1
+      Site_AB7019_20240829:
+        sample_interval: 1
+      Site_AB7019_20240830:
+        sample_interval: 1
+      Site_AB7019_20240831:
+        sample_interval: 1
+      Site_AB7019_20240901:
+        sample_interval: 1
+      Site_AB7019_20240917:
+        sample_interval: 1
+      Site_AB7019_20240926:
+        sample_interval: 1
+      Site_AB7019_20240930:
+        sample_interval: 1
+      Site_AB7019_20241002:
+        sample_interval: 1
+      Site_AB7019_20241004:
+        sample_interval: 1
+      Site_AB7019_20241007:
+        sample_interval: 1
+      Site_AB7019_20241008:
+        sample_interval: 1
+      Site_AB7019_20241012:
+        sample_interval: 1
+      Site_AB7019_20241013:
+        sample_interval: 1
+      Site_AB7019_20241015:
+        sample_interval: 1
+      Site_AB7019_20241017:
+        sample_interval: 1
+      Site_AB7019_20241104:
+        sample_interval: 1
+      Site_AB7019_20241108:
+        sample_interval: 1
+      Site_AB7019_20241127:
+        sample_interval: 1
+      Site_AB7019_20241217:
+        sample_interval: 1
+      Site_AB7019_20250103:
+        sample_interval: 1
+    AF0511:
+      Site_AF0511_20240426:
+        sample_interval: 1
+      Site_AF0511_20240430:
+        sample_interval: 1
+      Site_AF0511_20240527:
+        sample_interval: 1
+      Site_AF0511_20240612:
+        sample_interval: 1
+      Site_AF0511_20240630:
+        sample_interval: 1
+      Site_AF0511_20240708:
+        sample_interval: 1
+      Site_AF0511_20240807:
+        sample_interval: 1
+      Site_AF0511_20240808:
+        sample_interval: 1
+      Site_AF0511_20240809:
+        sample_interval: 1
+      Site_AF0511_20240826:
+        sample_interval: 1
+      Site_AF0511_20240827:
+        sample_interval: 1
+      Site_AF0511_20240930:
+        sample_interval: 1
+      Site_AF0511_20241008:
+        sample_interval: 1
+      Site_AF0511_20241108:
+        sample_interval: 1
+      Site_AF0511_20241109:
+        sample_interval: 1
+      Site_AF0511_20241111:
+        sample_interval: 1
+      Site_AF0511_20241114:
+        sample_interval: 1
+      Site_AF0511_20241116:
+        sample_interval: 1
+      Site_AF0511_20241121:
+        sample_interval: 1
+      Site_AF0511_20241124:
+        sample_interval: 1
+      Site_AF0511_20241206:
+        sample_interval: 1
+    AY9091:
+      Site_AY9091_20240429:
+        sample_interval: 1
+      Site_AY9091_20240430:
+        sample_interval: 1
+      Site_AY9091_20240512:
+        sample_interval: 1
+      Site_AY9091_20240513:
+        sample_interval: 1
+      Site_AY9091_20240516:
+        sample_interval: 1
+      Site_AY9091_20240519:
+        sample_interval: 1
+      Site_AY9091_20240522:
+        sample_interval: 1
+      Site_AY9091_20240523:
+        sample_interval: 1
+      Site_AY9091_20240601:
+        sample_interval: 1
+      Site_AY9091_20240624:
+        sample_interval: 1
+      Site_AY9091_20240625:
+        sample_interval: 1
+      Site_AY9091_20240626:
+        sample_interval: 1
+      Site_AY9091_20240627:
+        sample_interval: 1
+      Site_AY9091_20240628:
+        sample_interval: 1
+      Site_AY9091_20240629:
+        sample_interval: 1
+      Site_AY9091_20240630:
+        sample_interval: 1
+      Site_AY9091_20240704:
+        sample_interval: 1
+      Site_AY9091_20240707:
+        sample_interval: 1
+      Site_AY9091_20240708:
+        sample_interval: 1
+      Site_AY9091_20240710:
+        sample_interval: 1
+      Site_AY9091_20240806:
+        sample_interval: 1
+      Site_AY9091_20240807:
+        sample_interval: 1
+      Site_AY9091_20240812:
+        sample_interval: 1
+      Site_AY9091_20240929:
+        sample_interval: 1
+    BU7128:
+      Site_BU7128_20240607:
+        sample_interval: 1
+      Site_BU7128_20240615:
+        sample_interval: 1
+      Site_BU7128_20240618:
+        sample_interval: 1
+      Site_BU7128_20240623:
+        sample_interval: 1
+      Site_BU7128_20240721:
+        sample_interval: 1
+      Site_BU7128_20240723:
+        sample_interval: 1
+      Site_BU7128_20240725:
+        sample_interval: 1
+      Site_BU7128_20240731:
+        sample_interval: 1
+      Site_BU7128_20240806:
+        sample_interval: 1
+      Site_BU7128_20240811:
+        sample_interval: 1
+      Site_BU7128_20240903:
+        sample_interval: 1
+      Site_BU7128_20241019:
+        sample_interval: 1
+      Site_BU7128_20241122:
+        sample_interval: 1
+      Site_BU7128_20241126:
+        sample_interval: 1
+      Site_BU7128_20241128:
+        sample_interval: 1
+      Site_BU7128_20241210:
+        sample_interval: 1
+  Beijing_hdflow_driving_Load_ImportExport:
+    AB7019:
+      Site_AB7019_20240801:
+        sample_interval: 1
+      Site_AB7019_20240824:
+        sample_interval: 1
+      Site_AB7019_20241016:
+        sample_interval: 1
+      Site_AB7019_20241018:
+        sample_interval: 1
+      Site_AB7019_20241105:
+        sample_interval: 1
+      Site_AB7019_20241106:
+        sample_interval: 1
+      Site_AB7019_20241109:
+        sample_interval: 1
+      Site_AB7019_20241110:
+        sample_interval: 1
+      Site_AB7019_20241111:
+        sample_interval: 1
+      Site_AB7019_20241112:
+        sample_interval: 1
+      Site_AB7019_20241113:
+        sample_interval: 1
+      Site_AB7019_20241114:
+        sample_interval: 1
+      Site_AB7019_20241115:
+        sample_interval: 1
+      Site_AB7019_20241116:
+        sample_interval: 1
+      Site_AB7019_20241119:
+        sample_interval: 1
+      Site_AB7019_20241120:
+        sample_interval: 1
+      Site_AB7019_20241121:
+        sample_interval: 1
+      Site_AB7019_20241122:
+        sample_interval: 1
+      Site_AB7019_20241123:
+        sample_interval: 1
+      Site_AB7019_20241124:
+        sample_interval: 1
+      Site_AB7019_20241125:
+        sample_interval: 1
+      Site_AB7019_20241126:
+        sample_interval: 1
+      Site_AB7019_20241128:
+        sample_interval: 1
+      Site_AB7019_20241217:
+        sample_interval: 1
+      Site_AB7019_20241218:
+        sample_interval: 1
+      Site_AB7019_20241219:
+        sample_interval: 1
+      Site_AB7019_20241220:
+        sample_interval: 1
+      Site_AB7019_20241221:
+        sample_interval: 1
+      Site_AB7019_20241222:
+        sample_interval: 1
+      Site_AB7019_20241223:
+        sample_interval: 1
+      Site_AB7019_20241224:
+        sample_interval: 1
+      Site_AB7019_20241226:
+        sample_interval: 1
+      Site_AB7019_20241227:
+        sample_interval: 1
+      Site_AB7019_20241228:
+        sample_interval: 1
+      Site_AB7019_20241229:
+        sample_interval: 1
+      Site_AB7019_20250104:
+        sample_interval: 1
+      Site_AB7019_20250105:
+        sample_interval: 1
+      Site_AB7019_20250106:
+        sample_interval: 1
+      Site_AB7019_20250107:
+        sample_interval: 1
+      Site_AB7019_20250108:
+        sample_interval: 1
+      Site_AB7019_20240901:
+        sample_interval: 1
+      Site_AB7019_20241004:
+        sample_interval: 1
+      Site_AB7019_20241127:
+        sample_interval: 1
+      Site_AB7019_20250115:
+        sample_interval: 1
+      Site_AB7019_20250119:
+        sample_interval: 1
+      Site_AB7019_20250120:
+        sample_interval: 1
+      Site_AB7019_20250123:
+        sample_interval: 1
+    AF0511:
+      Site_AF0511_20240426:
+        sample_interval: 1
+      Site_AF0511_20240429:
+        sample_interval: 1
+      Site_AF0511_20240703:
+        sample_interval: 1
+      Site_AF0511_20240709:
+        sample_interval: 1
+      Site_AF0511_20240712:
+        sample_interval: 1
+      Site_AF0511_20240722:
+        sample_interval: 1
+      Site_AF0511_20240729:
+        sample_interval: 1
+      Site_AF0511_20240809:
+        sample_interval: 1
+      Site_AF0511_20240816:
+        sample_interval: 1
+      Site_AF0511_20240820:
+        sample_interval: 1
+      Site_AF0511_20240822:
+        sample_interval: 1
+      Site_AF0511_20240829:
+        sample_interval: 1
+      Site_AF0511_20240910:
+        sample_interval: 1
+      Site_AF0511_20240923:
+        sample_interval: 1
+      Site_AF0511_20240925:
+        sample_interval: 1
+      Site_AF0511_20241013:
+        sample_interval: 1
+      Site_AF0511_20241014:
+        sample_interval: 1
+      Site_AF0511_20241016:
+        sample_interval: 1
+      Site_AF0511_20241020:
+        sample_interval: 1
+      Site_AF0511_20241114:
+        sample_interval: 1
+      Site_AF0511_20241115:
+        sample_interval: 1
+      Site_AF0511_20241116:
+        sample_interval: 1
+      Site_AF0511_20241119:
+        sample_interval: 1
+      Site_AF0511_20241205:
+        sample_interval: 1
+      Site_AF0511_20240425:
+        sample_interval: 1
+      Site_AF0511_20241011:
+        sample_interval: 1
+      Site_AF0511_20241012:
+        sample_interval: 1
+      Site_AF0511_20241017:
+        sample_interval: 1
+      Site_AF0511_20241112:
+        sample_interval: 1
+      Site_AF0511_20241125:
+        sample_interval: 1
+    AY9091:
+      Site_AY9091_20240504:
+        sample_interval: 1
+      Site_AY9091_20240505:
+        sample_interval: 1
+      Site_AY9091_20240522:
+        sample_interval: 1
+      Site_AY9091_20240523:
+        sample_interval: 1
+      Site_AY9091_20240601:
+        sample_interval: 1
+      Site_AY9091_20240603:
+        sample_interval: 1
+      Site_AY9091_20240604:
+        sample_interval: 1
+      Site_AY9091_20240605:
+        sample_interval: 1
+      Site_AY9091_20240606:
+        sample_interval: 1
+      Site_AY9091_20240607:
+        sample_interval: 1
+      Site_AY9091_20240620:
+        sample_interval: 1
+      Site_AY9091_20240711:
+        sample_interval: 1
+      Site_AY9091_20240724:
+        sample_interval: 1
+      Site_AY9091_20240803:
+        sample_interval: 1
+      Site_AY9091_20240807:
+        sample_interval: 1
+      Site_AY9091_20240920:
+        sample_interval: 1
+      Site_AY9091_20241010:
+        sample_interval: 1
+      Site_AY9091_20241104:
+        sample_interval: 1
+      Site_AY9091_20241105:
+        sample_interval: 1
+      Site_AY9091_20241106:
+        sample_interval: 1
+      Site_AY9091_20241108:
+        sample_interval: 1
+      Site_AY9091_20241109:
+        sample_interval: 1
+      Site_AY9091_20241113:
+        sample_interval: 1
+      Site_AY9091_20241114:
+        sample_interval: 1
+      Site_AY9091_20240621:
+        sample_interval: 1
+      Site_AY9091_20241107:
+        sample_interval: 1
+    BT0307:
+      Site_BT0307_20240715:
+        sample_interval: 1
+      Site_BT0307_20240719:
+        sample_interval: 1
+      Site_BT0307_20240720:
+        sample_interval: 1
+      Site_BT0307_20240507:
+        sample_interval: 1
+      Site_BT0307_20240626:
+        sample_interval: 1
+      Site_BT0307_20240708:
+        sample_interval: 1
+    BT5537:
+      Site_BT5537_20240507:
+        sample_interval: 1
+      Site_BT5537_20240513:
+        sample_interval: 1
+      Site_BT5537_20240514:
+        sample_interval: 1
+      Site_BT5537_20240518:
+        sample_interval: 1
+      Site_BT5537_20240525:
+        sample_interval: 1
+      Site_BT5537_20240612:
+        sample_interval: 1
+      Site_BT5537_20240625:
+        sample_interval: 1
+      Site_BT5537_20240723:
+        sample_interval: 1
+      Site_BT5537_20240724:
+        sample_interval: 1
+      Site_BT5537_20240725:
+        sample_interval: 1
+      Site_BT5537_20240726:
+        sample_interval: 1
+      Site_BT5537_20240731:
+        sample_interval: 1
+      Site_BT5537_20240817:
+        sample_interval: 1
+      Site_BT5537_20240820:
+        sample_interval: 1
+      Site_BT5537_20240822:
+        sample_interval: 1
+      Site_BT5537_20240824:
+        sample_interval: 1
+      Site_BT5537_20240826:
+        sample_interval: 1
+      Site_BT5537_20240827:
+        sample_interval: 1
+      Site_BT5537_20240829:
+        sample_interval: 1
+      Site_BT5537_20240830:
+        sample_interval: 1
+      Site_BT5537_20240920:
+        sample_interval: 1
+      Site_BT5537_20240923:
+        sample_interval: 1
+      Site_BT5537_20240924:
+        sample_interval: 1
+      Site_BT5537_20240930:
+        sample_interval: 1
+      Site_BT5537_20241015:
+        sample_interval: 1
+      Site_BT5537_20241018:
+        sample_interval: 1
+      Site_BT5537_20241020:
+        sample_interval: 1
+      Site_BT5537_20241021:
+        sample_interval: 1
+      Site_BT5537_20241023:
+        sample_interval: 1
+      Site_BT5537_20241024:
+        sample_interval: 1
+      Site_BT5537_20241028:
+        sample_interval: 1
+      Site_BT5537_20241030:
+        sample_interval: 1
+      Site_BT5537_20241104:
+        sample_interval: 1
+      Site_BT5537_20241109:
+        sample_interval: 1
+      Site_BT5537_20241111:
+        sample_interval: 1
+      Site_BT5537_20241113:
+        sample_interval: 1
+      Site_BT5537_20241115:
+        sample_interval: 1
+      Site_BT5537_20241116:
+        sample_interval: 1
+      Site_BT5537_20241120:
+        sample_interval: 1
+      Site_BT5537_20241121:
+        sample_interval: 1
+      Site_BT5537_20241122:
+        sample_interval: 1
+      Site_BT5537_20241123:
+        sample_interval: 1
+      Site_BT5537_20241128:
+        sample_interval: 1
+      Site_BT5537_20241130:
+        sample_interval: 1
+      Site_BT5537_20241202:
+        sample_interval: 1
+      Site_BT5537_20241204:
+        sample_interval: 1
+      Site_BT5537_20241205:
+        sample_interval: 1
+      Site_BT5537_20240519:
+        sample_interval: 1
+      Site_BT5537_20240526:
+        sample_interval: 1
+      Site_BT5537_20240608:
+        sample_interval: 1
+      Site_BT5537_20240616:
+        sample_interval: 1
+      Site_BT5537_20240623:
+        sample_interval: 1
+      Site_BT5537_20240722:
+        sample_interval: 1
+      Site_BT5537_20241013:
+        sample_interval: 1
+      Site_BT5537_20241125:
+        sample_interval: 1
+      Site_BT5537_20241203:
+        sample_interval: 1
+    BU7128:
+      Site_BU7128_20240605:
+        sample_interval: 1
+      Site_BU7128_20240606:
+        sample_interval: 1
+      Site_BU7128_20240621:
+        sample_interval: 1
+      Site_BU7128_20240622:
+        sample_interval: 1
+      Site_BU7128_20240623:
+        sample_interval: 1
+      Site_BU7128_20240624:
+        sample_interval: 1
+      Site_BU7128_20240717:
+        sample_interval: 1
+      Site_BU7128_20240720:
+        sample_interval: 1
+      Site_BU7128_20240723:
+        sample_interval: 1
+      Site_BU7128_20240724:
+        sample_interval: 1
+      Site_BU7128_20240730:
+        sample_interval: 1
+      Site_BU7128_20240804:
+        sample_interval: 1
+      Site_BU7128_20240811:
+        sample_interval: 1
+      Site_BU7128_20240812:
+        sample_interval: 1
+      Site_BU7128_20240813:
+        sample_interval: 1
+      Site_BU7128_20240814:
+        sample_interval: 1
+      Site_BU7128_20240815:
+        sample_interval: 1
+      Site_BU7128_20240816:
+        sample_interval: 1
+      Site_BU7128_20240817:
+        sample_interval: 1
+      Site_BU7128_20240818:
+        sample_interval: 1
+      Site_BU7128_20240819:
+        sample_interval: 1
+      Site_BU7128_20240820:
+        sample_interval: 1
+      Site_BU7128_20240821:
+        sample_interval: 1
+      Site_BU7128_20240823:
+        sample_interval: 1
+      Site_BU7128_20240824:
+        sample_interval: 1
+      Site_BU7128_20240903:
+        sample_interval: 1
+      Site_BU7128_20240906:
+        sample_interval: 1
+      Site_BU7128_20240907:
+        sample_interval: 1
+      Site_BU7128_20240908:
+        sample_interval: 1
+      Site_BU7128_20240910:
+        sample_interval: 1
+      Site_BU7128_20240921:
+        sample_interval: 1
+      Site_BU7128_20240923:
+        sample_interval: 1
+      Site_BU7128_20240924:
+        sample_interval: 1
+      Site_BU7128_20240925:
+        sample_interval: 1
+      Site_BU7128_20240926:
+        sample_interval: 1
+      Site_BU7128_20240928:
+        sample_interval: 1
+      Site_BU7128_20240929:
+        sample_interval: 1
+      Site_BU7128_20241009:
+        sample_interval: 1
+      Site_BU7128_20241010:
+        sample_interval: 1
+      Site_BU7128_20241013:
+        sample_interval: 1
+      Site_BU7128_20241015:
+        sample_interval: 1
+      Site_BU7128_20241016:
+        sample_interval: 1
+      Site_BU7128_20241020:
+        sample_interval: 1
+      Site_BU7128_20241022:
+        sample_interval: 1
+      Site_BU7128_20241026:
+        sample_interval: 1
+      Site_BU7128_20241030:
+        sample_interval: 1
+      Site_BU7128_20241031:
+        sample_interval: 1
+      Site_BU7128_20241101:
+        sample_interval: 1
+      Site_BU7128_20241102:
+        sample_interval: 1
+      Site_BU7128_20241105:
+        sample_interval: 1
+      Site_BU7128_20241107:
+        sample_interval: 1
+      Site_BU7128_20241108:
+        sample_interval: 1
+      Site_BU7128_20241110:
+        sample_interval: 1
+      Site_BU7128_20241114:
+        sample_interval: 1
+      Site_BU7128_20241115:
+        sample_interval: 1
+      Site_BU7128_20241119:
+        sample_interval: 1
+      Site_BU7128_20241120:
+        sample_interval: 1
+      Site_BU7128_20241122:
+        sample_interval: 1
+      Site_BU7128_20241128:
+        sample_interval: 1
+      Site_BU7128_20241201:
+        sample_interval: 1
+      Site_BU7128_20241203:
+        sample_interval: 1
+      Site_BU7128_20241209:
+        sample_interval: 1
+      Site_BU7128_20241210:
+        sample_interval: 1
+      Site_BU7128_20241218:
+        sample_interval: 1
+      Site_BU7128_20241219:
+        sample_interval: 1
+      Site_BU7128_20241221:
+        sample_interval: 1
+      Site_BU7128_20241231:
+        sample_interval: 1
+      Site_BU7128_20240615:
+        sample_interval: 1
+      Site_BU7128_20240618:
+        sample_interval: 1
+      Site_BU7128_20240619:
+        sample_interval: 1
+      Site_BU7128_20240718:
+        sample_interval: 1
+      Site_BU7128_20240719:
+        sample_interval: 1
+      Site_BU7128_20240725:
+        sample_interval: 1
+      Site_BU7128_20240726:
+        sample_interval: 1
+      Site_BU7128_20240727:
+        sample_interval: 1
+      Site_BU7128_20240728:
+        sample_interval: 1
+      Site_BU7128_20240729:
+        sample_interval: 1
+      Site_BU7128_20240806:
+        sample_interval: 1
+      Site_BU7128_20240809:
+        sample_interval: 1
+      Site_BU7128_20240810:
+        sample_interval: 1
+      Site_BU7128_20240822:
+        sample_interval: 1
+      Site_BU7128_20241017:
+        sample_interval: 1
+      Site_BU7128_20241018:
+        sample_interval: 1
+      Site_BU7128_20241019:
+        sample_interval: 1
+      Site_BU7128_20241021:
+        sample_interval: 1
+      Site_BU7128_20241103:
+        sample_interval: 1
+      Site_BU7128_20241104:
+        sample_interval: 1
+      Site_BU7128_20241116:
+        sample_interval: 1
+      Site_BU7128_20241125:
+        sample_interval: 1
+      Site_BU7128_20241207:
+        sample_interval: 1
+      Site_BU7128_20241208:
+        sample_interval: 1
+      Site_BU7128_20241211:
+        sample_interval: 1
+      Site_BU7128_20241213:
+        sample_interval: 1
+      Site_BU7128_20241223:
+        sample_interval: 1
+      Site_BU7128_20241225:
+        sample_interval: 1
+    C29102:
+      Site_C29102_20240909:
+        sample_interval: 1
+      Site_C29102_20240910:
+        sample_interval: 1
+      Site_C29102_20240924:
+        sample_interval: 1
+      Site_C29102_20241010:
+        sample_interval: 1
+      Site_C29102_20241013:
+        sample_interval: 1
+      Site_C29102_20241112:
+        sample_interval: 1
+      Site_C29102_20241020:
+        sample_interval: 1
+      Site_C29102_20241102:
+        sample_interval: 1
+      Site_C29102_20241217:
+        sample_interval: 1
+      Site_C29102_20241225:
+        sample_interval: 1
+      Site_C29102_20250117:
+        sample_interval: 1
+      Site_C29102_20250118:
+        sample_interval: 1
+      Site_C29102_20250119:
+        sample_interval: 1
+      Site_C29102_20250120:
+        sample_interval: 1
+      Site_C29102_20250123:
+        sample_interval: 1
+      Site_C29102_20250126:
+        sample_interval: 1
+    C72761:
+      Site_C72761_20240731:
+        sample_interval: 1
+      Site_C72761_20240802:
+        sample_interval: 1
+      Site_C72761_20240806:
+        sample_interval: 1
+      Site_C72761_20240810:
+        sample_interval: 1
+      Site_C72761_20240811:
+        sample_interval: 1
+      Site_C72761_20240813:
+        sample_interval: 1
+      Site_C72761_20240814:
+        sample_interval: 1
+      Site_C72761_20240817:
+        sample_interval: 1
+      Site_C72761_20240818:
+        sample_interval: 1
+      Site_C72761_20240819:
+        sample_interval: 1
+      Site_C72761_20240820:
+        sample_interval: 1
+      Site_C72761_20240828:
+        sample_interval: 1
+      Site_C72761_20240903:
+        sample_interval: 1
+      Site_C72761_20240904:
+        sample_interval: 1
+      Site_C72761_20240906:
+        sample_interval: 1
+      Site_C72761_20240907:
+        sample_interval: 1
+      Site_C72761_20240908:
+        sample_interval: 1
+      Site_C72761_20240910:
+        sample_interval: 1
+      Site_C72761_20240912:
+        sample_interval: 1
+      Site_C72761_20240913:
+        sample_interval: 1
+      Site_C72761_20240914:
+        sample_interval: 1
+      Site_C72761_20240915:
+        sample_interval: 1
+      Site_C72761_20240917:
+        sample_interval: 1
+      Site_C72761_20240918:
+        sample_interval: 1
+      Site_C72761_20240920:
+        sample_interval: 1
+      Site_C72761_20240921:
+        sample_interval: 1
+      Site_C72761_20240922:
+        sample_interval: 1
+      Site_C72761_20240923:
+        sample_interval: 1
+      Site_C72761_20240924:
+        sample_interval: 1
+      Site_C72761_20240925:
+        sample_interval: 1
+      Site_C72761_20240927:
+        sample_interval: 1
+      Site_C72761_20240928:
+        sample_interval: 1
+      Site_C72761_20240929:
+        sample_interval: 1
+      Site_C72761_20241113:
+        sample_interval: 1
+      Site_C72761_20241119:
+        sample_interval: 1
+      Site_C72761_20241121:
+        sample_interval: 1
+      Site_C72761_20241130:
+        sample_interval: 1
+      Site_C72761_20241203:
+        sample_interval: 1
+      Site_C72761_20241209:
+        sample_interval: 1
+      Site_C72761_20241211:
+        sample_interval: 1
+      Site_C72761_20241212:
+        sample_interval: 1
+      Site_C72761_20241215:
+        sample_interval: 1
+      Site_C72761_20241221:
+        sample_interval: 1
+      Site_C72761_20240812:
+        sample_interval: 1
+      Site_C72761_20240909:
+        sample_interval: 1
+      Site_C72761_20240916:
+        sample_interval: 1
+      Site_C72761_20240919:
+        sample_interval: 1
+      Site_C72761_20240926:
+        sample_interval: 1
+      Site_C72761_20241017:
+        sample_interval: 1
+      Site_C72761_20241114:
+        sample_interval: 1
+      Site_C72761_20241115:
+        sample_interval: 1
+      Site_C72761_20241116:
+        sample_interval: 1
+      Site_C72761_20241117:
+        sample_interval: 1
+      Site_C72761_20241118:
+        sample_interval: 1
+      Site_C72761_20241120:
+        sample_interval: 1
+      Site_C72761_20241122:
+        sample_interval: 1
+      Site_C72761_20241123:
+        sample_interval: 1
+      Site_C72761_20241124:
+        sample_interval: 1
+      Site_C72761_20241129:
+        sample_interval: 1
+      Site_C72761_20241202:
+        sample_interval: 1
+      Site_C72761_20241206:
+        sample_interval: 1
+      Site_C72761_20241210:
+        sample_interval: 1
+    CE5350:
+      Site_CE5350_20240906:
+        sample_interval: 1
+      Site_CE5350_20240907:
+        sample_interval: 1
+      Site_CE5350_20240915:
+        sample_interval: 1
+      Site_CE5350_20240917:
+        sample_interval: 1
+      Site_CE5350_20240921:
+        sample_interval: 1
+      Site_CE5350_20240923:
+        sample_interval: 1
+      Site_CE5350_20240926:
+        sample_interval: 1
+      Site_CE5350_20240928:
+        sample_interval: 1
+      Site_CE5350_20240930:
+        sample_interval: 1
+      Site_CE5350_20241002:
+        sample_interval: 1
+      Site_CE5350_20241012:
+        sample_interval: 1
+      Site_CE5350_20241102:
+        sample_interval: 1
+      Site_CE5350_20241104:
+        sample_interval: 1
+      Site_CE5350_20241111:
+        sample_interval: 1
+      Site_CE5350_20241113:
+        sample_interval: 1
+      Site_CE5350_20241114:
+        sample_interval: 1
+      Site_CE5350_20241116:
+        sample_interval: 1
+      Site_CE5350_20241117:
+        sample_interval: 1
+      Site_CE5350_20241118:
+        sample_interval: 1
+      Site_CE5350_20241119:
+        sample_interval: 1
+      Site_CE5350_20241120:
+        sample_interval: 1
+      Site_CE5350_20241124:
+        sample_interval: 1
+      Site_CE5350_20241126:
+        sample_interval: 1
+      Site_CE5350_20241127:
+        sample_interval: 1
+      Site_CE5350_20241129:
+        sample_interval: 1
+      Site_CE5350_20241130:
+        sample_interval: 1
+      Site_CE5350_20241203:
+        sample_interval: 1
+      Site_CE5350_20241204:
+        sample_interval: 1
+      Site_CE5350_20241206:
+        sample_interval: 1
+      Site_CE5350_20241208:
+        sample_interval: 1
+      Site_CE5350_20241209:
+        sample_interval: 1
+      Site_CE5350_20241212:
+        sample_interval: 1
+      Site_CE5350_20241214:
+        sample_interval: 1
+      Site_CE5350_20241222:
+        sample_interval: 1
+      Site_CE5350_20241224:
+        sample_interval: 1
+      Site_CE5350_20241225:
+        sample_interval: 1
+      Site_CE5350_20241229:
+        sample_interval: 1
+      Site_CE5350_20241231:
+        sample_interval: 1
+      Site_CE5350_20250103:
+        sample_interval: 1
+      Site_CE5350_20250108:
+        sample_interval: 1
+      Site_CE5350_20250109:
+        sample_interval: 1
+      Site_CE5350_20240904:
+        sample_interval: 1
+      Site_CE5350_20240927:
+        sample_interval: 1
+      Site_CE5350_20241015:
+        sample_interval: 1
+      Site_CE5350_20241202:
+        sample_interval: 1
+      Site_CE5350_20241207:
+        sample_interval: 1
+      Site_CE5350_20241215:
+        sample_interval: 1
+      Site_CE5350_20241223:
+        sample_interval: 1
+      Site_CE5350_20241230:
+        sample_interval: 1
+      Site_CE5350_20250127:
+        sample_interval: 1
+      Site_CE5350_20250130:
+        sample_interval: 1
+      Site_CE5350_20250208:
+        sample_interval: 1
+      Site_CE5350_20250209:
+        sample_interval: 1
+      Site_CE5350_20250210:
+        sample_interval: 1
+    EA6512:
+      Site_EA6512_20240616:
+        sample_interval: 1
+      Site_EA6512_20240626:
+        sample_interval: 1
+      Site_EA6512_20240627:
+        sample_interval: 1
+      Site_EA6512_20240703:
+        sample_interval: 1
+      Site_EA6512_20240704:
+        sample_interval: 1
+      Site_EA6512_20240705:
+        sample_interval: 1
+      Site_EA6512_20240707:
+        sample_interval: 1
+      Site_EA6512_20240709:
+        sample_interval: 1
+      Site_EA6512_20240710:
+        sample_interval: 1
+      Site_EA6512_20240724:
+        sample_interval: 1
+      Site_EA6512_20240731:
+        sample_interval: 1
+      Site_EA6512_20240806:
+        sample_interval: 1
+      Site_EA6512_20240808:
+        sample_interval: 1
+      Site_EA6512_20240810:
+        sample_interval: 1
+      Site_EA6512_20240811:
+        sample_interval: 1
+      Site_EA6512_20240814:
+        sample_interval: 1
+      Site_EA6512_20240815:
+        sample_interval: 1
+      Site_EA6512_20240908:
+        sample_interval: 1
+      Site_EA6512_20240919:
+        sample_interval: 1
+      Site_EA6512_20241028:
+        sample_interval: 1
+      Site_EA6512_20241105:
+        sample_interval: 1
+      Site_EA6512_20241106:
+        sample_interval: 1
+      Site_EA6512_20241108:
+        sample_interval: 1
+      Site_EA6512_20241110:
+        sample_interval: 1
+      Site_EA6512_20241124:
+        sample_interval: 1
+      Site_EA6512_20241208:
+        sample_interval: 1
+      Site_EA6512_20241213:
+        sample_interval: 1
+      Site_EA6512_20241216:
+        sample_interval: 1
+      Site_EA6512_20241227:
+        sample_interval: 1
+      Site_EA6512_20250105:
+        sample_interval: 1
+      Site_EA6512_20250109:
+        sample_interval: 1
+    EG5796:
+      Site_EG5796_20240901:
+        sample_interval: 1
+      Site_EG5796_20240904:
+        sample_interval: 1
+      Site_EG5796_20240905:
+        sample_interval: 1
+      Site_EG5796_20240906:
+        sample_interval: 1
+      Site_EG5796_20240908:
+        sample_interval: 1
+      Site_EG5796_20240910:
+        sample_interval: 1
+      Site_EG5796_20240914:
+        sample_interval: 1
+      Site_EG5796_20240921:
+        sample_interval: 1
+      Site_EG5796_20240922:
+        sample_interval: 1
+      Site_EG5796_20240923:
+        sample_interval: 1
+      Site_EG5796_20240925:
+        sample_interval: 1
+      Site_EG5796_20240927:
+        sample_interval: 1
+      Site_EG5796_20241017:
+        sample_interval: 1
+      Site_EG5796_20241019:
+        sample_interval: 1
+      Site_EG5796_20241020:
+        sample_interval: 1
+      Site_EG5796_20241021:
+        sample_interval: 1
+      Site_EG5796_20241022:
+        sample_interval: 1
+      Site_EG5796_20241007:
+        sample_interval: 1
+      Site_EG5796_20241026:
+        sample_interval: 1
+    EB3723:
+      Site_EB3723_20240715:
+        sample_interval: 1
+      Site_EB3723_20240727:
+        sample_interval: 1
+      Site_EB3723_20240728:
+        sample_interval: 1
+      Site_EB3723_20240730:
+        sample_interval: 1
+      Site_EB3723_20240731:
+        sample_interval: 1
+      Site_EB3723_20240803:
+        sample_interval: 1
+      Site_EB3723_20240806:
+        sample_interval: 1
+      Site_EB3723_20240807:
+        sample_interval: 1
+      Site_EB3723_20240808:
+        sample_interval: 1
+      Site_EB3723_20240810:
+        sample_interval: 1
+      Site_EB3723_20240814:
+        sample_interval: 1
+      Site_EB3723_20240818:
+        sample_interval: 1
+      Site_EB3723_20240820:
+        sample_interval: 1
+      Site_EB3723_20240823:
+        sample_interval: 1
+      Site_EB3723_20240826:
+        sample_interval: 1
+      Site_EB3723_20240830:
+        sample_interval: 1
+      Site_EB3723_20240903:
+        sample_interval: 1
+      Site_EB3723_20240904:
+        sample_interval: 1
+      Site_EB3723_20241109:
+        sample_interval: 1
+      Site_EB3723_20241120:
+        sample_interval: 1
+      Site_EB3723_20241121:
+        sample_interval: 1
+      Site_EB3723_20241223:
+        sample_interval: 1
+      Site_EB3723_20241225:
+        sample_interval: 1
+      Site_EB3723_20241226:
+        sample_interval: 1
+      Site_EB3723_20241227:
+        sample_interval: 1
+      Site_EB3723_20241230:
+        sample_interval: 1
+      Site_EB3723_20241231:
+        sample_interval: 1
+    EB8639:
+      Site_EB8639_20241130:
+        sample_interval: 1
+    EF6208:
+      Site_EF6208_20250104:
+        sample_interval: 1
+  Beijing_hdflow_driving_TollStation:
+    AB7019:
+      Site_AB7019_20240801:
+        sample_interval: 1
+      Site_AB7019_20240802:
+        sample_interval: 1
+      Site_AB7019_20240803:
+        sample_interval: 1
+      Site_AB7019_20240804:
+        sample_interval: 1
+      Site_AB7019_20240805:
+        sample_interval: 1
+      Site_AB7019_20240808:
+        sample_interval: 1
+      Site_AB7019_20240810:
+        sample_interval: 1
+      Site_AB7019_20240813:
+        sample_interval: 1
+      Site_AB7019_20240814:
+        sample_interval: 1
+      Site_AB7019_20240815:
+        sample_interval: 1
+      Site_AB7019_20240816:
+        sample_interval: 1
+      Site_AB7019_20240817:
+        sample_interval: 1
+      Site_AB7019_20240818:
+        sample_interval: 1
+      Site_AB7019_20240819:
+        sample_interval: 1
+      Site_AB7019_20241003:
+        sample_interval: 1
+      Site_AB7019_20241004:
+        sample_interval: 1
+      Site_AB7019_20241005:
+        sample_interval: 1
+      Site_AB7019_20241007:
+        sample_interval: 1
+      Site_AB7019_20240728:
+        sample_interval: 1
+      Site_AB7019_20240807:
+        sample_interval: 1
+      Site_AB7019_20240809:
+        sample_interval: 1
+      Site_AB7019_20240811:
+        sample_interval: 1
+      Site_AB7019_20240820:
+        sample_interval: 1
+      Site_AB7019_20240821:
+        sample_interval: 1
+      Site_AB7019_20240822:
+        sample_interval: 1
+      Site_AB7019_20240823:
+        sample_interval: 1
+      Site_AB7019_20240825:
+        sample_interval: 1
+      Site_AB7019_20240826:
+        sample_interval: 1
+      Site_AB7019_20240828:
+        sample_interval: 1
+      Site_AB7019_20240829:
+        sample_interval: 1
+      Site_AB7019_20240830:
+        sample_interval: 1
+      Site_AB7019_20240831:
+        sample_interval: 1
+      Site_AB7019_20240901:
+        sample_interval: 1
+      Site_AB7019_20240917:
+        sample_interval: 1
+      Site_AB7019_20240924:
+        sample_interval: 1
+      Site_AB7019_20240930:
+        sample_interval: 1
+      Site_AB7019_20241002:
+        sample_interval: 1
+      Site_AB7019_20241008:
+        sample_interval: 1
+      Site_AB7019_20241013:
+        sample_interval: 1
+      Site_AB7019_20241015:
+        sample_interval: 1
+      Site_AB7019_20241017:
+        sample_interval: 1
+      Site_AB7019_20241108:
+        sample_interval: 1
+      Site_AB7019_20241128:
+        sample_interval: 1
+      Site_AB7019_20241217:
+        sample_interval: 1
+      Site_AB7019_20250103:
+        sample_interval: 1
+    AY9091:
+      Site_AY9091_20240522:
+        sample_interval: 1
+    C72761:
+      Site_C72761_20240820:
+        sample_interval: 1
+      Site_C72761_20240822:
+        sample_interval: 1
+      Site_C72761_20240807:
+        sample_interval: 1
+      Site_C72761_20240813:
+        sample_interval: 1
+    CE5350:
+      Site_CE5350_20240904:
+        sample_interval: 1
+      Site_CE5350_20240906:
+        sample_interval: 1
+      Site_CE5350_20240908:
+        sample_interval: 1
+      Site_CE5350_20240911:
+        sample_interval: 1
+      Site_CE5350_20240929:
+        sample_interval: 1
+      Site_CE5350_20240907:
+        sample_interval: 1
+      Site_CE5350_20240921:
+        sample_interval: 1
+    EA6512:
+      Site_EA6512_20240626:
+        sample_interval: 1
+    EB8639:
+      Site_EB8639_20240630:
+        sample_interval: 1
+      Site_EB8639_20241130:
+        sample_interval: 1
+    AF0511:
+      Site_AF0511_20240430:
+        sample_interval: 1
+      Site_AF0511_20240526:
+        sample_interval: 1
+      Site_AF0511_20240527:
+        sample_interval: 1
+      Site_AF0511_20240528:
+        sample_interval: 1
+      Site_AF0511_20240708:
+        sample_interval: 1
+      Site_AF0511_20240710:
+        sample_interval: 1
+      Site_AF0511_20240712:
+        sample_interval: 1
+      Site_AF0511_20240801:
+        sample_interval: 1
+      Site_AF0511_20240808:
+        sample_interval: 1
+      Site_AF0511_20240809:
+        sample_interval: 1
+      Site_AF0511_20240821:
+        sample_interval: 1
+      Site_AF0511_20240826:
+        sample_interval: 1
+      Site_AF0511_20240908:
+        sample_interval: 1
+      Site_AF0511_20241008:
+        sample_interval: 1
+      Site_AF0511_20241108:
+        sample_interval: 1
+      Site_AF0511_20241109:
+        sample_interval: 1
+      Site_AF0511_20241111:
+        sample_interval: 1
+      Site_AF0511_20241112:
+        sample_interval: 1
+      Site_AF0511_20241206:
+        sample_interval: 1
+    BT0307:
+      Site_BT0307_20240511:
+        sample_interval: 1
+      Site_BT0307_20240512:
+        sample_interval: 1
+      Site_BT0307_20240622:
+        sample_interval: 1
+      Site_BT0307_20240626:
+        sample_interval: 1
+      Site_BT0307_20240627:
+        sample_interval: 1
+      Site_BT0307_20240706:
+        sample_interval: 1
+      Site_BT0307_20240708:
+        sample_interval: 1
+      Site_BT0307_20240720:
+        sample_interval: 1
+    EG5796:
+      Site_EG5796_20240905:
+        sample_interval: 1
+      Site_EG5796_20241007:
+        sample_interval: 1
+  Beijing_hdflow_driving_build_area:
+    AB7019:
+      Site_AB7019_20241012:
+        sample_interval: 1
+      Site_AB7019_20241017:
+        sample_interval: 1
+      Site_AB7019_20240808:
+        sample_interval: 1
+      Site_AB7019_20240810:
+        sample_interval: 1
+      Site_AB7019_20240821:
+        sample_interval: 1
+      Site_AB7019_20240822:
+        sample_interval: 1
+      Site_AB7019_20240824:
+        sample_interval: 1
+      Site_AB7019_20240825:
+        sample_interval: 1
+      Site_AB7019_20240826:
+        sample_interval: 1
+      Site_AB7019_20240828:
+        sample_interval: 1
+      Site_AB7019_20240916:
+        sample_interval: 1
+      Site_AB7019_20240924:
+        sample_interval: 1
+      Site_AB7019_20240926:
+        sample_interval: 1
+      Site_AB7019_20240927:
+        sample_interval: 1
+      Site_AB7019_20240930:
+        sample_interval: 1
+      Site_AB7019_20241002:
+        sample_interval: 1
+      Site_AB7019_20241003:
+        sample_interval: 1
+      Site_AB7019_20241004:
+        sample_interval: 1
+      Site_AB7019_20241005:
+        sample_interval: 1
+      Site_AB7019_20241006:
+        sample_interval: 1
+      Site_AB7019_20241011:
+        sample_interval: 1
+      Site_AB7019_20241013:
+        sample_interval: 1
+      Site_AB7019_20241015:
+        sample_interval: 1
+      Site_AB7019_20241018:
+        sample_interval: 1
+      Site_AB7019_20241020:
+        sample_interval: 1
+      Site_AB7019_20241026:
+        sample_interval: 1
+      Site_AB7019_20241027:
+        sample_interval: 1
+      Site_AB7019_20241104:
+        sample_interval: 1
+      Site_AB7019_20241106:
+        sample_interval: 1
+      Site_AB7019_20241107:
+        sample_interval: 1
+      Site_AB7019_20241108:
+        sample_interval: 1
+      Site_AB7019_20241110:
+        sample_interval: 1
+      Site_AB7019_20241111:
+        sample_interval: 1
+      Site_AB7019_20241112:
+        sample_interval: 1
+      Site_AB7019_20241113:
+        sample_interval: 1
+      Site_AB7019_20241114:
+        sample_interval: 1
+      Site_AB7019_20241115:
+        sample_interval: 1
+      Site_AB7019_20241116:
+        sample_interval: 1
+      Site_AB7019_20241118:
+        sample_interval: 1
+      Site_AB7019_20241119:
+        sample_interval: 1
+      Site_AB7019_20241120:
+        sample_interval: 1
+      Site_AB7019_20241121:
+        sample_interval: 1
+      Site_AB7019_20241122:
+        sample_interval: 1
+      Site_AB7019_20241123:
+        sample_interval: 1
+      Site_AB7019_20241124:
+        sample_interval: 1
+      Site_AB7019_20241126:
+        sample_interval: 1
+      Site_AB7019_20241128:
+        sample_interval: 1
+      Site_AB7019_20241217:
+        sample_interval: 1
+      Site_AB7019_20241218:
+        sample_interval: 1
+      Site_AB7019_20241219:
+        sample_interval: 1
+      Site_AB7019_20241220:
+        sample_interval: 1
+      Site_AB7019_20241222:
+        sample_interval: 1
+      Site_AB7019_20241223:
+        sample_interval: 1
+      Site_AB7019_20241224:
+        sample_interval: 1
+      Site_AB7019_20241226:
+        sample_interval: 1
+      Site_AB7019_20241227:
+        sample_interval: 1
+      Site_AB7019_20241228:
+        sample_interval: 1
+      Site_AB7019_20241229:
+        sample_interval: 1
+      Site_AB7019_20250104:
+        sample_interval: 1
+      Site_AB7019_20250105:
+        sample_interval: 1
+      Site_AB7019_20250107:
+        sample_interval: 1
+      Site_AB7019_20250108:
+        sample_interval: 1
+      Site_AB7019_20250114:
+        sample_interval: 1
+      Site_AB7019_20250115:
+        sample_interval: 1
+      Site_AB7019_20250116:
+        sample_interval: 1
+      Site_AB7019_20250117:
+        sample_interval: 1
+      Site_AB7019_20250118:
+        sample_interval: 1
+      Site_AB7019_20250119:
+        sample_interval: 1
+      Site_AB7019_20250120:
+        sample_interval: 1
+      Site_AB7019_20250121:
+        sample_interval: 1
+      Site_AB7019_20250123:
+        sample_interval: 1
+      Site_AB7019_20250125:
+        sample_interval: 1
+      Site_AB7019_20250126:
+        sample_interval: 1
+    AF0511:
+      Site_AF0511_20241022:
+        sample_interval: 1
+      Site_AF0511_20241031:
+        sample_interval: 1
+      Site_AF0511_20241013:
+        sample_interval: 1
+      Site_AF0511_20241014:
+        sample_interval: 1
+      Site_AF0511_20241015:
+        sample_interval: 1
+      Site_AF0511_20241017:
+        sample_interval: 1
+      Site_AF0511_20241024:
+        sample_interval: 1
+    AY9091:
+      Site_AY9091_20241010:
+        sample_interval: 1
+      Site_AY9091_20241031:
+        sample_interval: 1
+    BT5537:
+      Site_BT5537_20241008:
+        sample_interval: 1
+      Site_BT5537_20241010:
+        sample_interval: 1
+      Site_BT5537_20241022:
+        sample_interval: 1
+      Site_BT5537_20241023:
+        sample_interval: 1
+      Site_BT5537_20241024:
+        sample_interval: 1
+      Site_BT5537_20241025:
+        sample_interval: 1
+      Site_BT5537_20241031:
+        sample_interval: 1
+      Site_BT5537_20241013:
+        sample_interval: 1
+      Site_BT5537_20241026:
+        sample_interval: 1
+    BU7128:
+      Site_BU7128_20241009:
+        sample_interval: 1
+      Site_BU7128_20241010:
+        sample_interval: 1
+      Site_BU7128_20241023:
+        sample_interval: 1
+      Site_BU7128_20241024:
+        sample_interval: 1
+      Site_BU7128_20241026:
+        sample_interval: 1
+      Site_BU7128_20241031:
+        sample_interval: 1
+      Site_BU7128_20241013:
+        sample_interval: 1
+    C29102:
+      Site_C29102_20241010:
+        sample_interval: 1
+      Site_C29102_20241015:
+        sample_interval: 1
+    CE5350:
+      Site_CE5350_20241001:
+        sample_interval: 1
+      Site_CE5350_20241012:
+        sample_interval: 1
+      Site_CE5350_20241023:
+        sample_interval: 1
+      Site_CE5350_20241031:
+        sample_interval: 1
+      Site_CE5350_20241013:
+        sample_interval: 1
+    EB3723:
+      Site_EB3723_20241007:
+        sample_interval: 1
+      Site_EB3723_20241008:
+        sample_interval: 1
+      Site_EB3723_20241010:
+        sample_interval: 1
+      Site_EB3723_20241015:
+        sample_interval: 1
+      Site_EB3723_20241020:
+        sample_interval: 1
+      Site_EB3723_20241021:
+        sample_interval: 1
+      Site_EB3723_20241022:
+        sample_interval: 1
+      Site_EB3723_20241023:
+        sample_interval: 1
+      Site_EB3723_20241024:
+        sample_interval: 1
+      Site_EB3723_20241012:
+        sample_interval: 1
+    EB8639:
+      Site_EB8639_20241015:
+        sample_interval: 1
+      Site_EB8639_20241022:
+        sample_interval: 1
+      Site_EB8639_20241020:
+        sample_interval: 1
+      Site_EB8639_20241021:
+        sample_interval: 1
+      Site_EB8639_20241025:
+        sample_interval: 1
+    EG5796:
+      Site_EG5796_20241023:
+        sample_interval: 1
+      Site_EG5796_20241025:
+        sample_interval: 1
+      Site_EG5796_20241013:
+        sample_interval: 1
+      Site_EG5796_20241021:
+        sample_interval: 1
+      Site_EG5796_20241022:
+        sample_interval: 1
+    C72761:
+      Site_C72761_20241022:
+        sample_interval: 1
+    EA6512:
+      Site_EA6512_20241015:
+        sample_interval: 1
+      Site_EA6512_20241019:
+        sample_interval: 1
+      Site_EA6512_20241022:
+        sample_interval: 1
+      Site_EA6512_20241024:
+        sample_interval: 1
+      Site_EA6512_20241025:
+        sample_interval: 1
+  Beijing_hdflow_driving_test_track:
+    C29102:
+      Site_C29102_20240827:
+        sample_interval: 1
+      Site_C29102_20240828:
+        sample_interval: 1
+      Site_C29102_20240829:
+        sample_interval: 1
+      Site_C29102_20240830:
+        sample_interval: 1
+    C72761:
+      Site_C72761_20241109:
+        sample_interval: 1
+      Site_C72761_20241111:
+        sample_interval: 1
+      Site_C72761_20241112:
+        sample_interval: 1
+      Site_C72761_20241223:
+        sample_interval: 1
+      Site_C72761_20241224:
+        sample_interval: 1
+      Site_C72761_20241225:
+        sample_interval: 1
+      Site_C72761_20241226:
+        sample_interval: 1
+      Site_C72761_20241227:
+        sample_interval: 1
+    EB8639:
+      Site_EB8639_20241107:
+        sample_interval: 1
+      Site_EB8639_20241108:
+        sample_interval: 1
+      Site_EB8639_20241109:
+        sample_interval: 1
+      Site_EB8639_20241110:
+        sample_interval: 1
+      Site_EB8639_20241111:
+        sample_interval: 1
+      Site_EB8639_20241112:
+        sample_interval: 1
+  Beijing_hdflow_driving_Large_vehicle_obstruction:
+    C72761:
+      Site_C72761_20240903:
+        sample_interval: 1
+      Site_C72761_20240930:
+        sample_interval: 1
+    EB3723:
+      Site_EB3723_20240829:
+        sample_interval: 1
+    EB8639:
+      Site_EB8639_20240705:
+        sample_interval: 1
+  Beijing_hdflow_driving_test_field:
+    AB7019:
+      Site_AB7019_20250227:
+        sample_interval: 1
+      Site_AB7019_20250228:
+        sample_interval: 1
+      Site_AB7019_20250303:
+        sample_interval: 1
+      Site_AB7019_20250304:
+        sample_interval: 1
+      Site_AB7019_20250305:
+        sample_interval: 1
+      Site_AB7019_20250306:
+        sample_interval: 1
+      Site_AB7019_20250307:
+        sample_interval: 1
+      Site_AB7019_20250308:
+        sample_interval: 1
+      Site_AB7019_20250310:
+        sample_interval: 1
+    C72761:
+      Site_C72761_20241216:
+        sample_interval: 1
+      Site_C72761_20241217:
+        sample_interval: 1
+      Site_C72761_20241218:
+        sample_interval: 1
+      Site_C72761_20241219:
+        sample_interval: 1
+      Site_C72761_20241220:
+        sample_interval: 1
+      Site_C72761_20241230:
+        sample_interval: 1
+      Site_C72761_20241231:
+        sample_interval: 1
+      Site_C72761_20250102:
+        sample_interval: 1
+    CK3035:
+      Site_CK3035_20250319:
+        sample_interval: 1
+    EB8639:
+      Site_EB8639_20241113:
+        sample_interval: 1
+      Site_EB8639_20241114:
+        sample_interval: 1
+      Site_EB8639_20241115:
+        sample_interval: 1
+      Site_EB8639_20241216:
+        sample_interval: 1
+      Site_EB8639_20241217:
+        sample_interval: 1
+      Site_EB8639_20241218:
+        sample_interval: 1
+      Site_EB8639_20241219:
+        sample_interval: 1
+      Site_EB8639_20241220:
+        sample_interval: 1
+      Site_EB8639_20241225:
+        sample_interval: 1
+      Site_EB8639_20241226:
+        sample_interval: 1
+      Site_EB8639_20241227:
+        sample_interval: 1
+      Site_EB8639_20241230:
+        sample_interval: 1
+      Site_EB8639_20241231:
+        sample_interval: 1
+      Site_EB8639_20250102:
+        sample_interval: 1
+    EF6208:
+      Site_EF6208_20250227:
+        sample_interval: 1
+      Site_EF6208_20250228:
+        sample_interval: 1
+      Site_EF6208_20250304:
+        sample_interval: 1
+      Site_EF6208_20250305:
+        sample_interval: 1
+      Site_EF6208_20250306:
+        sample_interval: 1
+      Site_EF6208_20250307:
+        sample_interval: 1
+
+driving_o1_eval:
+  Beijing_o1_eval:
+    v11_release_20250501:
+      eval_merge_20250424161709_540470_20250424_161712_685:
+        sample_interval: 5
+      eval_merge_20250424161954_379654_20250424_161957_621:
+        sample_interval: 5
+      eval_merge_20250424175854_366243_20250424_175857_483:
+        sample_interval: 5
+      eval_merge_20250424225558_083436_20250424_225601_298:
+        sample_interval: 1
+
+driving_o1_training:
+  Beijing_o1_train:
+    v11_release_20250501_18:
+      train_merge_20250416222053_957484_20250416_222058_996:
+        sample_interval: 1
+      train_merge_20250416222430_535382_20250416_222436_565:
+        sample_interval: 1
+      train_merge_20250417111454_541653_20250417_111502_219:
+        sample_interval: 1
+      train_merge_20250419213007_093655_20250421_102952_91:
+        sample_interval: 1
+      train_merge_20250419213631_601761_20250419_213638_202:
+        sample_interval: 1
+      train_merge_20250419214008_445269_20250419_214015_72:
+        sample_interval: 1
+      train_merge_20250419214506_633461_20250421_103816_480:
+        sample_interval: 1
+      train_merge_20250419215007_047141_20250419_215016_511:
+        sample_interval: 1
+      train_merge_20250419215508_664764_20250421_104038_91:
+        sample_interval: 1
+      train_merge_20250419220006_330343_20250421_104517_44:
+        sample_interval: 1
+      train_merge_20250419220506_134682_20250419_220514_501:
+        sample_interval: 1
+      train_merge_20250419221005_171280_20250419_221012_575:
+        sample_interval: 1
+      train_merge_20250419221506_487381_20250419_221513_947:
+        sample_interval: 1
+      train_merge_20250419222004_082986_20250419_222013_747:
+        sample_interval: 1
+      train_merge_20250419222505_531004_20250419_222510_916:
+        sample_interval: 1
+      train_merge_20250419223009_702404_20250421_104544_181:
+        sample_interval: 1
+      train_merge_20250419223505_248931_20250419_223513_14:
+        sample_interval: 1
+      train_merge_20250419224005_337146_20250419_224015_38:
+        sample_interval: 1
+      train_merge_20250419224504_270292_20250419_224513_910:
+        sample_interval: 1
+      train_merge_20250419225006_785200_20250421_104608_399:
+        sample_interval: 1
+      train_merge_20250419225504_509851_20250421_104630_201:
+        sample_interval: 1
+      train_merge_20250419230009_175101_20250421_104656_198:
+        sample_interval: 1
+      train_merge_20250419230505_419240_20250421_104721_176:
+        sample_interval: 1
+      train_merge_20250419231006_894026_20250419_231010_498:
+        sample_interval: 1
+      train_merge_20250419231505_286813_20250419_231512_232:
+        sample_interval: 1
+      train_merge_20250419232004_970539_20250419_232010_56:
+        sample_interval: 1
+      train_merge_20250419232505_095111_20250421_104744_103:
+        sample_interval: 1
+      train_merge_20250419233006_555660_20250421_104824_789:
+        sample_interval: 1
+      train_merge_20250419233509_403175_20250419_233515_522:
+        sample_interval: 1
+      train_merge_20250419234004_546463_20250419_234007_587:
+        sample_interval: 1
+      train_merge_20250419234505_503665_20250419_234514_402:
+        sample_interval: 1
+      train_merge_20250419235006_572078_20250419_235011_555:
+        sample_interval: 1
+      train_merge_20250420014546_942972_20250421_104849_828:
+        sample_interval: 1
+      train_merge_20250420020624_328464_20250420_020627_732:
+        sample_interval: 1
+      train_merge_20250420023617_207813_20250420_023620_873:
+        sample_interval: 1
+      train_merge_20250420024101_990371_20250421_104931_504:
+        sample_interval: 1
+      train_merge_20250420025049_332956_20250420_025052_403:
+        sample_interval: 1
+      train_merge_20250420030601_008770_20250420_030605_871:
+        sample_interval: 1
+      train_merge_20250420034048_181842_20250420_034055_103:
+        sample_interval: 1
+      train_merge_20250420035108_895630_20250420_035112_16:
+        sample_interval: 1
+      train_merge_20250420035609_054212_20250420_035614_653:
+        sample_interval: 1
+      train_merge_20250420040606_630843_20250420_040610_355:
+        sample_interval: 1
+      train_merge_20250420044112_173971_20250420_044118_413:
+        sample_interval: 1
+      train_merge_20250420044607_165320_20250420_044611_811:
+        sample_interval: 1
+      train_merge_20250420054113_364317_20250420_054121_281:
+        sample_interval: 1
+      train_merge_20250420073709_154862_20250420_073712_765:
+        sample_interval: 1
+      train_merge_20250420074626_994580_20250420_074630_347:
+        sample_interval: 1
+      train_merge_20250420090700_018509_20250420_090704_404:
+        sample_interval: 1
+      train_merge_20250420091207_517856_20250420_091211_396:
+        sample_interval: 1
+      train_merge_20250420091658_356165_20250420_091705_984:
+        sample_interval: 1
+      train_merge_20250420092707_133501_20250421_105013_562:
+        sample_interval: 1
+      train_merge_20250420104210_871141_20250420_104215_764:
+        sample_interval: 1
+      train_merge_20250420112216_208556_20250420_112220_193:
+        sample_interval: 1
+      train_merge_20250420113745_555070_20250420_113749_443:
+        sample_interval: 1
+      train_merge_20250420114715_011557_20250420_114721_243:
+        sample_interval: 1
+      train_merge_20250420120801_128318_20250420_120809_479:
+        sample_interval: 1
+      train_merge_20250420121208_716461_20250420_121213_314:
+        sample_interval: 1
+      train_merge_20250420123725_882226_20250420_123731_570:
+        sample_interval: 1
+      train_merge_20250420124748_469414_20250420_124753_866:
+        sample_interval: 1
+      train_merge_20250420125209_730297_20250420_125216_34:
+        sample_interval: 1
+      train_merge_20250420130748_195083_20250420_130753_27:
+        sample_interval: 1
+      train_merge_20250420131248_899986_20250420_131252_625:
+        sample_interval: 1
+      train_merge_20250420131506_661078_20250420_131514_95:
+        sample_interval: 1
+      train_merge_20250420140939_680750_20250420_140948_171:
+        sample_interval: 1
+      train_merge_20250420141247_137288_20250420_141254_241:
+        sample_interval: 1
+      train_merge_20250420142301_098115_20250420_142309_54:
+        sample_interval: 1
+      train_merge_20250420150851_494331_20250420_150859_298:
+        sample_interval: 1
+      train_merge_20250420151809_304608_20250420_151815_872:
+        sample_interval: 1
+      train_merge_20250420153813_827632_20250420_153822_830:
+        sample_interval: 1
+      train_merge_20250420154552_536640_20250420_154558_975:
+        sample_interval: 1
+      train_merge_20250420155258_075630_20250420_155306_757:
+        sample_interval: 1
+      train_merge_20250420161339_153495_20250420_161345_601:
+        sample_interval: 1
+      train_merge_20250420161838_080038_20250420_161847_893:
+        sample_interval: 1
+      train_merge_20250420171028_919283_20250420_171033_597:
+        sample_interval: 1
+      train_merge_20250420180947_265953_20250420_180953_306:
+        sample_interval: 1
+      train_merge_20250420191906_408236_20250420_191917_476:
+        sample_interval: 1
+      train_merge_20250420204118_352421_20250420_204124_613:
+        sample_interval: 1
+      train_merge_20250420204653_775347_20250420_204700_503:
+        sample_interval: 1
+      train_merge_20250420205409_987802_20250420_205415_743:
+        sample_interval: 1
+      train_merge_20250420211440_580595_20250420_211445_780:
+        sample_interval: 1
+      train_merge_20250420225002_772122_20250420_225010_343:
+        sample_interval: 1
+      train_merge_20250420231109_390574_20250420_231113_10:
+        sample_interval: 1
+      train_merge_20250420231508_536516_20250420_231514_67:
+        sample_interval: 1
+      train_merge_20250420234421_926753_20250420_234425_941:
+        sample_interval: 1
+      train_merge_20250421001747_929892_20250421_001752_354:
+        sample_interval: 1
+      train_merge_20250421002040_498083_20250421_002045_131:
+        sample_interval: 1
+      train_merge_20250421004048_873927_20250421_004053_378:
+        sample_interval: 1
+      train_merge_20250421005452_688579_20250421_005500_136:
+        sample_interval: 1
+      train_merge_20250421011003_402682_20250421_011008_793:
+        sample_interval: 1
+      train_merge_20250421012034_034719_20250421_012038_318:
+        sample_interval: 1
+      train_merge_20250421014540_269593_20250421_014543_944:
+        sample_interval: 1
+      train_merge_20250421015114_776536_20250421_015120_490:
+        sample_interval: 1
+      train_merge_20250421024503_485758_20250421_024508_293:
+        sample_interval: 1
+      train_merge_20250421025107_214911_20250421_025113_367:
+        sample_interval: 1
+      train_merge_20250421031201_836302_20250421_031208_465:
+        sample_interval: 1
+      train_merge_20250421032525_842195_20250421_032531_192:
+        sample_interval: 1
+      train_merge_20250421034606_929693_20250421_034611_936:
+        sample_interval: 1
+      train_merge_20250421035005_427191_20250421_035012_714:
+        sample_interval: 1
+      train_merge_20250421041132_928985_20250421_041136_714:
+        sample_interval: 1
+      train_merge_20250421041539_646875_20250421_041546_113:
+        sample_interval: 1
+      train_merge_20250421042145_657455_20250421_042150_858:
+        sample_interval: 1
+      train_merge_20250421051622_126604_20250421_051626_262:
+        sample_interval: 1
+      train_merge_20250421052547_671306_20250421_052552_700:
+        sample_interval: 1
+      train_merge_20250421061056_862711_20250421_061100_284:
+        sample_interval: 1
+      train_merge_20250421061505_842120_20250421_061510_974:
+        sample_interval: 1
+      train_merge_20250421064245_696806_20250421_064249_897:
+        sample_interval: 1
+      train_merge_20250421064654_855163_20250421_064657_869:
+        sample_interval: 1
+      train_merge_20250421065619_359038_20250421_065623_764:
+        sample_interval: 1
+      train_merge_20250421071123_415276_20250421_071127_997:
+        sample_interval: 1
+      train_merge_20250421071651_565906_20250421_071656_47:
+        sample_interval: 1
+      train_merge_20250421072054_019768_20250421_072057_511:
+        sample_interval: 1
+      train_merge_20250421072637_221611_20250421_072641_257:
+        sample_interval: 1
+      train_merge_20250421074721_794583_20250421_074725_13:
+        sample_interval: 1
+      train_merge_20250421075233_100742_20250421_075237_730:
+        sample_interval: 1
+      train_merge_20250421075648_887302_20250421_075650_932:
+        sample_interval: 1
+      train_merge_20250422204504_578308_20250422_204508_78:
+        sample_interval: 1
+      train_merge_20250422205130_690138_20250422_205134_60:
+        sample_interval: 1
+      train_merge_20250422205504_253158_20250422_205508_360:
+        sample_interval: 1
+      train_merge_20250422210005_219696_20250422_210008_936:
+        sample_interval: 1
+      train_merge_20250422210504_411881_20250422_210508_446:
+        sample_interval: 1
+      train_merge_20250422211003_762605_20250422_211007_503:
+        sample_interval: 1
+      train_merge_20250422213006_151048_20250422_213011_188:
+        sample_interval: 1
+      train_merge_20250422213505_745241_20250422_213509_465:
+        sample_interval: 1
+      train_merge_20250422214006_452308_20250422_214009_590:
+        sample_interval: 1
+      train_merge_20250422214509_376166_20250422_214513_315:
+        sample_interval: 1
+      train_merge_20250422215005_465306_20250422_215008_878:
+        sample_interval: 1
+      train_merge_20250422215504_075915_20250422_215507_687:
+        sample_interval: 1
+      train_merge_20250422220005_414370_20250422_220009_158:
+        sample_interval: 1
+      train_merge_20250422220504_498536_20250422_220508_868:
+        sample_interval: 1
+      train_merge_20250422221004_538987_20250422_221008_437:
+        sample_interval: 1
+      train_merge_20250422221507_257680_20250422_221514_834:
+        sample_interval: 1
+      train_merge_20250422222004_241782_20250422_222008_518:
+        sample_interval: 1
+      train_merge_20250422222505_811130_20250422_222509_165:
+        sample_interval: 1
+      train_merge_20250422223005_772762_20250422_223009_637:
+        sample_interval: 1
+      train_merge_20250422223506_328155_20250422_223510_271:
+        sample_interval: 1
+      train_merge_20250422224005_845391_20250422_224009_424:
+        sample_interval: 1
+      train_merge_20250422232546_509646_20250422_232553_158:
+        sample_interval: 1
+      train_merge_20250423003050_654564_20250423_003055_542:
+        sample_interval: 1
+      train_merge_20250423004045_271710_20250423_004049_486:
+        sample_interval: 1
+      train_merge_20250423005220_460698_20250423_005224_895:
+        sample_interval: 1
+      train_merge_20250423010043_902253_20250423_010047_472:
+        sample_interval: 1
+      train_merge_20250423010505_877198_20250423_010509_256:
+        sample_interval: 1
+      train_merge_20250423011005_544199_20250424_151611_499:
+        sample_interval: 1
+      train_merge_20250423011506_655598_20250423_011511_38:
+        sample_interval: 1
+      train_merge_20250423012005_704259_20250423_012010_789:
+        sample_interval: 1
+      train_merge_20250423012504_984972_20250424_151607_539:
+        sample_interval: 1
+      train_merge_20250423013007_845965_20250423_013011_119:
+        sample_interval: 1
+      train_merge_20250423013505_472841_20250424_151602_847:
+        sample_interval: 1
+      train_merge_20250423014006_380712_20250423_014010_29:
+        sample_interval: 1
+      train_merge_20250423014506_562426_20250423_014510_495:
+        sample_interval: 1
+      train_merge_20250423015006_119944_20250423_015010_811:
+        sample_interval: 1
+      train_merge_20250423015505_454060_20250423_015509_568:
+        sample_interval: 1
+      train_merge_20250423020006_804572_20250423_020010_497:
+        sample_interval: 1
+      train_merge_20250423020505_082409_20250424_151559_399:
+        sample_interval: 1
+      train_merge_20250423021005_106463_20250423_021010_404:
+        sample_interval: 1
+      train_merge_20250423021506_793794_20250423_021510_654:
+        sample_interval: 1
+      train_merge_20250423022005_710830_20250423_022008_702:
+        sample_interval: 1
+      train_merge_20250423022506_256572_20250423_022509_913:
+        sample_interval: 1
+      train_merge_20250423030045_557767_20250423_030052_994:
+        sample_interval: 1
+      train_merge_20250423030506_997339_20250423_030511_396:
+        sample_interval: 1
+      train_merge_20250423031036_523289_20250423_031040_39:
+        sample_interval: 1
+      train_merge_20250423031507_539492_20250423_031511_359:
+        sample_interval: 1
+      train_merge_20250423032006_523419_20250423_032010_391:
+        sample_interval: 1
+      train_merge_20250423033545_261156_20250423_033549_113:
+        sample_interval: 1
+      train_merge_20250423035304_088911_20250423_035308_564:
+        sample_interval: 1
+      train_merge_20250423035537_295375_20250423_035542_432:
+        sample_interval: 1
+      train_merge_20250423040043_370224_20250423_040048_569:
+        sample_interval: 1
+      train_merge_20250423052055_843701_20250423_052057_984:
+        sample_interval: 1
+      train_merge_20250423054555_916946_20250423_054559_682:
+        sample_interval: 1
+      train_merge_20250423055549_928298_20250423_055552_689:
+        sample_interval: 1
+      train_merge_20250423060006_344488_20250423_060009_750:
+        sample_interval: 1
+      train_merge_20250423060505_076241_20250423_060509_872:
+        sample_interval: 1
+      train_merge_20250423061055_499018_20250423_061100_578:
+        sample_interval: 1
+      train_merge_20250423063124_326288_20250423_063129_458:
+        sample_interval: 1
+      train_merge_20250423063627_344439_20250423_063631_369:
+        sample_interval: 1
+      train_merge_20250423065051_506920_20250423_065054_848:
+        sample_interval: 1
+      train_merge_20250423065505_007920_20250423_065510_700:
+        sample_interval: 1
+      train_merge_20250423070006_157093_20250423_070009_858:
+        sample_interval: 1
+      train_merge_20250423071124_397499_20250423_071129_197:
+        sample_interval: 1
+      train_merge_20250423071558_796249_20250423_071601_428:
+        sample_interval: 1
+      train_merge_20250423072005_258469_20250423_072010_506:
+        sample_interval: 1
+      train_merge_20250423072505_628427_20250423_072510_118:
+        sample_interval: 1
+      train_merge_20250423074631_256135_20250423_074635_166:
+        sample_interval: 1
+      train_merge_20250423075129_181149_20250423_075133_488:
+        sample_interval: 1
+      train_merge_20250423080138_817645_20250423_080142_313:
+        sample_interval: 1
+      train_merge_20250423080616_152210_20250423_080622_912:
+        sample_interval: 1
+      train_merge_20250423083046_181913_20250423_083054_172:
+        sample_interval: 1
+      train_merge_20250423092629_272217_20250423_092633_149:
+        sample_interval: 1
+      train_merge_20250423100552_821684_20250423_100559_212:
+        sample_interval: 1
+      train_merge_20250423101005_501816_20250423_101008_924:
+        sample_interval: 1
+      train_merge_20250423102549_779669_20250423_102557_296:
+        sample_interval: 1
+      train_merge_20250423103051_065257_20250423_103055_455:
+        sample_interval: 1
+      train_merge_20250423105141_050693_20250423_105146_402:
+        sample_interval: 1
+      train_merge_20250423111644_289848_20250423_111648_17:
+        sample_interval: 1
+      train_merge_20250423112553_847578_20250423_112558_110:
+        sample_interval: 1
+      train_merge_20250423114217_718681_20250423_114223_677:
+        sample_interval: 1
+      train_merge_20250423120225_548464_20250423_120229_876:
+        sample_interval: 1
+      train_merge_20250423121159_214678_20250423_121205_507:
+        sample_interval: 1
+      train_merge_20250423122103_328637_20250423_122107_740:
+        sample_interval: 1
+      train_merge_20250423133718_932226_20250423_133722_391:
+        sample_interval: 1
+      train_merge_20250423141736_256109_20250423_141741_450:
+        sample_interval: 1
+      train_merge_20250423142235_054403_20250423_142240_298:
+        sample_interval: 1
+      train_merge_20250423163205_642189_20250423_163209_707:
+        sample_interval: 1
+      train_merge_20250423163505_105192_20250423_163510_310:
+        sample_interval: 1
+      train_merge_20250423164753_414273_20250423_164757_96:
+        sample_interval: 1
+      train_merge_20250423171112_163631_20250423_171116_969:
+        sample_interval: 1
+      train_merge_20250423173330_121430_20250423_173335_848:
+        sample_interval: 1
+      train_merge_20250423182705_656328_20250423_182711_914:
+        sample_interval: 1
+      train_merge_20250423190206_939146_20250423_190212_606:
+        sample_interval: 1
+      train_merge_20250423204333_526842_20250423_204341_384:
+        sample_interval: 1
+      train_merge_20250423205222_377555_20250423_205226_899:
+        sample_interval: 1
+      train_merge_20250423205807_867234_20250423_205812_760:
+        sample_interval: 1
+      train_merge_20250423211314_290589_20250423_211319_951:
+        sample_interval: 1
+      train_merge_20250423212528_353307_20250423_212539_451:
+        sample_interval: 1
+      train_merge_20250423212707_338149_20250423_212717_201:
+        sample_interval: 1
+      train_merge_20250423213007_510674_20250423_213015_928:
+        sample_interval: 1
+      train_merge_20250423213306_104958_20250423_213311_670:
+        sample_interval: 1
+      train_merge_20250423213604_194918_20250423_213610_124:
+        sample_interval: 1
+      train_merge_20250423213904_427539_20250423_213910_736:
+        sample_interval: 1
+      train_merge_20250423214205_922461_20250423_214209_260:
+        sample_interval: 1
+      train_merge_20250423214506_753075_20250423_214511_152:
+        sample_interval: 1
+      train_merge_20250423214806_600573_20250423_214809_976:
+        sample_interval: 1
+      train_merge_20250423215105_364378_20250423_215111_668:
+        sample_interval: 1
+      train_merge_20250423215405_734893_20250423_215410_178:
+        sample_interval: 1
+      train_merge_20250423215706_539835_20250423_215711_308:
+        sample_interval: 1
+      train_merge_20250423220005_298743_20250423_220009_787:
+        sample_interval: 1
+      train_merge_20250423220304_974734_20250423_220310_827:
+        sample_interval: 1
+      train_merge_20250423220605_474787_20250423_220611_75:
+        sample_interval: 1
+      train_merge_20250423220905_686511_20250423_220910_11:
+        sample_interval: 1
+      train_merge_20250423221205_378980_20250423_221210_215:
+        sample_interval: 1
+      train_merge_20250423221507_567223_20250423_221513_853:
+        sample_interval: 1
+      train_merge_20250423221804_665095_20250423_221808_614:
+        sample_interval: 1
+      train_merge_20250423222105_202155_20250423_222109_284:
+        sample_interval: 1
+      train_merge_20250423222406_565343_20250423_222412_74:
+        sample_interval: 1
+      train_merge_20250423222706_017788_20250423_222710_873:
+        sample_interval: 1
+      train_merge_20250423223007_814176_20250423_223011_517:
+        sample_interval: 1
+      train_merge_20250423223305_264758_20250423_223310_516:
+        sample_interval: 1
+      train_merge_20250423223606_120177_20250423_223610_115:
+        sample_interval: 1
+      train_merge_20250423223904_388434_20250423_223908_559:
+        sample_interval: 1
+      train_merge_20250423224207_081025_20250423_224211_487:
+        sample_interval: 1
+      train_merge_20250423224505_489740_20250423_224512_249:
+        sample_interval: 1
+      train_merge_20250423224805_128079_20250423_224812_248:
+        sample_interval: 1
+      train_merge_20250423225105_125518_20250423_225111_824:
+        sample_interval: 1
+      train_merge_20250423225405_661683_20250423_225410_122:
+        sample_interval: 1
+      train_merge_20250423230008_345645_20250423_230014_600:
+        sample_interval: 1
+      train_merge_20250423230206_758448_20250423_230209_797:
+        sample_interval: 1
+      train_merge_20250423230405_733967_20250423_230410_378:
+        sample_interval: 1
+      train_merge_20250423230606_528337_20250423_230610_720:
+        sample_interval: 1
+      train_merge_20250423230806_575699_20250423_230809_941:
+        sample_interval: 1
+      train_merge_20250423231008_573045_20250423_231013_476:
+        sample_interval: 1
+      train_merge_20250423231205_709776_20250423_231210_31:
+        sample_interval: 1
+      train_merge_20250423231405_119549_20250423_231411_938:
+        sample_interval: 1
+      train_merge_20250423231607_159330_20250423_231611_935:
+        sample_interval: 1
+      train_merge_20250423231806_636498_20250423_231811_937:
+        sample_interval: 1
+      train_merge_20250423232005_892186_20250423_232012_3:
+        sample_interval: 1
+      train_merge_20250423232206_183206_20250423_232210_759:
+        sample_interval: 1
+      train_merge_20250423232405_838041_20250423_232410_996:
+        sample_interval: 1
+      train_merge_20250423232605_347911_20250423_232613_150:
+        sample_interval: 1
+      train_merge_20250423232804_155164_20250423_232808_115:
+        sample_interval: 1
+      train_merge_20250423233009_892956_20250423_233016_978:
+        sample_interval: 1
+      train_merge_20250423233205_006859_20250423_233210_945:
+        sample_interval: 1
+      train_merge_20250423233404_884546_20250423_233410_207:
+        sample_interval: 1
+      train_merge_20250423233605_552582_20250423_233609_258:
+        sample_interval: 1
+      train_merge_20250423233805_884923_20250423_233811_852:
+        sample_interval: 1
+      train_merge_20250423234005_845415_20250423_234009_992:
+        sample_interval: 1
+      train_merge_20250423234206_810390_20250423_234211_351:
+        sample_interval: 1
+      train_merge_20250423234405_794344_20250423_234410_219:
+        sample_interval: 1
+      train_merge_20250423234606_969318_20250423_234609_378:
+        sample_interval: 1
+      train_merge_20250423234806_906428_20250423_234809_481:
+        sample_interval: 1
+      train_merge_20250423235006_782068_20250423_235011_339:
+        sample_interval: 1
+      train_merge_20250423235206_743630_20250423_235212_809:
+        sample_interval: 1
+      train_merge_20250423235404_132611_20250423_235409_329:
+        sample_interval: 1
+      train_merge_20250423235606_805513_20250423_235616_55:
+        sample_interval: 1
+      train_merge_20250423235806_566661_20250423_235812_497:
+        sample_interval: 1
+      train_merge_20250424000005_514909_20250424_000010_342:
+        sample_interval: 1
+      train_merge_20250424000206_514538_20250424_000211_656:
+        sample_interval: 1
+      train_merge_20250424000406_457225_20250424_000410_159:
+        sample_interval: 1
+      train_merge_20250424000606_202896_20250424_000610_771:
+        sample_interval: 1
+      train_merge_20250424000807_746135_20250424_000812_68:
+        sample_interval: 1
+      train_merge_20250424001006_680205_20250424_001011_687:
+        sample_interval: 1
+      train_merge_20250424001206_982635_20250424_001211_651:
+        sample_interval: 1
+      train_merge_20250424001407_465959_20250424_001411_217:
+        sample_interval: 1
+      train_merge_20250424001608_150025_20250424_001612_445:
+        sample_interval: 1
+      train_merge_20250424001808_307846_20250424_001812_485:
+        sample_interval: 1
+      train_merge_20250424002008_288587_20250424_002013_956:
+        sample_interval: 1
+      train_merge_20250424002208_456670_20250424_002213_662:
+        sample_interval: 1
+      train_merge_20250424002408_638057_20250424_002411_686:
+        sample_interval: 1
+      train_merge_20250424002608_291891_20250424_002612_816:
+        sample_interval: 1
+      train_merge_20250424002809_734712_20250424_002813_137:
+        sample_interval: 1
+      train_merge_20250424003012_408036_20250424_003019_944:
+        sample_interval: 1
+      train_merge_20250424003209_115392_20250424_003214_245:
+        sample_interval: 1
+      train_merge_20250424003411_562922_20250424_003417_959:
+        sample_interval: 1
+      train_merge_20250424003612_699948_20250424_003616_528:
+        sample_interval: 1
+      train_merge_20250424003811_530875_20250424_003815_89:
+        sample_interval: 1
+      train_merge_20250424004011_342193_20250424_004017_861:
+        sample_interval: 1
+      train_merge_20250424004211_792251_20250424_004215_464:
+        sample_interval: 1
+      train_merge_20250424004411_065214_20250424_004414_995:
+        sample_interval: 1
+      train_merge_20250424004612_181801_20250424_004616_484:
+        sample_interval: 1
+      train_merge_20250424004812_361660_20250424_004816_561:
+        sample_interval: 1
+      train_merge_20250424005012_097171_20250424_005016_86:
+        sample_interval: 1
+      train_merge_20250424005212_746545_20250424_005217_410:
+        sample_interval: 1
+      train_merge_20250424005413_267665_20250424_005417_439:
+        sample_interval: 1
+      train_merge_20250424005613_467280_20250424_005617_126:
+        sample_interval: 1
+      train_merge_20250424005813_296954_20250424_005817_169:
+        sample_interval: 1
+      train_merge_20250424010014_279425_20250424_010019_110:
+        sample_interval: 1
+      train_merge_20250424010214_655263_20250424_010219_379:
+        sample_interval: 1
+      train_merge_20250424010413_482120_20250424_010419_92:
+        sample_interval: 1
+      train_merge_20250424010614_524522_20250424_010618_746:
+        sample_interval: 1
+      train_merge_20250424010815_364332_20250424_010819_216:
+        sample_interval: 1
+      train_merge_20250424011015_424167_20250424_011018_410:
+        sample_interval: 1
+      train_merge_20250424011216_885341_20250424_011220_671:
+        sample_interval: 1
+      train_merge_20250424011416_233475_20250424_011420_857:
+        sample_interval: 1
+      train_merge_20250424011615_601924_20250424_011619_871:
+        sample_interval: 1
+      train_merge_20250424011816_530891_20250424_011820_432:
+        sample_interval: 1
+      train_merge_20250424012016_898863_20250424_012019_716:
+        sample_interval: 1
+      train_merge_20250424012214_915488_20250424_012218_423:
+        sample_interval: 1
+      train_merge_20250424012414_789476_20250424_012420_301:
+        sample_interval: 1
+      train_merge_20250424012616_463666_20250424_012621_157:
+        sample_interval: 1
+      train_merge_20250424012817_892151_20250424_012821_418:
+        sample_interval: 1
+      train_merge_20250424013017_431142_20250424_013023_866:
+        sample_interval: 1
+      train_merge_20250424013218_282611_20250424_013222_299:
+        sample_interval: 1
+      train_merge_20250424013417_541513_20250424_013421_845:
+        sample_interval: 1
+      train_merge_20250424013616_657301_20250424_013623_351:
+        sample_interval: 1
+      train_merge_20250424013819_663264_20250424_013824_546:
+        sample_interval: 1
+      train_merge_20250424014017_229410_20250424_014024_225:
+        sample_interval: 1
+      train_merge_20250424014219_399844_20250424_014224_347:
+        sample_interval: 1
+      train_merge_20250424014418_865311_20250424_014423_404:
+        sample_interval: 1
+      train_merge_20250424014618_471400_20250424_014625_807:
+        sample_interval: 1
+      train_merge_20250424014819_019605_20250424_014824_134:
+        sample_interval: 1
+      train_merge_20250424015019_776256_20250424_015023_695:
+        sample_interval: 1
+      train_merge_20250424015219_465078_20250424_015226_916:
+        sample_interval: 1
+      train_merge_20250424015420_798916_20250424_015425_64:
+        sample_interval: 1
+      train_merge_20250424015619_143251_20250424_015623_121:
+        sample_interval: 1
+      train_merge_20250424015819_029643_20250424_015823_278:
+        sample_interval: 1
+      train_merge_20250424023618_535778_20250424_023621_76:
+        sample_interval: 1
+      train_merge_20250424030418_344686_20250424_030422_600:
+        sample_interval: 1
+      train_merge_20250424035418_254705_20250424_035423_316:
+        sample_interval: 1
+      train_merge_20250424045013_984499_20250424_045016_625:
+        sample_interval: 1
+      train_merge_20250424045516_693281_20250424_045521_277:
+        sample_interval: 1
+      train_merge_20250424050017_919640_20250424_050022_426:
+        sample_interval: 1
+      train_merge_20250424050517_419599_20250424_050522_119:
+        sample_interval: 1
+      train_merge_20250424051019_401910_20250424_051023_218:
+        sample_interval: 1
+      train_merge_20250424052013_274443_20250424_052017_994:
+        sample_interval: 1
+      train_merge_20250424052513_294430_20250424_052518_945:
+        sample_interval: 1
+      train_merge_20250424053020_030298_20250424_053024_913:
+        sample_interval: 1
+      train_merge_20250424055012_486385_20250424_055016_506:
+        sample_interval: 1
+      train_merge_20250424055512_652587_20250424_055516_917:
+        sample_interval: 1
+      train_merge_20250424060013_846053_20250424_060020_619:
+        sample_interval: 1
+      train_merge_20250424060517_154623_20250424_060522_318:
+        sample_interval: 1
+      train_merge_20250424061018_923106_20250424_061021_642:
+        sample_interval: 1
+      train_merge_20250424061522_965191_20250424_061527_331:
+        sample_interval: 1
+      train_merge_20250424062014_799537_20250424_062020_78:
+        sample_interval: 1
+      train_merge_20250424062511_509296_20250424_062515_893:
+        sample_interval: 1
+      train_merge_20250424063017_430438_20250424_063022_111:
+        sample_interval: 1
+      train_merge_20250424063518_632689_20250424_063522_508:
+        sample_interval: 1
+      train_merge_20250424064019_754446_20250424_064023_155:
+        sample_interval: 1
+      train_merge_20250424065519_232216_20250424_065524_452:
+        sample_interval: 1
+      train_merge_20250424070015_410140_20250424_070018_931:
+        sample_interval: 1
+      train_merge_20250424070515_288462_20250424_070519_61:
+        sample_interval: 1
+      train_merge_20250424071016_818527_20250424_071020_496:
+        sample_interval: 1
+      train_merge_20250424071517_340976_20250424_071522_933:
+        sample_interval: 1
+      train_merge_20250424072018_034825_20250424_072022_113:
+        sample_interval: 1
+      train_merge_20250424072518_422154_20250424_072523_828:
+        sample_interval: 1
+      train_merge_20250424073019_364423_20250424_073023_716:
+        sample_interval: 1
+      train_merge_20250424073519_942195_20250424_073524_229:
+        sample_interval: 1
+      train_merge_20250424074012_090125_20250424_074015_857:
+        sample_interval: 1
+      train_merge_20250424074516_195519_20250424_074521_763:
+        sample_interval: 1
+      train_merge_20250424075015_345161_20250424_075019_117:
+        sample_interval: 1
+      train_merge_20250424075517_941088_20250424_075520_742:
+        sample_interval: 1
+      train_merge_20250424080019_570148_20250424_080024_190:
+        sample_interval: 1
+      train_merge_20250424080518_895183_20250424_080522_855:
+        sample_interval: 1
+      train_merge_20250424081019_881810_20250424_081022_687:
+        sample_interval: 1
+      train_merge_20250424081512_671730_20250424_081517_445:
+        sample_interval: 1
+      train_merge_20250424082013_436991_20250424_082017_526:
+        sample_interval: 1
+      train_merge_20250424082513_599412_20250424_082518_518:
+        sample_interval: 1
+      train_merge_20250424083015_448776_20250424_083020_649:
+        sample_interval: 1
+      train_merge_20250424083507_059679_20250424_083510_754:
+        sample_interval: 1
+      train_merge_20250424084007_302872_20250424_084013_436:
+        sample_interval: 1
+      train_merge_20250424084509_322988_20250424_084514_288:
+        sample_interval: 1
+      train_merge_20250424085009_509771_20250424_085013_872:
+        sample_interval: 1
+      train_merge_20250424085509_891713_20250424_085515_757:
+        sample_interval: 1
+      train_merge_20250424090010_409939_20250424_090014_370:
+        sample_interval: 1
+      train_merge_20250424090509_565380_20250424_090513_963:
+        sample_interval: 1
+      train_merge_20250424091010_959211_20250424_091015_891:
+        sample_interval: 1
+      train_merge_20250424091512_669797_20250424_091517_352:
+        sample_interval: 1
+      train_merge_20250424092010_966319_20250424_092014_22:
+        sample_interval: 1
+      train_merge_20250424092510_161524_20250424_092515_804:
+        sample_interval: 1
+      train_merge_20250424093012_933875_20250424_093017_317:
+        sample_interval: 1
+      train_merge_20250424093512_631766_20250424_093516_303:
+        sample_interval: 1
+      train_merge_20250424094013_755451_20250424_094017_431:
+        sample_interval: 1
+      train_merge_20250424094515_528710_20250424_094521_27:
+        sample_interval: 1
+      train_merge_20250424095013_614836_20250424_095016_812:
+        sample_interval: 1
+      train_merge_20250424095124_740120_20250424_095129_47:
+        sample_interval: 1
+      train_merge_20250424095215_048049_20250424_095219_555:
+        sample_interval: 1
+      train_merge_20250424095414_815597_20250424_095417_745:
+        sample_interval: 1
+      train_merge_20250424095609_639409_20250424_095614_443:
+        sample_interval: 1
+      train_merge_20250424095808_796069_20250424_095813_970:
+        sample_interval: 1
+      train_merge_20250424100011_478796_20250424_100016_145:
+        sample_interval: 1
+      train_merge_20250424100210_751937_20250424_100215_22:
+        sample_interval: 1
+      train_merge_20250424100412_588904_20250424_100415_849:
+        sample_interval: 1
+      train_merge_20250424100613_600425_20250424_100617_791:
+        sample_interval: 1
+      train_merge_20250424100815_778857_20250424_100819_613:
+        sample_interval: 1
+      train_merge_20250424101014_408814_20250424_101018_350:
+        sample_interval: 1
+      train_merge_20250424101215_846377_20250424_101218_890:
+        sample_interval: 1
+      train_merge_20250424101415_353718_20250424_101419_123:
+        sample_interval: 1
+      train_merge_20250424101616_374281_20250424_101619_746:
+        sample_interval: 1
+      train_merge_20250424101812_739756_20250424_101816_346:
+        sample_interval: 1
+      train_merge_20250424102006_347939_20250424_102010_7:
+        sample_interval: 1
+      train_merge_20250424102206_700704_20250424_102210_783:
+        sample_interval: 1
+      train_merge_20250424102407_178422_20250424_102411_280:
+        sample_interval: 1
+      train_merge_20250424102606_500358_20250424_102610_255:
+        sample_interval: 1
+      train_merge_20250424102809_670502_20250424_102814_221:
+        sample_interval: 1
+      train_merge_20250424103010_211746_20250424_103014_228:
+        sample_interval: 1
+      train_merge_20250424103211_431163_20250424_103218_352:
+        sample_interval: 1
+      train_merge_20250424103408_404835_20250424_103412_932:
+        sample_interval: 1
+      train_merge_20250424103611_350316_20250424_103615_186:
+        sample_interval: 1
+      train_merge_20250424103813_237332_20250424_103817_142:
+        sample_interval: 1
+      train_merge_20250424104011_646767_20250424_104014_444:
+        sample_interval: 1
+      train_merge_20250424104213_067851_20250424_104217_229:
+        sample_interval: 1
+      train_merge_20250424104413_251171_20250424_104416_249:
+        sample_interval: 1
+      train_merge_20250424104614_277407_20250424_104620_298:
+        sample_interval: 1
+      train_merge_20250424104814_595281_20250424_104818_33:
+        sample_interval: 1
+      train_merge_20250424105008_375219_20250424_105014_44:
+        sample_interval: 1
+      train_merge_20250424105208_737248_20250424_105213_160:
+        sample_interval: 1
+      train_merge_20250424105408_313618_20250424_105413_30:
+        sample_interval: 1
+      train_merge_20250424105607_129255_20250424_105611_854:
+        sample_interval: 1
+      train_merge_20250424105810_118916_20250424_105814_24:
+        sample_interval: 1
+      train_merge_20250424110013_636181_20250424_110020_707:
+        sample_interval: 1
+      train_merge_20250424110213_397111_20250424_110217_629:
+        sample_interval: 1
+      train_merge_20250424110407_654172_20250424_110411_882:
+        sample_interval: 1
+      train_merge_20250424110607_522903_20250424_110610_446:
+        sample_interval: 1
+      train_merge_20250424110807_497309_20250424_110812_134:
+        sample_interval: 1
+      train_merge_20250424111008_524191_20250424_111012_450:
+        sample_interval: 1
+      train_merge_20250424111212_445445_20250424_111215_988:
+        sample_interval: 1
+      train_merge_20250424111413_889984_20250424_111417_198:
+        sample_interval: 1
+      train_merge_20250424111612_353660_20250424_111616_903:
+        sample_interval: 1
+      train_merge_20250424111813_224221_20250424_111817_731:
+        sample_interval: 1
+      train_merge_20250424112014_424807_20250424_112018_199:
+        sample_interval: 1
+      train_merge_20250424112212_428863_20250424_112216_940:
+        sample_interval: 1
+      train_merge_20250424112405_655219_20250424_112409_826:
+        sample_interval: 1
+      train_merge_20250424112606_444224_20250424_112611_6:
+        sample_interval: 1
+      train_merge_20250424112805_176237_20250424_112810_325:
+        sample_interval: 1
+      train_merge_20250424113006_547670_20250424_113010_781:
+        sample_interval: 1
+      train_merge_20250424113206_699787_20250424_113210_617:
+        sample_interval: 1
+      train_merge_20250424113409_351779_20250424_113413_371:
+        sample_interval: 1
+      train_merge_20250424113607_589760_20250424_113610_730:
+        sample_interval: 1
+      train_merge_20250424113807_019869_20250424_113811_893:
+        sample_interval: 1
+      train_merge_20250424114005_442192_20250424_114009_847:
+        sample_interval: 1
+      train_merge_20250424114206_610605_20250424_114210_67:
+        sample_interval: 1
+      train_merge_20250424114407_549998_20250424_114410_529:
+        sample_interval: 1
+      train_merge_20250424114608_914454_20250424_114612_87:
+        sample_interval: 1
+      train_merge_20250424114808_802058_20250424_114811_654:
+        sample_interval: 1
+      train_merge_20250424115008_765103_20250424_115012_522:
+        sample_interval: 1
+      train_merge_20250424115209_118802_20250424_115215_317:
+        sample_interval: 1
+      train_merge_20250424115410_968299_20250424_115416_463:
+        sample_interval: 1
+      train_merge_20250424120016_717409_20250424_120022_986:
+        sample_interval: 1
+      train_merge_20250424120211_434172_20250424_120216_895:
+        sample_interval: 1
+      train_merge_20250424120412_831419_20250424_120417_985:
+        sample_interval: 1
+      train_merge_20250424130206_481824_20250424_130212_7:
+        sample_interval: 1
+      train_merge_20250424130407_246017_20250424_130410_707:
+        sample_interval: 1
+      train_merge_20250424130609_229859_20250424_130612_556:
+        sample_interval: 1
+      train_merge_20250424130808_097740_20250424_130812_52:
+        sample_interval: 1
+      train_merge_20250424131008_722439_20250424_131011_477:
+        sample_interval: 1
+      train_merge_20250424131208_315323_20250424_131212_717:
+        sample_interval: 1
+      train_merge_20250424131409_117334_20250424_131412_926:
+        sample_interval: 1
+      train_merge_20250424131608_609873_20250424_131612_699:
+        sample_interval: 1
+      train_merge_20250424131810_629833_20250424_131814_834:
+        sample_interval: 1
+      train_merge_20250424132012_539362_20250424_132017_279:
+        sample_interval: 1
+      train_merge_20250424132210_765029_20250424_132215_477:
+        sample_interval: 1
+      train_merge_20250424133410_702251_20250424_133414_365:
+        sample_interval: 1
+      train_merge_20250424135008_942302_20250424_135013_999:
+        sample_interval: 1
+      train_merge_20250424140609_383344_20250424_140613_28:
+        sample_interval: 1
+      train_merge_20250424162607_262256_20250424_162612_460:
+        sample_interval: 1
+      train_merge_20250424162727_430139_20250424_162730_633:
+        sample_interval: 1
+      train_merge_20250424162745_975318_20250424_162750_41:
+        sample_interval: 1
+      train_merge_20250424162809_247046_20250424_162813_556:
+        sample_interval: 1
+      train_merge_20250424162844_264247_20250424_162847_539:
+        sample_interval: 1
+      train_merge_20250424163024_405987_20250424_163028_660:
+        sample_interval: 1
+      train_merge_20250424163052_307246_20250424_163055_73:
+        sample_interval: 1
+      train_merge_20250424165712_504888_20250424_165718_298:
+        sample_interval: 1
+      train_merge_20250424165734_188967_20250424_165737_684:
+        sample_interval: 1
+      train_merge_20250424173141_859441_20250424_173145_487:
+        sample_interval: 1
+      train_merge_20250424173200_455675_20250424_173203_968:
+        sample_interval: 1
+      train_merge_20250424173255_885455_20250424_173259_786:
+        sample_interval: 1
+      train_merge_20250424173658_144942_20250424_173704_426:
+        sample_interval: 1
+      train_merge_20250424173732_569558_20250424_173735_536:
+        sample_interval: 1
+      train_merge_20250424174339_777713_20250424_174342_975:
+        sample_interval: 1
+      train_merge_20250424174401_003271_20250424_174405_200:
+        sample_interval: 1
+      train_merge_20250424174434_907599_20250424_174438_763:
+        sample_interval: 1
+      train_merge_20250424174457_873216_20250424_174500_944:
+        sample_interval: 1
+      train_merge_20250424174520_887923_20250424_174524_888:
+        sample_interval: 1
+      train_merge_20250424174538_868885_20250424_174541_437:
+        sample_interval: 1
+      train_merge_20250424174619_490583_20250424_174623_486:
+        sample_interval: 1
+      train_merge_20250424175313_813423_20250424_175317_610:
+        sample_interval: 1
+      train_merge_20250424175354_119872_20250424_175357_651:
+        sample_interval: 1
+      train_merge_20250424175446_413024_20250424_175450_59:
+        sample_interval: 1
+      train_merge_20250424175608_605635_20250424_175613_412:
+        sample_interval: 1
+      train_merge_20250424180050_881721_20250424_180054_181:
+        sample_interval: 1
+
+lite_driving_o1_training:
+  Beijing_o1_train:
+    v11_release_20250501_18:
+      train_merge_20250416222053_957484_20250416_222058_996:
+        sample_interval: 1
+      train_merge_20250416222430_535382_20250416_222436_565:
+        sample_interval: 1
+      train_merge_20250417111454_541653_20250417_111502_219:
+        sample_interval: 1
+      train_merge_20250419213007_093655_20250421_102952_91:
+        sample_interval: 1
+      train_merge_20250419213631_601761_20250419_213638_202:
+        sample_interval: 1
+      train_merge_20250419214008_445269_20250419_214015_72:
+        sample_interval: 1
+      train_merge_20250419214506_633461_20250421_103816_480:
+        sample_interval: 1
+      train_merge_20250419215007_047141_20250419_215016_511:
+        sample_interval: 1
+      train_merge_20250419215508_664764_20250421_104038_91:
+        sample_interval: 1
+      train_merge_20250419220006_330343_20250421_104517_44:
+        sample_interval: 1
+      train_merge_20250419220506_134682_20250419_220514_501:
+        sample_interval: 1
+      train_merge_20250419221005_171280_20250419_221012_575:
+        sample_interval: 1
+      train_merge_20250419221506_487381_20250419_221513_947:
+        sample_interval: 1
+      train_merge_20250419222004_082986_20250419_222013_747:
+        sample_interval: 1
+      train_merge_20250419222505_531004_20250419_222510_916:
+        sample_interval: 1
+      train_merge_20250419223009_702404_20250421_104544_181:
+        sample_interval: 1
+      train_merge_20250419223505_248931_20250419_223513_14:
+        sample_interval: 1
+      train_merge_20250419224005_337146_20250419_224015_38:
+        sample_interval: 1
+      train_merge_20250419224504_270292_20250419_224513_910:
+        sample_interval: 1
+      train_merge_20250419225006_785200_20250421_104608_399:
+        sample_interval: 1
+      train_merge_20250419225504_509851_20250421_104630_201:
+        sample_interval: 1
+      train_merge_20250419230009_175101_20250421_104656_198:
+        sample_interval: 1
+      train_merge_20250419230505_419240_20250421_104721_176:
+        sample_interval: 1
+      train_merge_20250419231006_894026_20250419_231010_498:
+        sample_interval: 1
+      train_merge_20250419231505_286813_20250419_231512_232:
+        sample_interval: 1
+      train_merge_20250419232004_970539_20250419_232010_56:
+        sample_interval: 1
+      train_merge_20250419232505_095111_20250421_104744_103:
+        sample_interval: 1
+      train_merge_20250419233006_555660_20250421_104824_789:
+        sample_interval: 1
+      train_merge_20250419233509_403175_20250419_233515_522:
+        sample_interval: 1
+      train_merge_20250419234004_546463_20250419_234007_587:
+        sample_interval: 1
+      train_merge_20250419234505_503665_20250419_234514_402:
+        sample_interval: 1
+      train_merge_20250419235006_572078_20250419_235011_555:
+        sample_interval: 1
+      train_merge_20250420014546_942972_20250421_104849_828:
+        sample_interval: 1
+      train_merge_20250420020624_328464_20250420_020627_732:
+        sample_interval: 1
+      train_merge_20250420023617_207813_20250420_023620_873:
+        sample_interval: 1
+      train_merge_20250420024101_990371_20250421_104931_504:
+        sample_interval: 1
+      train_merge_20250420025049_332956_20250420_025052_403:
+        sample_interval: 1
+      train_merge_20250420030601_008770_20250420_030605_871:
+        sample_interval: 1
+      train_merge_20250420034048_181842_20250420_034055_103:
+        sample_interval: 1
+      train_merge_20250420035108_895630_20250420_035112_16:
+        sample_interval: 1
+      train_merge_20250420035609_054212_20250420_035614_653:
+        sample_interval: 1
+      train_merge_20250420040606_630843_20250420_040610_355:
+        sample_interval: 1
+      train_merge_20250420044112_173971_20250420_044118_413:
+        sample_interval: 1
+      train_merge_20250420044607_165320_20250420_044611_811:
+        sample_interval: 1
+      train_merge_20250420054113_364317_20250420_054121_281:
+        sample_interval: 1
+      train_merge_20250420073709_154862_20250420_073712_765:
+        sample_interval: 1
+      train_merge_20250420074626_994580_20250420_074630_347:
+        sample_interval: 1
+      train_merge_20250420090700_018509_20250420_090704_404:
+        sample_interval: 1
+      train_merge_20250420091207_517856_20250420_091211_396:
+        sample_interval: 1
+      train_merge_20250420091658_356165_20250420_091705_984:
+        sample_interval: 1
+      train_merge_20250420092707_133501_20250421_105013_562:
+        sample_interval: 1
+      train_merge_20250420104210_871141_20250420_104215_764:
+        sample_interval: 1
+      train_merge_20250420112216_208556_20250420_112220_193:
+        sample_interval: 1
+      train_merge_20250420113745_555070_20250420_113749_443:
+        sample_interval: 1
+      train_merge_20250420114715_011557_20250420_114721_243:
+        sample_interval: 1
+      train_merge_20250420120801_128318_20250420_120809_479:
+        sample_interval: 1
+      train_merge_20250420121208_716461_20250420_121213_314:
+        sample_interval: 1
+      train_merge_20250420123725_882226_20250420_123731_570:
+        sample_interval: 1
+      train_merge_20250420124748_469414_20250420_124753_866:
+        sample_interval: 1
+      train_merge_20250420125209_730297_20250420_125216_34:
+        sample_interval: 1
+      train_merge_20250420130748_195083_20250420_130753_27:
+        sample_interval: 1
+      train_merge_20250420131248_899986_20250420_131252_625:
+        sample_interval: 1
+      train_merge_20250420131506_661078_20250420_131514_95:
+        sample_interval: 1
+      train_merge_20250420140939_680750_20250420_140948_171:
+        sample_interval: 1
+      train_merge_20250420141247_137288_20250420_141254_241:
+        sample_interval: 1
+      train_merge_20250420142301_098115_20250420_142309_54:
+        sample_interval: 1
+      train_merge_20250420150851_494331_20250420_150859_298:
+        sample_interval: 1
+      train_merge_20250420151809_304608_20250420_151815_872:
+        sample_interval: 1
+      train_merge_20250420153813_827632_20250420_153822_830:
+        sample_interval: 1
+      train_merge_20250420154552_536640_20250420_154558_975:
+        sample_interval: 1
+      train_merge_20250420155258_075630_20250420_155306_757:
+        sample_interval: 1
+      train_merge_20250420161339_153495_20250420_161345_601:
+        sample_interval: 1
+      train_merge_20250420161838_080038_20250420_161847_893:
+        sample_interval: 1
+      train_merge_20250420171028_919283_20250420_171033_597:
+        sample_interval: 1
+      train_merge_20250420180947_265953_20250420_180953_306:
+        sample_interval: 1
+      train_merge_20250420191906_408236_20250420_191917_476:
+        sample_interval: 1
+      train_merge_20250420204118_352421_20250420_204124_613:
+        sample_interval: 1
+      train_merge_20250420204653_775347_20250420_204700_503:
+        sample_interval: 1
+      train_merge_20250420205409_987802_20250420_205415_743:
+        sample_interval: 1
+      train_merge_20250420211440_580595_20250420_211445_780:
+        sample_interval: 1
+      train_merge_20250420225002_772122_20250420_225010_343:
+        sample_interval: 1
+      train_merge_20250420231109_390574_20250420_231113_10:
+        sample_interval: 1
+      train_merge_20250420231508_536516_20250420_231514_67:
+        sample_interval: 1
+      train_merge_20250420234421_926753_20250420_234425_941:
+        sample_interval: 1
+      train_merge_20250421001747_929892_20250421_001752_354:
+        sample_interval: 1
+      train_merge_20250421002040_498083_20250421_002045_131:
+        sample_interval: 1
+      train_merge_20250421004048_873927_20250421_004053_378:
+        sample_interval: 1
+      train_merge_20250421005452_688579_20250421_005500_136:
+        sample_interval: 1
+      train_merge_20250421011003_402682_20250421_011008_793:
+        sample_interval: 1
+      train_merge_20250421012034_034719_20250421_012038_318:
+        sample_interval: 1
+      train_merge_20250421014540_269593_20250421_014543_944:
+        sample_interval: 1
+      train_merge_20250421015114_776536_20250421_015120_490:
+        sample_interval: 1
+      train_merge_20250421024503_485758_20250421_024508_293:
+        sample_interval: 1
+      train_merge_20250421025107_214911_20250421_025113_367:
+        sample_interval: 1
+      train_merge_20250421031201_836302_20250421_031208_465:
+        sample_interval: 1
+      train_merge_20250421032525_842195_20250421_032531_192:
+        sample_interval: 1
+      train_merge_20250421034606_929693_20250421_034611_936:
+        sample_interval: 1
+      train_merge_20250421035005_427191_20250421_035012_714:
+        sample_interval: 1
+      train_merge_20250421041132_928985_20250421_041136_714:
+        sample_interval: 1
+      train_merge_20250421041539_646875_20250421_041546_113:
+        sample_interval: 1
+      train_merge_20250421042145_657455_20250421_042150_858:
+        sample_interval: 1
+      train_merge_20250421051622_126604_20250421_051626_262:
+        sample_interval: 1
+      train_merge_20250421052547_671306_20250421_052552_700:
+        sample_interval: 1
+      train_merge_20250421061056_862711_20250421_061100_284:
+        sample_interval: 1
+      train_merge_20250421061505_842120_20250421_061510_974:
+        sample_interval: 1
+      train_merge_20250421064245_696806_20250421_064249_897:
+        sample_interval: 1
+      train_merge_20250421064654_855163_20250421_064657_869:
+        sample_interval: 1
+      train_merge_20250421065619_359038_20250421_065623_764:
+        sample_interval: 1
+      train_merge_20250421071123_415276_20250421_071127_997:
+        sample_interval: 1
+      train_merge_20250421071651_565906_20250421_071656_47:
+        sample_interval: 1
+      train_merge_20250421072054_019768_20250421_072057_511:
+        sample_interval: 1
+      train_merge_20250421072637_221611_20250421_072641_257:
+        sample_interval: 1
+      train_merge_20250421074721_794583_20250421_074725_13:
+        sample_interval: 1
+      train_merge_20250421075233_100742_20250421_075237_730:
+        sample_interval: 1
+      train_merge_20250421075648_887302_20250421_075650_932:
+        sample_interval: 1
+      train_merge_20250422204504_578308_20250422_204508_78:
+        sample_interval: 1
+      train_merge_20250422205130_690138_20250422_205134_60:
+        sample_interval: 1
+      train_merge_20250422205504_253158_20250422_205508_360:
+        sample_interval: 1
+      train_merge_20250422210005_219696_20250422_210008_936:
+        sample_interval: 1
+      train_merge_20250422210504_411881_20250422_210508_446:
+        sample_interval: 1
+      train_merge_20250422211003_762605_20250422_211007_503:
+        sample_interval: 1
+      train_merge_20250422213006_151048_20250422_213011_188:
+        sample_interval: 1
+      train_merge_20250422213505_745241_20250422_213509_465:
+        sample_interval: 1
+      train_merge_20250422214006_452308_20250422_214009_590:
+        sample_interval: 1
+      train_merge_20250422214509_376166_20250422_214513_315:
+        sample_interval: 1
+      train_merge_20250422215005_465306_20250422_215008_878:
+        sample_interval: 1
+      train_merge_20250422215504_075915_20250422_215507_687:
+        sample_interval: 1
+      train_merge_20250422220005_414370_20250422_220009_158:
+        sample_interval: 1
+      train_merge_20250422220504_498536_20250422_220508_868:
+        sample_interval: 1
+      train_merge_20250422221004_538987_20250422_221008_437:
+        sample_interval: 1
+      train_merge_20250422221507_257680_20250422_221514_834:
+        sample_interval: 1
+      train_merge_20250422222004_241782_20250422_222008_518:
+        sample_interval: 1
+      train_merge_20250422222505_811130_20250422_222509_165:
+        sample_interval: 1
+      train_merge_20250422223005_772762_20250422_223009_637:
+        sample_interval: 1
+      train_merge_20250422223506_328155_20250422_223510_271:
+        sample_interval: 1
+      train_merge_20250422224005_845391_20250422_224009_424:
+        sample_interval: 1
+      train_merge_20250422232546_509646_20250422_232553_158:
+        sample_interval: 1
+      train_merge_20250423003050_654564_20250423_003055_542:
+        sample_interval: 1
+      train_merge_20250423004045_271710_20250423_004049_486:
+        sample_interval: 1
+      train_merge_20250423005220_460698_20250423_005224_895:
+        sample_interval: 1
+      train_merge_20250423010043_902253_20250423_010047_472:
+        sample_interval: 1
+      train_merge_20250423010505_877198_20250423_010509_256:
+        sample_interval: 1
+      train_merge_20250423011005_544199_20250424_151611_499:
+        sample_interval: 1
+      train_merge_20250423011506_655598_20250423_011511_38:
+        sample_interval: 1
+      train_merge_20250423012005_704259_20250423_012010_789:
+        sample_interval: 1
+      train_merge_20250423012504_984972_20250424_151607_539:
+        sample_interval: 1
+      train_merge_20250423013007_845965_20250423_013011_119:
+        sample_interval: 1
+      train_merge_20250423013505_472841_20250424_151602_847:
+        sample_interval: 1
+      train_merge_20250423014006_380712_20250423_014010_29:
+        sample_interval: 1
+      train_merge_20250423014506_562426_20250423_014510_495:
+        sample_interval: 1
+      train_merge_20250423015006_119944_20250423_015010_811:
+        sample_interval: 1
+      train_merge_20250423015505_454060_20250423_015509_568:
+        sample_interval: 1
+      train_merge_20250423020006_804572_20250423_020010_497:
+        sample_interval: 1
+      train_merge_20250423020505_082409_20250424_151559_399:
+        sample_interval: 1
+      train_merge_20250423021005_106463_20250423_021010_404:
+        sample_interval: 1
+      train_merge_20250423021506_793794_20250423_021510_654:
+        sample_interval: 1
+      train_merge_20250423022005_710830_20250423_022008_702:
+        sample_interval: 1
+      train_merge_20250423022506_256572_20250423_022509_913:
+        sample_interval: 1
+      train_merge_20250423030045_557767_20250423_030052_994:
+        sample_interval: 1
+      train_merge_20250423030506_997339_20250423_030511_396:
+        sample_interval: 1
+      train_merge_20250423031036_523289_20250423_031040_39:
+        sample_interval: 1
+      train_merge_20250423031507_539492_20250423_031511_359:
+        sample_interval: 1
+      train_merge_20250423032006_523419_20250423_032010_391:
+        sample_interval: 1
+      train_merge_20250423033545_261156_20250423_033549_113:
+        sample_interval: 1
+      train_merge_20250423035304_088911_20250423_035308_564:
+        sample_interval: 1
+      train_merge_20250423035537_295375_20250423_035542_432:
+        sample_interval: 1
+      train_merge_20250423040043_370224_20250423_040048_569:
+        sample_interval: 1
+      train_merge_20250423052055_843701_20250423_052057_984:
+        sample_interval: 1
+      train_merge_20250423054555_916946_20250423_054559_682:
+        sample_interval: 1
+      train_merge_20250423055549_928298_20250423_055552_689:
+        sample_interval: 1
+      train_merge_20250423060006_344488_20250423_060009_750:
+        sample_interval: 1
+      train_merge_20250423060505_076241_20250423_060509_872:
+        sample_interval: 1
+      train_merge_20250423061055_499018_20250423_061100_578:
+        sample_interval: 1
+      train_merge_20250423063124_326288_20250423_063129_458:
+        sample_interval: 1
+      train_merge_20250423063627_344439_20250423_063631_369:
+        sample_interval: 1
+      train_merge_20250423065051_506920_20250423_065054_848:
+        sample_interval: 1
+      train_merge_20250423065505_007920_20250423_065510_700:
+        sample_interval: 1
+      train_merge_20250423070006_157093_20250423_070009_858:
+        sample_interval: 1
+      train_merge_20250423071124_397499_20250423_071129_197:
+        sample_interval: 1
+      train_merge_20250423071558_796249_20250423_071601_428:
+        sample_interval: 1
+      train_merge_20250423072005_258469_20250423_072010_506:
+        sample_interval: 1
+      train_merge_20250423072505_628427_20250423_072510_118:
+        sample_interval: 1
+      train_merge_20250423074631_256135_20250423_074635_166:
+        sample_interval: 1
+      train_merge_20250423075129_181149_20250423_075133_488:
+        sample_interval: 1
+      train_merge_20250423080138_817645_20250423_080142_313:
+        sample_interval: 1
+      train_merge_20250423080616_152210_20250423_080622_912:
+        sample_interval: 1
+      train_merge_20250423083046_181913_20250423_083054_172:
+        sample_interval: 1
+      train_merge_20250423092629_272217_20250423_092633_149:
+        sample_interval: 1
+      train_merge_20250423100552_821684_20250423_100559_212:
+        sample_interval: 1
+      train_merge_20250423101005_501816_20250423_101008_924:
+        sample_interval: 1
+      train_merge_20250423102549_779669_20250423_102557_296:
+        sample_interval: 1
+      train_merge_20250423103051_065257_20250423_103055_455:
+        sample_interval: 1
+      train_merge_20250423105141_050693_20250423_105146_402:
+        sample_interval: 1
+      train_merge_20250423111644_289848_20250423_111648_17:
+        sample_interval: 1
+      train_merge_20250423112553_847578_20250423_112558_110:
+        sample_interval: 1
+      train_merge_20250423114217_718681_20250423_114223_677:
+        sample_interval: 1
+      train_merge_20250423120225_548464_20250423_120229_876:
+        sample_interval: 1
+      train_merge_20250423121159_214678_20250423_121205_507:
+        sample_interval: 1
+      train_merge_20250423122103_328637_20250423_122107_740:
+        sample_interval: 1
+      train_merge_20250423133718_932226_20250423_133722_391:
+        sample_interval: 1
+      train_merge_20250423141736_256109_20250423_141741_450:
+        sample_interval: 1
+      train_merge_20250423142235_054403_20250423_142240_298:
+        sample_interval: 1
+      train_merge_20250423163205_642189_20250423_163209_707:
+        sample_interval: 1
+      train_merge_20250423163505_105192_20250423_163510_310:
+        sample_interval: 1
+      train_merge_20250423164753_414273_20250423_164757_96:
+        sample_interval: 1
+      train_merge_20250423171112_163631_20250423_171116_969:
+        sample_interval: 1
+      train_merge_20250423173330_121430_20250423_173335_848:
+        sample_interval: 1
+      train_merge_20250423182705_656328_20250423_182711_914:
+        sample_interval: 1
+      train_merge_20250423190206_939146_20250423_190212_606:
+        sample_interval: 1
+      train_merge_20250423204333_526842_20250423_204341_384:
+        sample_interval: 1
+      train_merge_20250423205222_377555_20250423_205226_899:
+        sample_interval: 1
+      train_merge_20250423205807_867234_20250423_205812_760:
+        sample_interval: 1
+      train_merge_20250423211314_290589_20250423_211319_951:
+        sample_interval: 1
+      train_merge_20250423212528_353307_20250423_212539_451:
+        sample_interval: 1
+      train_merge_20250423212707_338149_20250423_212717_201:
+        sample_interval: 1
+      train_merge_20250423213007_510674_20250423_213015_928:
+        sample_interval: 1
+      train_merge_20250423213306_104958_20250423_213311_670:
+        sample_interval: 1
+      train_merge_20250423213604_194918_20250423_213610_124:
+        sample_interval: 1
+      train_merge_20250423213904_427539_20250423_213910_736:
+        sample_interval: 1
+      train_merge_20250423214205_922461_20250423_214209_260:
+        sample_interval: 1
+      train_merge_20250423214506_753075_20250423_214511_152:
+        sample_interval: 1
+      train_merge_20250423214806_600573_20250423_214809_976:
+        sample_interval: 1
+      train_merge_20250423215105_364378_20250423_215111_668:
+        sample_interval: 1
+      train_merge_20250423215405_734893_20250423_215410_178:
+        sample_interval: 1
+      train_merge_20250423215706_539835_20250423_215711_308:
+        sample_interval: 1
+      train_merge_20250423220005_298743_20250423_220009_787:
+        sample_interval: 1
+      train_merge_20250423220304_974734_20250423_220310_827:
+        sample_interval: 1
+      train_merge_20250423220605_474787_20250423_220611_75:
+        sample_interval: 1
+      train_merge_20250423220905_686511_20250423_220910_11:
+        sample_interval: 1
+      train_merge_20250423221205_378980_20250423_221210_215:
+        sample_interval: 1
+      train_merge_20250423221507_567223_20250423_221513_853:
+        sample_interval: 1
+      train_merge_20250423221804_665095_20250423_221808_614:
+        sample_interval: 1
+      train_merge_20250423222105_202155_20250423_222109_284:
+        sample_interval: 1
+      train_merge_20250423222406_565343_20250423_222412_74:
+        sample_interval: 1
+      train_merge_20250423222706_017788_20250423_222710_873:
+        sample_interval: 1
+      train_merge_20250423223007_814176_20250423_223011_517:
+        sample_interval: 1
+      train_merge_20250423223305_264758_20250423_223310_516:
+        sample_interval: 1
+      train_merge_20250423223606_120177_20250423_223610_115:
+        sample_interval: 1
+      train_merge_20250423223904_388434_20250423_223908_559:
+        sample_interval: 1
+      train_merge_20250423224207_081025_20250423_224211_487:
+        sample_interval: 1
+      train_merge_20250423224505_489740_20250423_224512_249:
+        sample_interval: 1
+      train_merge_20250423224805_128079_20250423_224812_248:
+        sample_interval: 1
+      train_merge_20250423225105_125518_20250423_225111_824:
+        sample_interval: 1
+      train_merge_20250423225405_661683_20250423_225410_122:
+        sample_interval: 1
+      train_merge_20250423230008_345645_20250423_230014_600:
+        sample_interval: 1
+      train_merge_20250423230206_758448_20250423_230209_797:
+        sample_interval: 1
+      train_merge_20250423230405_733967_20250423_230410_378:
+        sample_interval: 1
+      train_merge_20250423230606_528337_20250423_230610_720:
+        sample_interval: 1
+      train_merge_20250423230806_575699_20250423_230809_941:
+        sample_interval: 1
+      train_merge_20250423231008_573045_20250423_231013_476:
+        sample_interval: 1
+      train_merge_20250423231205_709776_20250423_231210_31:
+        sample_interval: 1
+      train_merge_20250423231405_119549_20250423_231411_938:
+        sample_interval: 1
+      train_merge_20250423231607_159330_20250423_231611_935:
+        sample_interval: 1
+      train_merge_20250423231806_636498_20250423_231811_937:
+        sample_interval: 1
+      train_merge_20250423232005_892186_20250423_232012_3:
+        sample_interval: 1
+      train_merge_20250423232206_183206_20250423_232210_759:
+        sample_interval: 1
+      train_merge_20250423232405_838041_20250423_232410_996:
+        sample_interval: 1
+      train_merge_20250423232605_347911_20250423_232613_150:
+        sample_interval: 1
+      train_merge_20250423232804_155164_20250423_232808_115:
+        sample_interval: 1
+      train_merge_20250423233009_892956_20250423_233016_978:
+        sample_interval: 1
+      train_merge_20250423233205_006859_20250423_233210_945:
+        sample_interval: 1
+      train_merge_20250423233404_884546_20250423_233410_207:
+        sample_interval: 1
+      train_merge_20250423233605_552582_20250423_233609_258:
+        sample_interval: 1
+      train_merge_20250423233805_884923_20250423_233811_852:
+        sample_interval: 1
+      train_merge_20250423234005_845415_20250423_234009_992:
+        sample_interval: 1
+      train_merge_20250423234206_810390_20250423_234211_351:
+        sample_interval: 1
+      train_merge_20250423234405_794344_20250423_234410_219:
+        sample_interval: 1
+      train_merge_20250423234606_969318_20250423_234609_378:
+        sample_interval: 1
+      train_merge_20250423234806_906428_20250423_234809_481:
+        sample_interval: 1
+      train_merge_20250423235006_782068_20250423_235011_339:
+        sample_interval: 1
+      train_merge_20250423235206_743630_20250423_235212_809:
+        sample_interval: 1
+      train_merge_20250423235404_132611_20250423_235409_329:
+        sample_interval: 1
+      train_merge_20250423235606_805513_20250423_235616_55:
+        sample_interval: 1
+      train_merge_20250423235806_566661_20250423_235812_497:
+        sample_interval: 1
+      train_merge_20250424000005_514909_20250424_000010_342:
+        sample_interval: 1
+      train_merge_20250424000206_514538_20250424_000211_656:
+        sample_interval: 1
+      train_merge_20250424000406_457225_20250424_000410_159:
+        sample_interval: 1
+      train_merge_20250424000606_202896_20250424_000610_771:
+        sample_interval: 1
+      train_merge_20250424000807_746135_20250424_000812_68:
+        sample_interval: 1
+      train_merge_20250424001006_680205_20250424_001011_687:
+        sample_interval: 1
+      train_merge_20250424001206_982635_20250424_001211_651:
+        sample_interval: 1
+      train_merge_20250424001407_465959_20250424_001411_217:
+        sample_interval: 1
+      train_merge_20250424001608_150025_20250424_001612_445:
+        sample_interval: 1
+      train_merge_20250424001808_307846_20250424_001812_485:
+        sample_interval: 1
+      train_merge_20250424002008_288587_20250424_002013_956:
+        sample_interval: 1
+      train_merge_20250424002208_456670_20250424_002213_662:
+        sample_interval: 1
+      train_merge_20250424002408_638057_20250424_002411_686:
+        sample_interval: 1
+      train_merge_20250424002608_291891_20250424_002612_816:
+        sample_interval: 1
+      train_merge_20250424002809_734712_20250424_002813_137:
+        sample_interval: 1
+      train_merge_20250424003012_408036_20250424_003019_944:
+        sample_interval: 1
+      train_merge_20250424003209_115392_20250424_003214_245:
+        sample_interval: 1
+      train_merge_20250424003411_562922_20250424_003417_959:
+        sample_interval: 1
+      train_merge_20250424003612_699948_20250424_003616_528:
+        sample_interval: 1
+      train_merge_20250424003811_530875_20250424_003815_89:
+        sample_interval: 1
+      train_merge_20250424004011_342193_20250424_004017_861:
+        sample_interval: 1
+      train_merge_20250424004211_792251_20250424_004215_464:
+        sample_interval: 1
+      train_merge_20250424004411_065214_20250424_004414_995:
+        sample_interval: 1
+      train_merge_20250424004612_181801_20250424_004616_484:
+        sample_interval: 1
+      train_merge_20250424004812_361660_20250424_004816_561:
+        sample_interval: 1
+      train_merge_20250424005012_097171_20250424_005016_86:
+        sample_interval: 1
+      train_merge_20250424005212_746545_20250424_005217_410:
+        sample_interval: 1
+      train_merge_20250424005413_267665_20250424_005417_439:
+        sample_interval: 1
+      train_merge_20250424005613_467280_20250424_005617_126:
+        sample_interval: 1
+      train_merge_20250424005813_296954_20250424_005817_169:
+        sample_interval: 1
+      train_merge_20250424010014_279425_20250424_010019_110:
+        sample_interval: 1
+      train_merge_20250424010214_655263_20250424_010219_379:
+        sample_interval: 1
+      train_merge_20250424010413_482120_20250424_010419_92:
+        sample_interval: 1
+      train_merge_20250424010614_524522_20250424_010618_746:
+        sample_interval: 1
+      train_merge_20250424010815_364332_20250424_010819_216:
+        sample_interval: 1
+      train_merge_20250424011015_424167_20250424_011018_410:
+        sample_interval: 1
+      train_merge_20250424011216_885341_20250424_011220_671:
+        sample_interval: 1
+      train_merge_20250424011416_233475_20250424_011420_857:
+        sample_interval: 1
+      train_merge_20250424011615_601924_20250424_011619_871:
+        sample_interval: 1
+      train_merge_20250424011816_530891_20250424_011820_432:
+        sample_interval: 1
+      train_merge_20250424012016_898863_20250424_012019_716:
+        sample_interval: 1
+      train_merge_20250424012214_915488_20250424_012218_423:
+        sample_interval: 1
+      train_merge_20250424012414_789476_20250424_012420_301:
+        sample_interval: 1
+      train_merge_20250424012616_463666_20250424_012621_157:
+        sample_interval: 1
+      train_merge_20250424012817_892151_20250424_012821_418:
+        sample_interval: 1
+      train_merge_20250424013017_431142_20250424_013023_866:
+        sample_interval: 1
+      train_merge_20250424013218_282611_20250424_013222_299:
+        sample_interval: 1
+      train_merge_20250424013417_541513_20250424_013421_845:
+        sample_interval: 1
+      train_merge_20250424013616_657301_20250424_013623_351:
+        sample_interval: 1
+      train_merge_20250424013819_663264_20250424_013824_546:
+        sample_interval: 1
+      train_merge_20250424014017_229410_20250424_014024_225:
+        sample_interval: 1
+      train_merge_20250424014219_399844_20250424_014224_347:
+        sample_interval: 1
+      train_merge_20250424014418_865311_20250424_014423_404:
+        sample_interval: 1
+      train_merge_20250424014618_471400_20250424_014625_807:
+        sample_interval: 1
+      train_merge_20250424014819_019605_20250424_014824_134:
+        sample_interval: 1
+      train_merge_20250424015019_776256_20250424_015023_695:
+        sample_interval: 1
+      train_merge_20250424015219_465078_20250424_015226_916:
+        sample_interval: 1
+      train_merge_20250424015420_798916_20250424_015425_64:
+        sample_interval: 1
+      train_merge_20250424015619_143251_20250424_015623_121:
+        sample_interval: 1
+      train_merge_20250424015819_029643_20250424_015823_278:
+        sample_interval: 1
+      train_merge_20250424023618_535778_20250424_023621_76:
+        sample_interval: 1
+      train_merge_20250424030418_344686_20250424_030422_600:
+        sample_interval: 1
+      train_merge_20250424035418_254705_20250424_035423_316:
+        sample_interval: 1
+      train_merge_20250424045013_984499_20250424_045016_625:
+        sample_interval: 1
+      train_merge_20250424045516_693281_20250424_045521_277:
+        sample_interval: 1
+      train_merge_20250424050017_919640_20250424_050022_426:
+        sample_interval: 1
+      train_merge_20250424050517_419599_20250424_050522_119:
+        sample_interval: 1
+      train_merge_20250424051019_401910_20250424_051023_218:
+        sample_interval: 1
+      train_merge_20250424052013_274443_20250424_052017_994:
+        sample_interval: 1
+      train_merge_20250424052513_294430_20250424_052518_945:
+        sample_interval: 1
+      train_merge_20250424053020_030298_20250424_053024_913:
+        sample_interval: 1
+      train_merge_20250424055012_486385_20250424_055016_506:
+        sample_interval: 1
+      train_merge_20250424055512_652587_20250424_055516_917:
+        sample_interval: 1
+      train_merge_20250424060013_846053_20250424_060020_619:
+        sample_interval: 1
+      train_merge_20250424060517_154623_20250424_060522_318:
+        sample_interval: 1
+      train_merge_20250424061018_923106_20250424_061021_642:
+        sample_interval: 1
+      train_merge_20250424061522_965191_20250424_061527_331:
+        sample_interval: 1
+      train_merge_20250424062014_799537_20250424_062020_78:
+        sample_interval: 1
+      train_merge_20250424062511_509296_20250424_062515_893:
+        sample_interval: 1
+      train_merge_20250424063017_430438_20250424_063022_111:
+        sample_interval: 1
+      train_merge_20250424063518_632689_20250424_063522_508:
+        sample_interval: 1
+      train_merge_20250424064019_754446_20250424_064023_155:
+        sample_interval: 1
+      train_merge_20250424065519_232216_20250424_065524_452:
+        sample_interval: 1
+      train_merge_20250424070015_410140_20250424_070018_931:
+        sample_interval: 1
+      train_merge_20250424070515_288462_20250424_070519_61:
+        sample_interval: 1
+      train_merge_20250424071016_818527_20250424_071020_496:
+        sample_interval: 1
+      train_merge_20250424071517_340976_20250424_071522_933:
+        sample_interval: 1
+      train_merge_20250424072018_034825_20250424_072022_113:
+        sample_interval: 1
+      train_merge_20250424072518_422154_20250424_072523_828:
+        sample_interval: 1
+      train_merge_20250424073019_364423_20250424_073023_716:
+        sample_interval: 1
+      train_merge_20250424073519_942195_20250424_073524_229:
+        sample_interval: 1
+      train_merge_20250424074012_090125_20250424_074015_857:
+        sample_interval: 1
+      train_merge_20250424074516_195519_20250424_074521_763:
+        sample_interval: 1
+      train_merge_20250424075015_345161_20250424_075019_117:
+        sample_interval: 1
+      train_merge_20250424075517_941088_20250424_075520_742:
+        sample_interval: 1
+      train_merge_20250424080019_570148_20250424_080024_190:
+        sample_interval: 1
+      train_merge_20250424080518_895183_20250424_080522_855:
+        sample_interval: 1
+      train_merge_20250424081019_881810_20250424_081022_687:
+        sample_interval: 1
+      train_merge_20250424081512_671730_20250424_081517_445:
+        sample_interval: 1
+      train_merge_20250424082013_436991_20250424_082017_526:
+        sample_interval: 1
+      train_merge_20250424082513_599412_20250424_082518_518:
+        sample_interval: 1
+      train_merge_20250424083015_448776_20250424_083020_649:
+        sample_interval: 1
+      train_merge_20250424083507_059679_20250424_083510_754:
+        sample_interval: 1
+      train_merge_20250424084007_302872_20250424_084013_436:
+        sample_interval: 1
+      train_merge_20250424084509_322988_20250424_084514_288:
+        sample_interval: 1
+      train_merge_20250424085009_509771_20250424_085013_872:
+        sample_interval: 1
+      train_merge_20250424085509_891713_20250424_085515_757:
+        sample_interval: 1
+      train_merge_20250424090010_409939_20250424_090014_370:
+        sample_interval: 1
+      train_merge_20250424090509_565380_20250424_090513_963:
+        sample_interval: 1
+      train_merge_20250424091010_959211_20250424_091015_891:
+        sample_interval: 1
+      train_merge_20250424091512_669797_20250424_091517_352:
+        sample_interval: 1
+      train_merge_20250424092010_966319_20250424_092014_22:
+        sample_interval: 1
+      train_merge_20250424092510_161524_20250424_092515_804:
+        sample_interval: 1
+      train_merge_20250424093012_933875_20250424_093017_317:
+        sample_interval: 1
+      train_merge_20250424093512_631766_20250424_093516_303:
+        sample_interval: 1
+      train_merge_20250424094013_755451_20250424_094017_431:
+        sample_interval: 1
+      train_merge_20250424094515_528710_20250424_094521_27:
+        sample_interval: 1
+      train_merge_20250424095013_614836_20250424_095016_812:
+        sample_interval: 1
+      train_merge_20250424095124_740120_20250424_095129_47:
+        sample_interval: 1
+      train_merge_20250424095215_048049_20250424_095219_555:
+        sample_interval: 1
+      train_merge_20250424095414_815597_20250424_095417_745:
+        sample_interval: 1
+      train_merge_20250424095609_639409_20250424_095614_443:
+        sample_interval: 1
+      train_merge_20250424095808_796069_20250424_095813_970:
+        sample_interval: 1
+      train_merge_20250424100011_478796_20250424_100016_145:
+        sample_interval: 1
+      train_merge_20250424100210_751937_20250424_100215_22:
+        sample_interval: 1
+      train_merge_20250424100412_588904_20250424_100415_849:
+        sample_interval: 1
+      train_merge_20250424100613_600425_20250424_100617_791:
+        sample_interval: 1
+      train_merge_20250424100815_778857_20250424_100819_613:
+        sample_interval: 1
+      train_merge_20250424101014_408814_20250424_101018_350:
+        sample_interval: 1
+      train_merge_20250424101215_846377_20250424_101218_890:
+        sample_interval: 1
+      train_merge_20250424101415_353718_20250424_101419_123:
+        sample_interval: 1
+      train_merge_20250424101616_374281_20250424_101619_746:
+        sample_interval: 1
+      train_merge_20250424101812_739756_20250424_101816_346:
+        sample_interval: 1
+      train_merge_20250424102006_347939_20250424_102010_7:
+        sample_interval: 1
+      train_merge_20250424102206_700704_20250424_102210_783:
+        sample_interval: 1
+      train_merge_20250424102407_178422_20250424_102411_280:
+        sample_interval: 1
+      train_merge_20250424102606_500358_20250424_102610_255:
+        sample_interval: 1
+      train_merge_20250424102809_670502_20250424_102814_221:
+        sample_interval: 1
+      train_merge_20250424103010_211746_20250424_103014_228:
+        sample_interval: 1
+      train_merge_20250424103211_431163_20250424_103218_352:
+        sample_interval: 1
+      train_merge_20250424103408_404835_20250424_103412_932:
+        sample_interval: 1
+      train_merge_20250424103611_350316_20250424_103615_186:
+        sample_interval: 1
+      train_merge_20250424103813_237332_20250424_103817_142:
+        sample_interval: 1
+      train_merge_20250424104011_646767_20250424_104014_444:
+        sample_interval: 1
+      train_merge_20250424104213_067851_20250424_104217_229:
+        sample_interval: 1
+      train_merge_20250424104413_251171_20250424_104416_249:
+        sample_interval: 1
+      train_merge_20250424104614_277407_20250424_104620_298:
+        sample_interval: 1
+      train_merge_20250424104814_595281_20250424_104818_33:
+        sample_interval: 1
+      train_merge_20250424105008_375219_20250424_105014_44:
+        sample_interval: 1
+      train_merge_20250424105208_737248_20250424_105213_160:
+        sample_interval: 1
+      train_merge_20250424105408_313618_20250424_105413_30:
+        sample_interval: 1
+      train_merge_20250424105607_129255_20250424_105611_854:
+        sample_interval: 1
+      train_merge_20250424105810_118916_20250424_105814_24:
+        sample_interval: 1
+      train_merge_20250424110013_636181_20250424_110020_707:
+        sample_interval: 1
+      train_merge_20250424110213_397111_20250424_110217_629:
+        sample_interval: 1
+      train_merge_20250424110407_654172_20250424_110411_882:
+        sample_interval: 1
+      train_merge_20250424110607_522903_20250424_110610_446:
+        sample_interval: 1
+      train_merge_20250424110807_497309_20250424_110812_134:
+        sample_interval: 1
+      train_merge_20250424111008_524191_20250424_111012_450:
+        sample_interval: 1
+      train_merge_20250424111212_445445_20250424_111215_988:
+        sample_interval: 1
+      train_merge_20250424111413_889984_20250424_111417_198:
+        sample_interval: 1
+      train_merge_20250424111612_353660_20250424_111616_903:
+        sample_interval: 1
+      train_merge_20250424111813_224221_20250424_111817_731:
+        sample_interval: 1
+      train_merge_20250424112014_424807_20250424_112018_199:
+        sample_interval: 1
+      train_merge_20250424112212_428863_20250424_112216_940:
+        sample_interval: 1
+      train_merge_20250424112405_655219_20250424_112409_826:
+        sample_interval: 1
+      train_merge_20250424112606_444224_20250424_112611_6:
+        sample_interval: 1
+      train_merge_20250424112805_176237_20250424_112810_325:
+        sample_interval: 1
+      train_merge_20250424113006_547670_20250424_113010_781:
+        sample_interval: 1
+      train_merge_20250424113206_699787_20250424_113210_617:
+        sample_interval: 1
+      train_merge_20250424113409_351779_20250424_113413_371:
+        sample_interval: 1
+      train_merge_20250424113607_589760_20250424_113610_730:
+        sample_interval: 1
+      train_merge_20250424113807_019869_20250424_113811_893:
+        sample_interval: 1
+      train_merge_20250424114005_442192_20250424_114009_847:
+        sample_interval: 1
+      train_merge_20250424114206_610605_20250424_114210_67:
+        sample_interval: 1
+      train_merge_20250424114407_549998_20250424_114410_529:
+        sample_interval: 1
+      train_merge_20250424114608_914454_20250424_114612_87:
+        sample_interval: 1
+      train_merge_20250424114808_802058_20250424_114811_654:
+        sample_interval: 1
+      train_merge_20250424115008_765103_20250424_115012_522:
+        sample_interval: 1
+      train_merge_20250424115209_118802_20250424_115215_317:
+        sample_interval: 1
+      train_merge_20250424115410_968299_20250424_115416_463:
+        sample_interval: 1
+      train_merge_20250424120016_717409_20250424_120022_986:
+        sample_interval: 1
+      train_merge_20250424120211_434172_20250424_120216_895:
+        sample_interval: 1
+      train_merge_20250424120412_831419_20250424_120417_985:
+        sample_interval: 1
+      train_merge_20250424130206_481824_20250424_130212_7:
+        sample_interval: 1
+      train_merge_20250424130407_246017_20250424_130410_707:
+        sample_interval: 1
+      train_merge_20250424130609_229859_20250424_130612_556:
+        sample_interval: 1
+      train_merge_20250424130808_097740_20250424_130812_52:
+        sample_interval: 1
+      train_merge_20250424131008_722439_20250424_131011_477:
+        sample_interval: 1
+      train_merge_20250424131208_315323_20250424_131212_717:
+        sample_interval: 1
+      train_merge_20250424131409_117334_20250424_131412_926:
+        sample_interval: 1
+      train_merge_20250424131608_609873_20250424_131612_699:
+        sample_interval: 1
+      train_merge_20250424131810_629833_20250424_131814_834:
+        sample_interval: 1
+      train_merge_20250424132012_539362_20250424_132017_279:
+        sample_interval: 1
+      train_merge_20250424132210_765029_20250424_132215_477:
+        sample_interval: 1
+      train_merge_20250424133410_702251_20250424_133414_365:
+        sample_interval: 1
+      train_merge_20250424135008_942302_20250424_135013_999:
+        sample_interval: 1
+      train_merge_20250424140609_383344_20250424_140613_28:
+        sample_interval: 1
+      train_merge_20250424162607_262256_20250424_162612_460:
+        sample_interval: 1
+      train_merge_20250424162727_430139_20250424_162730_633:
+        sample_interval: 1
+      train_merge_20250424162745_975318_20250424_162750_41:
+        sample_interval: 1
+      train_merge_20250424162809_247046_20250424_162813_556:
+        sample_interval: 1
+      train_merge_20250424162844_264247_20250424_162847_539:
+        sample_interval: 1
+      train_merge_20250424163024_405987_20250424_163028_660:
+        sample_interval: 1
+      train_merge_20250424163052_307246_20250424_163055_73:
+        sample_interval: 1
+      train_merge_20250424165712_504888_20250424_165718_298:
+        sample_interval: 1
+      train_merge_20250424165734_188967_20250424_165737_684:
+        sample_interval: 1
+      train_merge_20250424173141_859441_20250424_173145_487:
+        sample_interval: 1
+      train_merge_20250424173200_455675_20250424_173203_968:
+        sample_interval: 1
+      train_merge_20250424173255_885455_20250424_173259_786:
+        sample_interval: 1
+      train_merge_20250424173658_144942_20250424_173704_426:
+        sample_interval: 1
+      train_merge_20250424173732_569558_20250424_173735_536:
+        sample_interval: 1
+      train_merge_20250424174339_777713_20250424_174342_975:
+        sample_interval: 1
+      train_merge_20250424174401_003271_20250424_174405_200:
+        sample_interval: 1
+      train_merge_20250424174434_907599_20250424_174438_763:
+        sample_interval: 1
+      train_merge_20250424174457_873216_20250424_174500_944:
+        sample_interval: 1
+      train_merge_20250424174520_887923_20250424_174524_888:
+        sample_interval: 1
+      train_merge_20250424174538_868885_20250424_174541_437:
+        sample_interval: 1
+      train_merge_20250424174619_490583_20250424_174623_486:
+        sample_interval: 1
+      train_merge_20250424175313_813423_20250424_175317_610:
+        sample_interval: 1
+      train_merge_20250424175354_119872_20250424_175357_651:
+        sample_interval: 1
+      train_merge_20250424175446_413024_20250424_175450_59:
+        sample_interval: 1
+      train_merge_20250424175608_605635_20250424_175613_412:
+        sample_interval: 1
+      train_merge_20250424180050_881721_20250424_180054_181:
+        sample_interval: 1
+  Beijing_hdflow_driving_test_field_0524:
+    AB7019:
+      Site_AB7019_20250227:
+        sample_interval: 1
+      Site_AB7019_20250228:
+        sample_interval: 1
+      Site_AB7019_20250303:
+        sample_interval: 1
+      Site_AB7019_20250304:
+        sample_interval: 1
+      Site_AB7019_20250305:
+        sample_interval: 1
+      Site_AB7019_20250306:
+        sample_interval: 1
+      Site_AB7019_20250307:
+        sample_interval: 1
+      Site_AB7019_20250308:
+        sample_interval: 1
+      Site_AB7019_20250310:
+        sample_interval: 1
+      Site_AB7019_20250313:
+        sample_interval: 1
+      Site_AB7019_20250314:
+        sample_interval: 1
+    C29102:
+      Site_C29102_20240827:
+        sample_interval: 1
+      Site_C29102_20240828:
+        sample_interval: 1
+      Site_C29102_20240829:
+        sample_interval: 1
+      Site_C29102_20240830:
+        sample_interval: 1
+      Site_C29102_20250421:
+        sample_interval: 1
+      Site_C29102_20250422:
+        sample_interval: 1
+      Site_C29102_20250423:
+        sample_interval: 1
+      Site_C29102_20250424:
+        sample_interval: 1
+      Site_C29102_20250425:
+        sample_interval: 1
+      Site_C29102_20250426:
+        sample_interval: 1
+      Site_C29102_20250427:
+        sample_interval: 1
+      Site_C29102_20250428:
+        sample_interval: 1
+      Site_C29102_20250429:
+        sample_interval: 1
+    C72761:
+      Site_C72761_20241107:
+        sample_interval: 1
+      Site_C72761_20241108:
+        sample_interval: 1
+      Site_C72761_20241109:
+        sample_interval: 1
+      Site_C72761_20241110:
+        sample_interval: 1
+      Site_C72761_20241111:
+        sample_interval: 1
+      Site_C72761_20241112:
+        sample_interval: 1
+      Site_C72761_20241216:
+        sample_interval: 1
+      Site_C72761_20241217:
+        sample_interval: 1
+      Site_C72761_20241218:
+        sample_interval: 1
+      Site_C72761_20241219:
+        sample_interval: 1
+      Site_C72761_20241220:
+        sample_interval: 1
+      Site_C72761_20241223:
+        sample_interval: 1
+      Site_C72761_20241224:
+        sample_interval: 1
+      Site_C72761_20241225:
+        sample_interval: 1
+      Site_C72761_20241226:
+        sample_interval: 1
+      Site_C72761_20241227:
+        sample_interval: 1
+      Site_C72761_20241230:
+        sample_interval: 1
+      Site_C72761_20241231:
+        sample_interval: 1
+      Site_C72761_20250102:
+        sample_interval: 1
+    CK3035:
+      Site_CK3035_20250319:
+        sample_interval: 1
+    EB8639:
+      Site_EB8639_20241107:
+        sample_interval: 1
+      Site_EB8639_20241108:
+        sample_interval: 1
+      Site_EB8639_20241109:
+        sample_interval: 1
+      Site_EB8639_20241110:
+        sample_interval: 1
+      Site_EB8639_20241111:
+        sample_interval: 1
+      Site_EB8639_20241112:
+        sample_interval: 1
+      Site_EB8639_20241113:
+        sample_interval: 1
+      Site_EB8639_20241114:
+        sample_interval: 1
+      Site_EB8639_20241115:
+        sample_interval: 1
+      Site_EB8639_20241216:
+        sample_interval: 1
+      Site_EB8639_20241217:
+        sample_interval: 1
+      Site_EB8639_20241218:
+        sample_interval: 1
+      Site_EB8639_20241219:
+        sample_interval: 1
+      Site_EB8639_20241220:
+        sample_interval: 1
+      Site_EB8639_20241223:
+        sample_interval: 1
+      Site_EB8639_20241224:
+        sample_interval: 1
+      Site_EB8639_20241225:
+        sample_interval: 1
+      Site_EB8639_20241226:
+        sample_interval: 1
+      Site_EB8639_20241227:
+        sample_interval: 1
+      Site_EB8639_20241230:
+        sample_interval: 1
+      Site_EB8639_20241231:
+        sample_interval: 1
+      Site_EB8639_20250102:
+        sample_interval: 1
+    EF6208:
+      Site_EF6208_20250227:
+        sample_interval: 1
+      Site_EF6208_20250228:
+        sample_interval: 1
+      Site_EF6208_20250304:
+        sample_interval: 1
+      Site_EF6208_20250305:
+        sample_interval: 1
+      Site_EF6208_20250306:
+        sample_interval: 1
+      Site_EF6208_20250307:
+        sample_interval: 1
+      Site_EF6208_20250308:
+        sample_interval: 1
+      Site_EF6208_20250310:
+        sample_interval: 1
+      Site_EF6208_20250313:
+        sample_interval: 1
+      Site_EF6208_20250314:
+        sample_interval: 1
+    EA6512:
+      Site_EA6512_20250422:
+        sample_interval: 1
+      Site_EA6512_20250423:
+        sample_interval: 1
+      Site_EA6512_20250424:
+        sample_interval: 1
+      Site_EA6512_20250425:
+        sample_interval: 1
+      Site_EA6512_20250426:
+        sample_interval: 1
+      Site_EA6512_20250427:
+        sample_interval: 1
+      Site_EA6512_20250428:
+        sample_interval: 1
+      Site_EA6512_20250429:
+        sample_interval: 1
+    EV2270:
+      Site_EV2270_20250421:
+        sample_interval: 1
+      Site_EV2270_20250422:
+        sample_interval: 1
+      Site_EV2270_20250423:
+        sample_interval: 1
+      Site_EV2270_20250424:
+        sample_interval: 1
+      Site_EV2270_20250425:
+        sample_interval: 1

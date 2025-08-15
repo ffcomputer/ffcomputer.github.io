@@ -1,0 +1,151 @@
+custom_setters:
+  ######## a100 path
+  # setters_list: [
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib2/output_MapCategory_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib2/output_MapPts_L1_sensitive_ops.pt,  # 1
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib2/output_map_ref_L1_sensitive_ops.pt,  # 2
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib2/output_MapExtraRoadedgeType_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib3/output_MapExtraLanelineType_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib3/output_MapExtraArrowType_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib3/output_MapExtraArrowYaw_L1_sensitive_ops.pt,  # 6
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib3/output_MapExtraCrosswalkWide_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib4/output_MapExtraSlotType_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib4/output_MapExtraSlotEnable_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib5/output_MapExtraSlotLock_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib5/output_MapExtraSlotLockOpen_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib5/output_MapExtraSlotLockPt_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib4/output_MapExtraSlotOcc_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib4/output_MapExtraSlotRod_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib5/output_MapExtraSlotRodPt_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib5/output_MapExtraVisibility_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib0/output_ObstacleCategory_L1_sensitive_ops.pt,  # category 
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib0/output_ObstacleCtr_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib0/output_obstacle_ref_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib0/output_ObstacleSize_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib1/output_ObstacleYaw_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib1/output_ObstacleOcclusion_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib1/output_ObstacleStatic_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib1/output_ObstacleVelocity_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib6/output_FreespaceCategory_L1_sensitive_ops.pt,   # freespace 25
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib6/output_FreespaceMultiCategory_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib6/output_FreespaceHeightCategory_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib6/output_FreespaceHeightReg_L1_sensitive_ops.pt,
+  #   /horizon-bucket/carizon_perception_model/Bev/VW_algorithm/02_perception/03_data_model/rongdi.yu/debug_files/v8.0.0_parking/floatVScalib6/output_FreespaceVismask_L1_sensitive_ops.pt,
+  # ]
+  ######## h20 path
+  setters_list: [
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib2/output_MapCategory_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib2/output_MapPts_L1_sensitive_ops.pt,  # 1
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib2/output_map_ref_L1_sensitive_ops.pt,  # 2
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib2/output_MapExtraRoadedgeType_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib3/output_MapExtraLanelineType_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib3/output_MapExtraArrowType_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib3/output_MapExtraArrowYaw_L1_sensitive_ops.pt,  # 6
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib3/output_MapExtraCrosswalkWide_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib4/output_MapExtraSlotType_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib4/output_MapExtraSlotEnable_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib5/output_MapExtraSlotLock_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib5/output_MapExtraSlotLockOpen_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib5/output_MapExtraSlotLockPt_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib4/output_MapExtraSlotOcc_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib4/output_MapExtraSlotRod_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib5/output_MapExtraSlotRodPt_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib5/output_MapExtraVisibility_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib0/output_ObstacleCategory_L1_sensitive_ops.pt,  # category 
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib0/output_ObstacleCtr_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib0/output_obstacle_ref_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib0/output_ObstacleSize_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib1/output_ObstacleYaw_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib1/output_ObstacleOcclusion_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib1/output_ObstacleStatic_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib1/output_ObstacleVelocity_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib6/output_FreespaceCategory_L1_sensitive_ops.pt,   # freespace 25
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib6/output_FreespaceMultiCategory_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib6/output_FreespaceHeightCategory_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib6/output_FreespaceHeightReg_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception_model/bev_model/rongdi.yu/v8.0.0_parking/floatVScalib6/output_FreespaceVismask_L1_sensitive_ops.pt,
+  ]
+  setter_type:
+    calib: [
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+    ]
+    qat: [
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+    ]
+  setter_ratio: [ 3, 3, 3, 3, 3,
+                  3, 3, 3, 3, 3,
+                  3, 3, 3, 3, 3,
+                  3, 3, 2, 2, 2,
+                  2, 2, 2, 2, 2,
+                  3, 3, 3, 3, 3 ]
+
+setter_default: {
+  calib: default_calibration_qconfig_setter,
+  qat: default_qat_fixed_act_qconfig_setter
+    # calib: calibration_8bit_weight_16bit_act_qconfig_setter,
+  # qat: qat_8bit_weight_16bit_fixed_act_qconfig_setter
+}
+module_name_to_qconfig:
+  calib: {
+    model.temporal.motion_align.quant: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.decoder._generated_add_3: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.2.6: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.3.6: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.view_transformation.upsample_layers.0: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.temporal.cell.conv: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.temporal.cell._generated_add_0: default_calib_8bit_fake_quant_qconfig,
+    model.temporal.cell._generated_mul_2: default_calib_8bit_fake_quant_qconfig,
+    model.temporal._generated_cat_0: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.0.6: calib_weight_act_both_int16_qconfig,
+    model.map_head.sparse_head.pts_branches.0.4: calib_weight_act_both_int8_qconfig,
+    model.map_head.sparse_head.decoder._generated_add_0: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.backbone_group2.truck.patch_embed.1.0: default_calib_8bit_fake_quant_qconfig,
+    model.backbone_group1.truck.patch_embed.1.0: default_calib_8bit_fake_quant_qconfig,
+    model.backbone_group0.truck.patch_embed.1.0: default_calib_8bit_fake_quant_qconfig,
+    model.bev_upsample.upsample_module.1: default_calib_8bit_fake_quant_qconfig,
+  }
+  qat: {
+    model.temporal.motion_align.quant: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.decoder._generated_add_3: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.2.6: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.3.6: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.view_transformation.upsample_layers.0: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.temporal.cell.conv: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.temporal.cell._generated_add_0: default_qat_8bit_fixed_act_fake_quant_qconfig,
+    model.temporal.cell._generated_mul_2: default_qat_8bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.0.6: qat_weight_act_both_int16_qconfig,
+    model.map_head.sparse_head.pts_branches.0.4: qat_weight_act_both_int8_qconfig,
+    model.map_head.sparse_head.decoder._generated_add_0: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.backbone_group2.truck.patch_embed.1.0: default_qat_8bit_fixed_act_fake_quant_qconfig,
+    model.backbone_group1.truck.patch_embed.1.0: default_qat_8bit_fixed_act_fake_quant_qconfig,
+    model.backbone_group0.truck.patch_embed.1.0: default_qat_8bit_fixed_act_fake_quant_qconfig,
+    model.bev_upsample.upsample_module.1: default_qat_8bit_fixed_act_fake_quant_qconfig,
+  }

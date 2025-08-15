@@ -1,0 +1,575 @@
+Global:
+  save_path: '/job_data/models'
+  tb_path: '/tensorboard_logs/'
+  load_from: 'todo'
+  resume_ckpt: false
+  temporal_len: &temporal_len 8
+  eval_temporal_len: &eval_temporal_len 50
+  grid_conf:
+    xbound: [ -50.0, 120.0, 0.25 ]
+    ybound: [ -50.0, 50.0, 0.25 ]
+    zbound: [ -10.0, 10.0, 20.0 ]
+    dbound: [ 2.0, 64.0, 1.0 ]
+  ego_range: [ -0.4, -0.8, 2.0, 0.8 ] # bottom, right, top, left
+  raw_size:
+    camera_front: [ 2160, 3840 ] # h,w
+    camera_front_30fov: [ 2160, 3840 ]
+    camera_front_left: [ 1280, 1920 ]
+    camera_front_right: [ 1280, 1920 ]
+    camera_rear_left: [ 1280, 1920 ]
+    camera_rear_right: [ 1280, 1920 ]
+    camera_rear: [ 1280, 1920 ]
+  load_size:
+    camera_front: [ 2160, 3840 ] # h,w
+    camera_front_30fov: [ 1080, 1920 ]
+    camera_front_left: [ 640, 960 ]
+    camera_front_right: [ 640, 960 ]
+    camera_rear_left: [ 640, 960 ]
+    camera_rear_right: [ 640, 960 ]
+    camera_rear: [ 640, 960 ]
+  input_size:
+    camera_front: [ 768, 1920 ] # h,w
+    camera_front_30fov: [ 1080, 1920 ]
+    camera_front_left: [ 640, 960 ]
+    camera_front_right: [ 640, 960 ]
+    camera_rear_left: [ 640, 960 ]
+    camera_rear_right: [ 640, 960 ]
+    camera_rear: [ 640, 960 ]
+
+Train:
+  max_epoch: 40
+  max_steps: 100 # calib train and eval interval step
+  image_per_gpu: 16  # qat -> image_per_gpu: 8
+  worker_per_gpu: 8
+  eval_every_epoch: 10
+  every_n_train_steps: 100 # qat eval interval step
+  log_every_step: 1000
+  sync_batchnorm: True
+  gradient_clip_algorithm: value
+  gradient_clip_val: 2
+  lr_ratio: { backbone: 0.1 }
+  optimizer: { type: AdamW, lr: 8.0e-04, weight_decay: 1.0e-02 }  # qat: 48*8 -> lr: 1.0e-04
+  lr_scheduler: { type: WarmUpCosineAnnealingLR, T_warmup: 2000, warmup_ratio: 1.0e-3, eta_min: 1.0e-07 }
+
+Backbone:
+  group0:
+    type: HeNet
+    sub_type: T2M
+    freeze: true
+    load: true
+    input_cameras: [ camera_front ]
+  group1:
+    type: HeNet
+    sub_type: T2M
+    freeze: true
+    load: true
+    input_cameras: [ camera_front_30fov ]
+  group2:
+    type: HeNet
+    sub_type: T2M
+    freeze: true
+    load: true
+    input_cameras: [ camera_front_left, camera_front_right, camera_rear_left, camera_rear_right ]
+  group3:
+    type: HeNet
+    sub_type: T2M
+    freeze: true
+    load: true
+    input_cameras: [ camera_rear ]
+
+Neck:
+  group0:
+    type: BiFPN
+    freeze: true
+    load: true
+    output_channel: 256
+    output_levels_index: [ 0 ] # p3
+  group1:
+    type: BiFPN
+    freeze: true
+    load: true
+    output_channel: 256
+    output_levels_index: [ 0 ] # p3
+  group2:
+    type: BiFPN
+    freeze: true
+    load: true
+    output_channel: 256
+    output_levels_index: [ 0 ] # p3
+  group3:
+    type: BiFPN
+    freeze: true
+    load: true
+    output_channel: 256
+    output_levels_index: [ 0 ] # p3
+
+ViewTransformation:
+  type: BevFormer
+  freeze: false
+  load: true
+  hidden_dim: 256
+  nhead: 8
+  num_decoder_layers: 1
+  dec_n_points: 1
+  dim_feedforward: 1024
+  dropout: 0.1
+  fpn_level: [ 0 ]
+  grid_resolution: [ 2, 2, 1 ]
+  z_range: [ -1.5, 2.5 ]
+  grid_align_num: 25
+
+Temporal:
+  type: ConvLSTM
+  use_mln: false
+  in_c: 256
+  hidden_c: 256
+  kernel: 3
+  stride: 1
+
+BevUpsample:
+  type: BevUpsample
+  freeze: false
+  load: true
+  upsample: 4
+  d_model: 256
+
+Dataset:
+  train_transform:
+    resize:
+      type: Resize3DV
+      size: [ [ 1080, 1920 ], [ 1080, 1920 ], [ 640, 960 ], [ 640, 960 ], [ 640, 960 ], [ 640, 960 ], [ 640, 960 ] ]
+    crop:
+      type: Crop3DV
+      left: [ 0, 0, 0, 0, 0, 0, 0 ]
+      top: [ 72, 0, 0, 0, 0, 0, 0 ]
+      height: [ 768, 1080, 640, 640, 640, 640, 640 ]
+      width: [ 1920, 1920, 960, 960, 960, 960, 960 ]
+    augment:
+      type: PhotoAugment
+    toTensor:
+      type: ToTensor3DV
+    toYuv:
+      type: ConvertToYuv
+    normalize:
+      type: Normalize3DV
+      mean: 128
+      std: 128
+    toTemporal:
+      type: ToTemporal3DV
+    reformatCalibration:
+      type: ReformatCalibration
+  eval_transform:
+    resize:
+      type: Resize3DV
+      size: [ [ 1080, 1920 ], [ 1080, 1920 ], [ 640, 960 ], [ 640, 960 ], [ 640, 960 ], [ 640, 960 ], [ 640, 960 ] ]
+    crop:
+      type: Crop3DV
+      left: [ 0, 0, 0, 0, 0, 0, 0 ]
+      top: [ 72, 0, 0, 0, 0, 0, 0 ]
+      height: [ 768, 1080, 640, 640, 640, 640, 640 ]
+      width: [ 1920, 1920, 960, 960, 960, 960, 960 ]
+    toTensor:
+      type: ToTensor3DV
+    toYuv:
+      type: ConvertToYuv
+    normalize:
+      type: Normalize3DV
+      mean: 128
+      std: 128
+    toTemporal:
+      type: ToTemporal3DV
+    reformatCalibration:
+      type: ReformatCalibration
+  full_task:
+    train:
+      dataset_type: 'ClipDataset'
+      data_yaml: "dataset/config/driving_data_info.yaml"
+      version_yaml: "dataset/config/driving_data_version.yaml"
+      data_version: "driving_hdflow_train_66w_7v_clips"
+      temporal_len: *temporal_len
+      clip_total_len: 50
+      random_select: true
+    eval:
+      dataset_type: 'ClipDataset'
+      data_yaml: "dataset/config/driving_data_info.yaml"
+      version_yaml: "dataset/config/driving_data_version.yaml"
+      data_version: "driving_hdflow_eval_105_clips"
+      temporal_len: *eval_temporal_len
+      clip_total_len: 50
+      random_select: false
+    infer:
+      dataset_type: 'ClipDataset'
+      data_yaml: "dataset/config/driving_data_info.yaml"
+      version_yaml: "dataset/config/driving_data_version.yaml"
+      data_version: "driving_hdflow_eval_105_clips"
+      temporal_len: *eval_temporal_len
+      clip_total_len: 50
+      random_select: false
+
+Task:
+  obstacle:
+    sync_num_instance: true
+    output_cone: true
+    cone_class_id: [ 6, 7, 8, 9, 10 ]
+    category_dict:
+      0: [ Car, Van ]
+      1: [ Bus ]
+      2: [ Truck, Construction ]
+      3: [ Cyclist, BigMot ]
+      4: [ Tricycle ]
+      5: [ Pedestrian ]
+      6: [ TrafficCone ]
+      7: [ TrafficBollard ]
+      8: [ CrashBarrel ]
+      9: [ AFrameSign ]
+      10: [ WarningTriangle ]
+    attribute: # don't modify the order
+      ObstacleCategory:
+        hm_number: &obstacle_category_hm_number 11
+        loss_weight: 2
+        category_weight: [ 1, 2, 2, 2, 2, 2, 5, 5, 5, 5, 5 ]
+      ObstacleCtr:
+        hm_number: &obstacle_ctr_hm_number 2
+        loss_weight: 0.25
+      ObstacleSize:
+        hm_number: &obstacle_size_hm_number 3
+        loss_weight: 0.25
+      ObstacleYaw:
+        hm_number: &obstacle_yaw_hm_number 16
+        loss_weight: 0.25
+        cls_weight: 1
+        reg_weight: 5
+      ObstacleOcclusion:
+        hm_number: &obstacle_occlusion_hm_number 5
+        loss_weight: 0.25
+        category_weight: [ 1, 1, 1, 1, 1 ]
+      ObstacleVelocity:
+        hm_number: &obstacle_velocity_hm_number 2
+        loss_weight: 0.25
+    head:
+      type: ObstacleHead
+      freeze: false
+      load: true
+      in_c: 256
+      out_c: [ *obstacle_category_hm_number,
+               *obstacle_ctr_hm_number,
+               *obstacle_size_hm_number,
+               *obstacle_yaw_hm_number,
+               *obstacle_occlusion_hm_number,
+               *obstacle_velocity_hm_number ]
+      d_model: 256
+      nhead: 8
+      dim_feedforward: 1024
+      dropout: 0.1
+      dec_n_points: 2
+      activation: relu
+      num_fc: 2
+      num_decoder_layers: 4
+      grid_align_num: 120 # todo: decided by bev_size
+      num_queries: 600
+    postprocessor:
+      max_reserved_obj: 100
+      conf_threshold: [ 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2 ]
+      bev_nms_type: 'sat'
+      sat_nms_obj_scale: 0.9
+      use_let_nms: true
+      let_nms_agnostic: false
+      let_nms_params:
+        - { p_t: 0.35, min_t: 4.0, max_t: 8.0, e_loc_threshold: 1.1, angle_threshold: 3.2, area_threshold: 0.85 }
+        - { p_t: 0.35, min_t: 4.0, max_t: 8.0, e_loc_threshold: 1.1, angle_threshold: 3.2, area_threshold: 0.85 }
+        - { p_t: 0.35, min_t: 4.0, max_t: 8.0, e_loc_threshold: 1.1, angle_threshold: 3.2, area_threshold: 0.85 }
+        - { p_t: 0.35, min_t: 4.0, max_t: 8.0, e_loc_threshold: 0.5, angle_threshold: 2.4, area_threshold: 0.8 }
+        - { p_t: 0.35, min_t: 4.0, max_t: 8.0, e_loc_threshold: 0.5, angle_threshold: 2.4, area_threshold: 0.8 }
+        - { p_t: 0.35, min_t: 4.0, max_t: 8.0, e_loc_threshold: 0.3, angle_threshold: 0.3, area_threshold: 0.4, allow_yaw_opposite: true }
+        - { p_t: 0.35, min_t: 4.0, max_t: 8.0, radius: 0.36, e_loc_threshold: 1.1, angle_threshold: 3.2, area_threshold: 0.85 }
+        - { p_t: 0.35, min_t: 4.0, max_t: 8.0, radius: 0.36, e_loc_threshold: 1.1, angle_threshold: 3.2, area_threshold: 0.85 }
+        - { p_t: 0.35, min_t: 4.0, max_t: 8.0, radius: 0.36, e_loc_threshold: 1.1, angle_threshold: 3.2, area_threshold: 0.85 }
+        - { p_t: 0.35, min_t: 4.0, max_t: 8.0, radius: 0.6, e_loc_threshold: 0.5, angle_threshold: 2.4, area_threshold: 0.8 }
+        - { p_t: 0.35, min_t: 4.0, max_t: 8.0, radius: 0.6, e_loc_threshold: 0.5, angle_threshold: 2.4, area_threshold: 0.8 }
+    evaluator:
+      vehicle_class_id: '(0,1,2)'
+      vru_class_id: '(3,4,5)'
+      cone_class_id: '(6,7,8,9,10)'
+      distance_split_criteria:
+        '[0,10)m': [ 0, 10 ]
+        '[10,20)m': [ 10, 20 ]
+        '[20,40)m': [ 20, 40 ]
+        '[40,60)m': [ 40, 60 ]
+        '[60,80)m': [ 60, 80 ]
+        '[80,+inf)m': [ 80, 9999 ]
+      yaw_split_criteria:
+        yaw -:
+          - [ 67.5, 112.5 ]
+          - [ 247.5, 292.5 ]
+        yaw |:
+          - [ 0, 22.5 ]
+          - [ 157.5, 202.5 ]
+          - [ 337.5, 360 ]
+        yaw /:
+          - [ 112.5, 157.5 ]
+          - [ 292.5, 337.5 ]
+        yaw \:
+          - [ 22.5, 67.5 ]
+          - [ 202.5, 247.5 ]
+
+  map:
+    sync_num_instance: true
+    category_dict:
+      0: [ roadedge ]
+      1: [ lane ]
+      2: [ arrow ]
+      3: [ stopline ]
+      4: [ crosswalk ]
+      5: [ noparking ]
+      6: [ speedbump ]
+    attribute: # don't modify the order
+      MapCategory:
+        hm_number: &map_category_hm_number 7
+        loss_weight: 2
+        category_weight: [ 5, 2, 2, 5, 5, 5, 5 ]
+      MapPts:
+        hm_number: &map_pts_hm_number 2
+        loss_weight: 1
+        l1_loss_weight: 1
+        cos_loss_weight: 0.002
+        geo_loss_param:
+          geo_loss_weight: 0.025
+          intra_loss_weight: 1.0
+          inter_loss_weight: 1.0
+          temporal_loss_weight: 1.0
+        render_loss_param:
+          render_loss_weight: 15.0
+          render_cost_weight: 10.0
+          render_downsample: 1
+          render_layer_idxs: [ 0, 1, 2, 3 ]
+          polygon_class_ids: [ 5 ]
+          inv_smoothness: [ 6, 4, 2, 1 ]
+        only_polyline: false
+      MapExtraRoadedgeType:
+        hm_number: &map_roadedge_type_hm_number 6
+        for_category_id: 0
+        extra_label_key: type
+        extra_attr_name: roadedge_type
+        extra_attr_category_dict:
+          0: [ groundside ]
+          1: [ roadside ]
+          2: [ cone ]
+          3: [ water_horse ]
+          4: [ guardrail ]
+          5: [ other ]
+        loss_weight: 1
+      MapExtraLanelineType:
+        hm_number: &map_laneline_type_hm_number 4
+        for_category_id: 1
+        extra_label_key: type
+        extra_attr_name: laneline_type
+        extra_attr_category_dict:
+          0: [ solid ]
+          1: [ dotted, dashed, boots_dots ]
+          2: [ solid_fishbone ]
+          3: [ ldotted_fishbone ]
+        loss_weight: 1
+      MapExtraLanelineFunc:
+        hm_number: &map_laneline_func_hm_number 6
+        for_category_id: 1
+        extra_label_key: func
+        extra_attr_name: laneline_func
+        extra_attr_category_dict:
+          0: [ general ]
+          1: [ stay ]
+          2: [ guid ]
+          3: [ diversion ]
+          4: [ bus ]
+          5: [ tide, three_color, variable, other, unknown ]
+        loss_weight: 1
+      MapExtraLanelineColor:
+        hm_number: &map_laneline_color_hm_number 3
+        for_category_id: 1
+        extra_label_key: color
+        extra_attr_name: laneline_color
+        extra_attr_category_dict:
+          0: [ white ]
+          1: [ yellow ]
+          2: [ blue, orange, red, other, unknown ]
+        loss_weight: 1
+      MapExtraLanelineWide:
+        hm_number: &map_laneline_wide_hm_number 3
+        for_category_id: 1
+        extra_label_key: wide
+        extra_attr_name: laneline_wide
+        extra_attr_category_dict:
+          0: [ normal ]
+          1: [ wide ]
+          2: [ unknown ]
+        loss_weight: 1
+      MapExtraLanelineFlag:
+        hm_number: &map_laneline_flag_hm_number 3
+        for_category_id: 1
+        extra_label_key: flag
+        extra_attr_name: laneline_flag
+        extra_attr_category_dict:
+          0: [ single ]
+          1: [ double ]
+          2: [ triple, unknown ]
+        loss_weight: 1
+      MapExtraArrowType:
+        hm_number: &map_arrow_type_hm_number 19
+        for_category_id: 2
+        extra_label_key: type
+        extra_attr_name: arrow_type
+        extra_attr_category_dict:
+          0: [ Other ]
+          1: [ Straight ]
+          2: [ Turnleft ]
+          3: [ Turnright ]
+          4: [ Turnoff ]
+          5: [ Mergeleft ]
+          6: [ Mergeright ]
+          7: [ No_Straight ]
+          8: [ No_Turnleft ]
+          9: [ No_Turnright ]
+          10: [ No_Turnoff ]
+          11: [ No_Mergeleft ]
+          12: [ No_Mergeright ]
+          13: [ Turnleft_Straight, Straight_Turnleft ]
+          14: [ Turnright_Straight, Straight_Turnright ]
+          15: [ Turnleft_Turnright, Turnright_Turnleft ]
+          16: [ Turnleft_Turnoff, Turnoff_Turnleft ]
+          17: [ Straight_Turnoff, Turnoff_Straight ]
+          18: [ Straight_Turnright_Turnleft, Straight_Turnleft_Turnright, Turnleft_Straight_Turnright, Turnleft_Turnright_Straight, Turnright_Straight_Turnleft, Turnright_Turnleft_Straight ]
+        loss_weight: 0.1
+      MapExtraArrowYaw:
+        hm_number: &map_arrow_yaw_hm_number 2
+        for_category_id: 2
+        extra_label_key: yaw
+        extra_attr_name: arrow_yaw
+        loss_weight: 1
+      MapExtraCrosswalkWide:
+        hm_number: &map_crosswalk_wide_hm_number 1
+        for_category_id: 4
+        extra_label_key: wide
+        extra_attr_name: crosswalk_wide
+        loss_weight: 1
+      MapExtraVisibility:
+        hm_number: &map_visibility_hm_number  1
+        for_category_id: -1
+        extra_label_key: visibility
+        extra_attr_name: visibility
+        loss_weight: 1
+        thres: 6
+    head:
+      type: MapHead
+      freeze: false
+      load: true
+      sparse_head_type: 'MapQRHead'
+      seg_head_type: 'MapSegHead'
+      in_c: 256
+      out_c: [ *map_category_hm_number,
+               *map_pts_hm_number,
+               *map_roadedge_type_hm_number,
+               *map_laneline_type_hm_number,
+               *map_laneline_func_hm_number,
+               *map_laneline_color_hm_number,
+               *map_laneline_wide_hm_number,
+               *map_laneline_flag_hm_number,
+               *map_arrow_type_hm_number,
+               *map_arrow_yaw_hm_number,
+               *map_crosswalk_wide_hm_number,
+               *map_visibility_hm_number ]
+      d_model: 256
+      nhead: 8
+      dim_feedforward: 1024
+      dropout: 0.1
+      dec_n_points: 1
+      activation: relu
+      num_fc: 2
+      num_decoder_layers: 4
+      grid_align_num: 50 # todo: decided by bev_size
+      num_polyline: 100
+      num_pts_per_polyline: [ 30, 30, 30, 30 ]
+      with_map_prior: false
+      aux_seg:
+        seg_classes: 1
+        bev_seg:
+          thickness: 2
+          loss:
+            pos_weight: 4.0
+            loss_weight: 1.0
+        pv_seg:
+          thickness: 1
+          feat_down_sample: 8
+          loss:
+            pos_weight: 1.0
+            loss_weight: 2.0
+    postprocessor:
+      conf_threshold: [ 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2 ]
+      map_nms_param:
+        0:
+          method: dis
+          thre: 3.0
+        1:
+          method: dis
+          thre: 1.5
+        2:
+          method: dis
+          thre: 1.0
+        3:
+          method: dis
+          thre: 2.0
+        4:
+          method: iou
+          thre: 0.04
+        5:
+          method: iou
+          thre: 0.04
+        6:
+          method: dis
+          thre: 2.0
+      angle_dist_param:
+        4: { method: center_line, num_pt: 20 }
+    evaluator:
+      roadedge_class_id: 0
+      lane_class_id: 1
+      arrow_class_id: 2
+
+  freespace:
+    sync_num_instance: true
+    category_dict:
+      0: freespace_yes
+      1: freespace_no
+    attribute: # don't modify the order
+      FreespaceCategory:
+        hm_number: &freespace_category_hm_number 2
+        loss_weight: 1.0
+        category_weight: [ 1, 6 ]
+        loss_names: [ freespace_category_loss, loss_freespace_boundary ]
+        use_boundary_loss: True
+        use_pixelwise_weight: False
+        boundary_loss_weight: 5.0
+        loss_smallobj_pixel_weight: 3.0
+        ignore_index: 255
+        freespace_gt_name: [ gt_bev_freespace ]
+        output_extra_obstacle: True
+        extra_obstacle_gt_name: [ gt_extra_obstacle ]
+        output_lidardet: False
+        lidardet_veh_mask_gt_name: [ gt_lidardet_veh_mask ]
+        output_bev_small_obj_map: True
+        extra_smallobj_gt_name: [ gt_small_obj_mask ]
+        lidar_det_conf_thresh: 0.4
+        mannualabel_use_lidar_seg: False
+        output_ipm_image: False
+    head:
+      type: FreespaceHead
+      freeze: false
+      load: true
+      out_c: [ *freespace_category_hm_number ]
+      d_model: 256
+    postprocessor:
+      conf_threshold: 0.1
+    evaluator:
+      eval_vcs_range: None
+      small_obj_split_criteria:
+        '[0,3) m2': [ 0, 300 ]
+        '[3,6) m2': [ 300, 600 ]
+        '[6,9) m2': [ 600, 900 ]
+        '[9,12) m2': [ 900, 1200 ]

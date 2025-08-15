@@ -1,0 +1,84 @@
+custom_setters:
+  setters_list: [
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib4/output_map_cls_L1_sensitive_ops.pt,
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib4/output_map_pts_L1_sensitive_ops.pt,  # 1
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib4/output_map_ref_L1_sensitive_ops.pt,  # 2
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib4/output_map_attr0_L1_sensitive_ops.pt,  # roadage type
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib4/output_map_attr1_L1_sensitive_ops.pt,  # line type
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib4/output_map_attr2_L1_sensitive_ops.pt,  # line color
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib3/output_map_attr3_L1_sensitive_ops.pt,  # arrow type
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib3/output_map_attr4_L1_sensitive_ops.pt,  # arrow yaw 7
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib3/output_map_attr5_L1_sensitive_ops.pt,  # crosswalk
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib3/output_map_attr6_L1_sensitive_ops.pt,  # slot type
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib3/output_map_attr7_L1_sensitive_ops.pt,   # slot occ
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib3/output_map_attr8_L1_sensitive_ops.pt,  # slot enable
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib2/output_map_attr9_L1_sensitive_ops.pt,  # slot yaw
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib2/output_map_attr10_L1_sensitive_ops.pt,  # visibility 13
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib2/output_obstacle_cls_L1_sensitive_ops.pt,  # category 
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib2/output_obstacle_pts_L1_sensitive_ops.pt,  # centerness
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib2/output_obstacle_ref_L1_sensitive_ops.pt,  # reference
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib2/output_obstacle_attr0_L1_sensitive_ops.pt,  # ObstacleSize
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib1/output_obstacle_attr1_L1_sensitive_ops.pt,  # ObstacleYaw
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib1/output_obstacle_attr2_L1_sensitive_ops.pt,  # ObstacleVelocity
+    /horizon-bucket/carizon_perception/users/xuhl/parking/calib/bev_v5_0_0_parking_release_all_int8_20241108_203717/debug_result/floatVScalib1/output_freespace_L1_sensitive_ops.pt   # freespace
+  ]
+  setter_type:
+    calib: [
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter, sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter,
+      sensitive_op_calibration_8bit_weight_16bit_act_qconfig_setter
+    ]
+    qat: [
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter, sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter,
+      sensitive_op_qat_8bit_weight_16bit_fixed_act_qconfig_setter
+    ]
+  setter_ratio: [ 10, 15, 15, 10, 10, 10, 10, 15, 10, 10, 10, 10, 10, 10, 5, 5, 5, 5, 5, 5, 5 ]  # exp2
+
+setter_default: {
+  calib: default_calibration_qconfig_setter,
+  qat: default_qat_fixed_act_qconfig_setter
+    # calib: calibration_8bit_weight_16bit_act_qconfig_setter,
+  # qat: qat_8bit_weight_16bit_fixed_act_qconfig_setter
+}
+module_name_to_qconfig:
+  calib: {
+    model.temporal.motion_align.quant: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.decoder._generated_add_3: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.2.6: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.3.6: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.view_transformation.upsample_layers.0: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.temporal.conv_layer: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.temporal.prev_hs_quant: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.temporal._generated_cat_0: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.0.6: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+    model.map_head.sparse_head.decoder._generated_add_0: default_calib_8bit_weight_16bit_act_fake_quant_qconfig,
+  }
+  qat: {
+    model.temporal.motion_align.quant: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.decoder._generated_add_3: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.2.6: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.3.6: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.view_transformation.upsample_layers.0: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.temporal.conv_layer: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.temporal.prev_hs_quant: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.temporal._generated_cat_0: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.pts_branches.0.6: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+    model.map_head.sparse_head.decoder._generated_add_0: default_qat_8bit_weight_16bit_fixed_act_fake_quant_qconfig,
+  }

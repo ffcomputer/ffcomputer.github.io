@@ -1,0 +1,11 @@
+jira_issues:
+  - dirs:
+    # - /horizon-bucket/fleet3/Data/NGX_Lite/Parking/EV8092/20241228/EV8092_20241228-100632-437
+    # - /horizon-bucket/carizon_perception_model/jira_issue_data/LITEJ6-17144/20241224-111216_右泊_垂直车位_距离挡轮杆过远整体靠左
+    # - /horizon-bucket/carizon_perception_model/Bev/users/yuechao.xie/packs/pack_20250103_095204
+      - /horizon-bucket/carizon_pnp_jfs/xiangfei.geng/pack/pack_20250403_153205
+    jira_keys:
+      - LITEJ6-17490
+    # - LITEJ6-17144
+    # - pack_20250103_095204
+    type: pack_list
